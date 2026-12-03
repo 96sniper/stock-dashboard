@@ -1,0 +1,15 @@
+TICKER,DATE,CLOSE,8_EMA,8_EMA_ABOVE_BELOW,8_EMA_SLOPE,8_EMA_20_SMA_CROSS,DAILY_CLOSE_ABV_BLW,WEEKLY_8_EMA_20_SMA_CROSS,WEEKLY_CLOSE_ABV_BLW,MONTHLY_CLOSE_ABV_BLW,TOTAL_SCORE
+HOOD,2026-12-02,75.42,71.07,Above,Upward,Below,Above,Below,Above,Below,57
+SPCX,2026-12-02,139.87,135.87,Above,Upward,Below,Above,Below,Below,Below,43
+ORCL,2026-12-02,107.19,109.34,Below,Downward,Below,Below,Below,Below,Below,0
+TSLA,2026-12-02,424.59,403.69,Above,Upward,Above,Above,Above,Above,Above,100
+META,2026-12-02,646.3,627.14,Above,Upward,Above,Above,Above,Above,Above,100
+MSFT,2026-12-02,476.54,487.84,Below,Downward,Below,Below,Above,Below,Below,14
+NVDA,2026-12-02,151.72,153.43,Below,Downward,Below,Below,Below,Below,Below,0
+GOOGL,2026-12-02,291.63,287.0,Above,Upward,Above,Below,Below,Above,Below,57
+AMZN,2026-12-02,262.47,257.94,Above,Upward,Below,Above,Below,Below,Below,43
+AAPL,2026-12-02,350.95,352.37,Below,Downward,Above,Below,Above,Above,Above,57
+SMH,2026-12-02,455.4200134277344,450.62,Above,Upward,Below,Above,Below,Below,Below,43
+NFLX,2026-12-02,60.2,60.31,Below,Downward,Below,Below,Below,Below,Below,0
+AMD,2026-12-02,457.75,450.18,Above,Upward,Below,Above,Below,Below,Below,43
+LLY,2026-12-02,1410.55,1392.37,Above,Upward,Below,Below,Above,Below,Above,57
