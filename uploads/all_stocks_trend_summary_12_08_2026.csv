@@ -1,0 +1,688 @@
+TICKER,DATE,8_EMA_ABOVE_BELOW,8_EMA_SLOPE,8_EMA_20_SMA_CROSS,DAILY_CLOSE_ABV_BLW,WEEKLY_8_EMA_20_SMA_CROSS,WEEKLY_CLOSE_ABV_BLW,MONTHLY_CLOSE_ABV_BLW,Daily_MACD_Extension,Weekly_MACD_Extension,TOTAL_SCORE
+ABNB,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+CCL,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+CVNA,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+CB,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+CLX,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+CMCSA,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+DHR,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+DPZ,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+EW,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+EL,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+EXR,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+FERG,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+FOXA,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+FOX,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+HSY,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+HST,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+IBM,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+IR,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+IQV,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+KMI,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+LDOS,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+META,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+MSCI,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+PFE,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+PSA,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+DGX,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+RCL,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+TRGP,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+TKO,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+TSN,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+URI,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+VZ,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+GWW,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+WELL,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+SPOT,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+FNV,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+H,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+PENN,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+CELH,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+AER,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+ZIM,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+DOCU,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+GTLB,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+LSCC,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+PDD,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+ELAN,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,89
+MMM,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+MO,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+ADP,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+CBOE,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+CDW,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+COR,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+CHTR,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+EXPD,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+HLT,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+HWM,2026-12-08,Above,Upward,Above,Above,Below,Above,Above,Neither OB/OS,Oversold,83
+LH,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+LLY,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+LYV,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+MAR,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+MRSH,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+MA,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+MRNA,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+NDAQ,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+OMC,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+PANW,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+PG,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+REGN,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+SPGI,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+SJM,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+TMO,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+TRV,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+ULTA,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+V,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,83
+DIS,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+WTW,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+RBLX,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+INFY,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+PSN,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+ATEN,2026-12-08,Above,Upward,Above,Above,Above,Above,Above,Overbought,Neither OB/OS,83
+AKAM,2026-12-08,Above,Upward,Above,Above,Below,Above,Above,Neither OB/OS,Neither OB/OS,78
+AAPL,2026-12-08,Above,Upward,Below,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+APP,2026-12-08,Above,Upward,Above,Above,Above,Below,Above,Neither OB/OS,Neither OB/OS,78
+BRO,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+CBRE,2026-12-08,Above,Upward,Above,Above,Below,Above,Above,Neither OB/OS,Neither OB/OS,78
+CNP,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+CSCO,2026-12-08,Above,Upward,Above,Above,Below,Above,Above,Neither OB/OS,Neither OB/OS,78
+CTSH,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+STZ,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+CPAY,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+CSGP,2026-12-08,Above,Upward,Above,Above,Above,Above,Below,Neither OB/OS,Neither OB/OS,78
+CRWD,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+DLTR,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+FFIV,2026-12-08,Above,Upward,Above,Above,Below,Above,Above,Neither OB/OS,Neither OB/OS,78
+FTNT,2026-12-08,Above,Upward,Above,Above,Below,Above,Above,Neither OB/OS,Neither OB/OS,78
+IT,2026-12-08,Above,Upward,Above,Above,Above,Above,Below,Neither OB/OS,Neither OB/OS,78
+GEN,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+HON,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+HII,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+ITW,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+KHC,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+LMT,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+MCD,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+MCO,2026-12-08,Above,Upward,Above,Above,Above,Above,Below,Neither OB/OS,Neither OB/OS,78
+NDSN,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+NOC,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+NUE,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+OKTA,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+OKE,2026-12-08,Above,Upward,Above,Above,Below,Above,Above,Neither OB/OS,Neither OB/OS,78
+PGR,2026-12-08,Above,Upward,Below,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+PEG,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+REG,2026-12-08,Above,Upward,Above,Above,Above,Above,Below,Neither OB/OS,Neither OB/OS,78
+RKT,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+SO,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+TDY,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+VRSK,2026-12-08,Above,Upward,Above,Above,Above,Above,Below,Neither OB/OS,Neither OB/OS,78
+VRTX,2026-12-08,Above,Upward,Above,Above,Above,Below,Above,Neither OB/OS,Neither OB/OS,78
+VMRK,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+WM,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+YUM,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+ZTS,2026-12-08,Above,Upward,Below,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+CZR,2026-12-08,Above,Upward,Above,Above,Below,Above,Above,Neither OB/OS,Neither OB/OS,78
+ELF,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+TOST,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+U,2026-12-08,Above,Upward,Above,Above,Above,Below,Above,Neither OB/OS,Neither OB/OS,78
+DUOL,2026-12-08,Above,Upward,Above,Above,Above,Above,Below,Neither OB/OS,Neither OB/OS,78
+TXRH,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+CALY,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+STAA,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,78
+ACN,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+A,2026-12-08,Above,Upward,Above,Above,Above,Below,Above,Neither OB/OS,Overbought,72
+AWK,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+AMGN,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+AJG,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+AXON,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Oversold,72
+BIIB,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+BR,2026-12-08,Above,Upward,Below,Above,Above,Above,Above,Neither OB/OS,Overbought,72
+CMG,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Overbought,Neither OB/OS,72
+CME,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+KO,2026-12-08,Above,Upward,Below,Above,Above,Above,Above,Neither OB/OS,Overbought,72
+CL,2026-12-08,Above,Upward,Below,Above,Above,Above,Above,Neither OB/OS,Overbought,72
+FDS,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+HAS,2026-12-08,Above,Upward,Below,Above,Above,Above,Above,Neither OB/OS,Overbought,72
+IDXX,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+ICE,2026-12-08,Above,Upward,Above,Above,Above,Below,Above,Neither OB/OS,Overbought,72
+MCK,2026-12-08,Above,Upward,Below,Above,Above,Above,Above,Neither OB/OS,Overbought,72
+MSI,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+PCAR,2026-12-08,Above,Upward,Above,Below,Below,Above,Above,Neither OB/OS,Oversold,72
+PTC,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+RDDT,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Oversold,72
+ROP,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+TTWO,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Overbought,Neither OB/OS,72
+TYL,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+VTRS,2026-12-08,Above,Upward,Below,Above,Above,Above,Above,Neither OB/OS,Overbought,72
+WAT,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,72
+VVV,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Overbought,Neither OB/OS,72
+ARMK,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Overbought,Neither OB/OS,72
+NET,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Overbought,Neither OB/OS,72
+RIO,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Oversold,72
+RKLB,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Oversold,72
+BEPC,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Overbought,Neither OB/OS,72
+FROG,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Overbought,Neither OB/OS,72
+AFL,2026-12-08,Above,Upward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,67
+ALL,2026-12-08,Above,Upward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,67
+AMT,2026-12-08,Above,Upward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,67
+ANET,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+CASY,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+CVX,2026-12-08,Above,Upward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,67
+CCI,2026-12-08,Above,Upward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,67
+DDOG,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+DASH,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+ECHO,2026-12-08,Above,Upward,Below,Above,Above,Below,Above,Neither OB/OS,Neither OB/OS,67
+P,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+XOM,2026-12-08,Above,Upward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,67
+GRMN,2026-12-08,Above,Upward,Above,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,67
+GE,2026-12-08,Above,Upward,Above,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,67
+GD,2026-12-08,Above,Upward,Above,Below,Above,Above,Below,Neither OB/OS,Neither OB/OS,67
+GPC,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+ILMN,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+ISRG,2026-12-08,Above,Upward,Below,Above,Above,Below,Above,Neither OB/OS,Neither OB/OS,67
+KIM,2026-12-08,Above,Upward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,67
+KR,2026-12-08,Above,Upward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,67
+LII,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+MRK,2026-12-08,Above,Upward,Above,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,67
+MGM,2026-12-08,Above,Upward,Below,Above,Below,Above,Above,Neither OB/OS,Neither OB/OS,67
+NEM,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+NWSA,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+NWS,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+PLTR,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+PLD,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+RMD,2026-12-08,Above,Upward,Below,Above,Above,Below,Above,Neither OB/OS,Neither OB/OS,67
+RVTY,2026-12-08,Below,Downward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,67
+ROL,2026-12-08,Above,Upward,Below,Above,Above,Below,Above,Neither OB/OS,Neither OB/OS,67
+SN,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Overbought,Overbought,67
+SYY,2026-12-08,Above,Upward,Above,Below,Above,Above,Below,Neither OB/OS,Neither OB/OS,67
+TDG,2026-12-08,Above,Upward,Above,Below,Above,Above,Below,Neither OB/OS,Neither OB/OS,67
+UDR,2026-12-08,Above,Upward,Above,Below,Above,Above,Below,Neither OB/OS,Neither OB/OS,67
+VEEV,2026-12-08,Above,Upward,Below,Above,Above,Above,Below,Neither OB/OS,Neither OB/OS,67
+VTR,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+VRSN,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Overbought,Overbought,67
+VST,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+WAB,2026-12-08,Below,Downward,Above,Above,Above,Above,Above,Neither OB/OS,Neither OB/OS,67
+WYNN,2026-12-08,Above,Upward,Below,Above,Below,Above,Above,Neither OB/OS,Neither OB/OS,67
+Z,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+WPM,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+ANF,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Overbought,Overbought,67
+SE,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+SHOP,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+ZM,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+ZS,2026-12-08,Above,Upward,Above,Below,Above,Above,Above,Overbought,Overbought,67
+IMAX,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+BHP,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+CAVA,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+NOMD,2026-12-08,Above,Upward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,67
+BEAM,2026-12-08,Above,Upward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,67
+ABBV,2026-12-08,Above,Upward,Below,Above,Above,Below,Above,Neither OB/OS,Overbought,61
+BRK-B,2026-12-08,Above,Upward,Below,Below,Above,Above,Above,Neither OB/OS,Overbought,61
+KEYS,2026-12-08,Above,Upward,Above,Above,Below,Below,Below,Neither OB/OS,Oversold,61
+MTD,2026-12-08,Above,Upward,Below,Above,Above,Below,Above,Neither OB/OS,Overbought,61
+MDLZ,2026-12-08,Above,Upward,Below,Below,Above,Above,Above,Neither OB/OS,Overbought,61
+AGI,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,61
+BROS,2026-12-08,Above,Upward,Above,Above,Below,Below,Below,Neither OB/OS,Oversold,61
+RGTI,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,61
+GMAB,2026-12-08,Below,Downward,Above,Above,Above,Above,Above,Neither OB/OS,Overbought,61
+AVAV,2026-12-08,Above,Upward,Below,Above,Below,Above,Below,Neither OB/OS,Oversold,61
+AOS,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+LNT,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+T,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+BALL,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+BAX,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+CHRW,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+CMS,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+DRI,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+DE,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+DG,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+D,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+DOV,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+DUK,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+DD,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+EIX,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+EMR,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+EFX,2026-12-08,Above,Upward,Below,Above,Above,Below,Below,Neither OB/OS,Neither OB/OS,56
+ERIE,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+ES,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+FTV,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+GPN,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+HSIC,2026-12-08,Above,Upward,Below,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+HD,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+HPQ,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+HUM,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+IEX,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+MLM,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+NEE,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+NCLH,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+NXPI,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+PH,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+PAYX,2026-12-08,Above,Upward,Above,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,56
+PPL,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+RTX,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+SRE,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+SHW,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+SBUX,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+SNPS,2026-12-08,Above,Upward,Below,Above,Below,Below,Above,Neither OB/OS,Neither OB/OS,56
+UPS,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+WEC,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+WMB,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+XYL,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+ZBH,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+AEM,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+ALSN,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,56
+CRSP,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+TEM,2026-12-08,Above,Upward,Below,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+UHAL,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+AFRM,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+SAP,2026-12-08,Above,Upward,Below,Above,Below,Below,Above,Neither OB/OS,Neither OB/OS,56
+SNOW,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+BNTX,2026-12-08,Above,Upward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,56
+ANT,2026-12-08,Above,Upward,Unavailable,Above,Unavailable,Above,Above,Neither OB/OS,Neither OB/OS,86
+BDX,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,50
+BE,2026-12-08,Below,Downward,Above,Below,Below,Above,Above,Neither OB/OS,Oversold,50
+BKNG,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Oversold,50
+CDNS,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Oversold,50
+CRL,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,50
+CHD,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,50
+ED,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,50
+EBAY,2026-12-08,Below,Downward,Below,Above,Above,Below,Above,Oversold,Neither OB/OS,50
+ECL,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,50
+FCX,2026-12-08,Above,Upward,Below,Below,Below,Above,Below,Neither OB/OS,Oversold,50
+GEHC,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,50
+GILD,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,50
+IBKR,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Oversold,50
+J,2026-12-08,Above,Upward,Below,Below,Above,Below,Above,Neither OB/OS,Overbought,50
+LITE,2026-12-08,Below,Downward,Above,Above,Below,Above,Below,Neither OB/OS,Oversold,50
+MSFT,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Oversold,Neither OB/OS,50
+RSG,2026-12-08,Below,Downward,Below,Above,Above,Above,Above,Neither OB/OS,Overbought,50
+STE,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,50
+TGT,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Overbought,Neither OB/OS,50
+VLTO,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Neither OB/OS,Overbought,50
+SKHY,2026-12-08,Below,Downward,Above,Above,Below,Above,Below,Neither OB/OS,Oversold,50
+NOK,2026-12-08,Below,Downward,Above,Above,Below,Above,Below,Neither OB/OS,Oversold,50
+BMRN,2026-12-08,Below,Downward,Above,Below,Above,Above,Above,Overbought,Neither OB/OS,50
+CIFR,2026-12-08,Below,Downward,Above,Above,Below,Above,Below,Neither OB/OS,Oversold,50
+ABT,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+APD,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+AMZN,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+AEP,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+APH,2026-12-08,Below,Downward,Above,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,44
+AON,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,44
+ARES,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+AIZ,2026-12-08,Below,Downward,Below,Above,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+AVY,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,44
+BX,2026-12-08,Below,Downward,Above,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,44
+BNY,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+BF-B,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,44
+SCHW,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+CINF,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,44
+CRH,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+CSX,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+DHI,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+DTE,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,44
+ESS,2026-12-08,Below,Downward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,44
+EXC,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,44
+EXPE,2026-12-08,Below,Downward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,44
+GM,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+GL,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+HPE,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+PODD,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+JNJ,2026-12-08,Below,Downward,Below,Above,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+LHX,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+LIN,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+LOW,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+MAS,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+NTAP,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+NI,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,44
+PNR,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+PCG,2026-12-08,Below,Downward,Above,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,44
+PM,2026-12-08,Above,Upward,Below,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,44
+PPG,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+PWR,2026-12-08,Below,Downward,Above,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,44
+RL,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+O,2026-12-08,Below,Downward,Above,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,44
+SBAC,2026-12-08,Above,Upward,Below,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,44
+SPG,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,44
+SOLV,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+SYK,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,44
+TSLA,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+TXT,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Neither OB/OS,44
+TJX,2026-12-08,Below,Downward,Above,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,44
+TRMB,2026-12-08,Above,Upward,Above,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+UNP,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+UNH,2026-12-08,Above,Upward,Below,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,44
+VMC,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+XEL,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+ZBRA,2026-12-08,Below,Downward,Above,Above,Below,Above,Below,Neither OB/OS,Neither OB/OS,44
+TECK,2026-12-08,Above,Upward,Below,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,44
+DKNG,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+KMX,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+WING,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+SEZL,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+UPST,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+SPCX,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+ENTG,2026-12-08,Below,Downward,Above,Below,Above,Above,Below,Neither OB/OS,Neither OB/OS,44
+SNAP,2026-12-08,Below,Downward,Above,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,44
+JD,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+TWST,2026-12-08,Above,Upward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,44
+POOL,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,44
+ALLE,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Overbought,39
+GOOGL,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+BKR,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+BBY,2026-12-08,Below,Downward,Above,Below,Above,Below,Above,Neither OB/OS,Overbought,39
+CAH,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Overbought,39
+CARR,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+COHR,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+GLW,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+COST,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Overbought,39
+CMI,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+DELL,2026-12-08,Below,Downward,Above,Above,Below,Below,Below,Neither OB/OS,Oversold,39
+EME,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+FAST,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Overbought,39
+HUBB,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+JBHT,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+MRVL,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+ODFL,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+WMT,2026-12-08,Below,Downward,Below,Below,Above,Above,Above,Neither OB/OS,Overbought,39
+MP,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+TD,2026-12-08,Below,Downward,Below,Above,Below,Below,Above,Oversold,Neither OB/OS,39
+CBRS,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+WYFI,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+VALE,2026-12-08,Above,Upward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,39
+HUT,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+COHU,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Oversold,39
+AMCR,2026-12-08,Below,Downward,Above,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,33
+AEE,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+AIG,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+AME,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+APA,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+APO,2026-12-08,Below,Downward,Above,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,33
+ACGL,2026-12-08,Below,Downward,Below,Above,Above,Below,Below,Neither OB/OS,Neither OB/OS,33
+ATO,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+XYZ,2026-12-08,Above,Upward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,33
+BSX,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+BMY,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+COP,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+DVN,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+ETR,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+EOG,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+EVRG,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+FRT,2026-12-08,Below,Downward,Below,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,33
+FE,2026-12-08,Below,Downward,Below,Below,Above,Above,Below,Neither OB/OS,Neither OB/OS,33
+FISV,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+F,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+BEN,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+GNRC,2026-12-08,Below,Downward,Above,Below,Above,Below,Below,Neither OB/OS,Neither OB/OS,33
+GDDY,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+HCA,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+DOC,2026-12-08,Below,Downward,Above,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,33
+IFF,2026-12-08,Below,Downward,Above,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,33
+INTU,2026-12-08,Above,Upward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,33
+IVZ,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+INVH,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+KMB,2026-12-08,Below,Downward,Above,Below,Above,Below,Below,Neither OB/OS,Neither OB/OS,33
+LVS,2026-12-08,Below,Downward,Below,Above,Below,Below,Above,Neither OB/OS,Neither OB/OS,33
+L,2026-12-08,Below,Downward,Below,Above,Below,Below,Above,Neither OB/OS,Neither OB/OS,33
+MKC,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+MET,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+MNST,2026-12-08,Below,Downward,Below,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,33
+NSC,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+NTRS,2026-12-08,Above,Upward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,33
+NRG,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+ORLY,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+PKG,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+PYPL,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+PEP,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+PNW,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+PHM,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+SKYD,2026-12-08,Above,Upward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,33
+SWKS,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+LUV,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+SWK,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+STLD,2026-12-08,Below,Downward,Below,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,33
+TEL,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+TXN,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+TSCO,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+UHS,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+VYLR,2026-12-08,Below,Downward,Above,Below,Unavailable,Above,Neutral,Neither OB/OS,Neither OB/OS,43
+WY,2026-12-08,Below,Downward,Above,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,33
+WDAY,2026-12-08,Above,Upward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,33
+PINS,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+CE,2026-12-08,Below,Downward,Below,Below,Above,Above,Below,Neither OB/OS,Neither OB/OS,33
+AEO,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+CROX,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+CWH,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+ETSY,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+FND,2026-12-08,Below,Downward,Below,Below,Below,Above,Above,Neither OB/OS,Neither OB/OS,33
+MELI,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+SHAK,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+CNX,2026-12-08,Below,Downward,Above,Below,Above,Below,Below,Neither OB/OS,Neither OB/OS,33
+RY,2026-12-08,Above,Upward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,33
+FIG,2026-12-08,Above,Upward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,33
+NTLA,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+SWBI,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Neither OB/OS,33
+CGNX,2026-12-08,Below,Downward,Above,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,33
+ALB,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Oversold,28
+GOOG,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Oversold,28
+AMAT,2026-12-08,Below,Downward,Below,Above,Below,Below,Below,Neither OB/OS,Oversold,28
+AVGO,2026-12-08,Below,Downward,Below,Above,Below,Below,Below,Neither OB/OS,Oversold,28
+CAT,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Oversold,28
+CIEN,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Oversold,28
+CI,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Oversold,Neither OB/OS,28
+CTAS,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Overbought,28
+FIX,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Oversold,28
+ETN,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Oversold,28
+EG,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Overbought,28
+INTC,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Oversold,28
+JKHY,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Overbought,28
+KDP,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Overbought,28
+MCHP,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Oversold,28
+ORCL,2026-12-08,Below,Downward,Below,Above,Below,Below,Below,Neither OB/OS,Oversold,28
+SNDK,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Oversold,28
+STX,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Oversold,28
+TT,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Oversold,28
+WRB,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Overbought,28
+WST,2026-12-08,Below,Downward,Below,Below,Above,Below,Below,Oversold,Neither OB/OS,28
+WDC,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Oversold,28
+SCCO,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Oversold,28
+BWA,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Oversold,28
+CART,2026-12-08,Below,Downward,Below,Below,Above,Below,Above,Neither OB/OS,Overbought,28
+LKQ,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Oversold,28
+UEC,2026-12-08,Below,Downward,Below,Above,Below,Below,Below,Neither OB/OS,Oversold,28
+SOFI,2026-12-08,Below,Downward,Below,Above,Below,Below,Below,Neither OB/OS,Oversold,28
+ASTS,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Oversold,28
+CYTK,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Oversold,28
+KTOS,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Oversold,28
+CCJ,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Oversold,28
+ALGN,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+ADSK,2026-12-08,Below,Downward,Below,Below,Above,Below,Below,Neither OB/OS,Neither OB/OS,22
+AZO,2026-12-08,Below,Downward,Below,Below,Above,Below,Below,Neither OB/OS,Neither OB/OS,22
+BLK,2026-12-08,Below,Downward,Below,Below,Above,Below,Below,Neither OB/OS,Neither OB/OS,22
+BA,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+CPT,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+COF,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Oversold,22
+CF,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+COIN,2026-12-08,Below,Downward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+CPRT,2026-12-08,Below,Downward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+CVS,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,22
+DXCM,2026-12-08,Below,Downward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+FANG,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+DOW,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+FDX,2026-12-08,Below,Downward,Below,Below,Above,Below,Below,Neither OB/OS,Neither OB/OS,22
+FDXF,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,22
+HAL,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+HIG,2026-12-08,Below,Downward,Below,Below,Above,Below,Below,Neither OB/OS,Neither OB/OS,22
+HONA,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+INCY,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+JCI,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+KKR,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+MAA,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+MPWR,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+MS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Oversold,22
+OTIS,2026-12-08,Below,Downward,Below,Below,Above,Below,Below,Neither OB/OS,Neither OB/OS,22
+PSX,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,22
+PFG,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+PRU,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+QCOM,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+RJF,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+ROK,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+SLB,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+TPR,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+VLO,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,22
+CLF,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+DKS,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+ONON,2026-12-08,Below,Downward,Below,Below,Below,Below,Above,Neither OB/OS,Neither OB/OS,22
+RIVN,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,22
+TOL,2026-12-08,Below,Downward,Below,Below,Above,Below,Below,Neither OB/OS,Neither OB/OS,22
+CSIQ,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Oversold,22
+MDB,2026-12-08,Below,Downward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+OUST,2026-12-08,Below,Downward,Below,Below,Below,Above,Below,Neither OB/OS,Neither OB/OS,22
+RUN,2026-12-08,Below,Downward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+SHLS,2026-12-08,Below,Downward,Below,Above,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+CHPT,2026-12-08,Below,Downward,Below,Below,Above,Below,Below,Neither OB/OS,Neither OB/OS,22
+RIOT,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+SYM,2026-12-08,Below,Downward,Above,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,22
+ADI,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+BAC,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+BG,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+CFG,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+DVA,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+DLR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+FICO,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+FSLR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+FLEX,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+GEV,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+GS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+HBAN,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+JBL,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+JPM,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+KEY,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+KLAC,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+LRCX,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+LYB,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+MTB,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+MDT,2026-12-08,Below,Downward,Below,Below,Above,Below,Below,Neither OB/OS,Overbought,17
+MU,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+NFLX,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+NVDA,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+ON,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+PNC,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+Q,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+HOOD,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+ROST,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+SYF,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+TER,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+TPL,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+USB,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+UBER,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+VRT,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+WSM,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+NBIS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+AA,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+CENX,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+CTVA,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+CSTM,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+BURL,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+RH,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+IREN,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+ONB,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+ARM,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+ASML,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+BULL,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+CORZ,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+CRWV,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+MSTR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+TSM,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+CRDO,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+GFS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+SOUN,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+APLD,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+NXT,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+BIDU,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+SQM,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+GLXY,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+OSCR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+AEHR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+CAKE,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Oversold,Neither OB/OS,17
+UUUU,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+ONDS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+POET,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+SMTC,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+USAR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Oversold,17
+ADBE,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+AMD,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+ARE,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+AXP,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+AMP,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+APTV,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+ADM,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+BXP,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+CNC,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+C,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+CEG,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+COO,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+DECK,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+DAL,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+ELV,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+EQT,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+EQIX,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+EXE,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+FIS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+FITB,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+GIS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+HRL,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+IP,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+IRM,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+LEN,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+LULU,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+MPC,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+MOS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+NKE,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+NVR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+OXY,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+RF,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+CRM,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+NOW,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+SW,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+SNA,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+STT,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+SMCI,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+TMUS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+TROW,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+TFC,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+TWLO,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+UAL,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+VICI,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+WFC,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+HUN,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+BABA,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+BIRK,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+BOOT,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+GT,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+KBH,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+M,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+PZZA,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+W,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+WHR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+HIMS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+MARA,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+BLDR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+AI,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+CRUS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+JKS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+LYFT,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+PATH,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+HUBS,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+MNDY,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+TEAM,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+ENPH,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+SEDG,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+PURR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+AMR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+NIO,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+BMNR,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+CLSK,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+CRCL,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+ALK,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+OPEN,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+NVAX,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
+WULF,2026-12-08,Below,Downward,Below,Below,Below,Below,Below,Neither OB/OS,Neither OB/OS,11
