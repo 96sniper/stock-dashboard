@@ -1,0 +1,687 @@
+Stock,Market Cap (B USD),Earnings Date,Sector,Industry,IN_SP500
+LEN,16.64,12/16/2026,Consumer Cyclical,Residential Construction,SP500
+JBL,29.5,12/16/2026,Technology,Electronic Components,SP500
+FDS,10.67,12/17/2026,Financial Services,Financial Data & Stock Exchanges,SP500
+NKE,49.89,12/17/2026,Consumer Cyclical,Footwear & Accessories,SP500
+ACN,130.49,12/17/2026,Technology,Information Technology Services,SP500
+CTAS,86.4,12/17/2026,Industrials,Specialty Business Services,SP500
+MU,909.98,12/17/2026,Technology,Semiconductors,SP500
+KMX,7.01,12/17/2026,Consumer Cyclical,Auto & Truck Dealerships,
+GIS,16.2,12/17/2026,Consumer Defensive,Packaged Foods,SP500
+CCL,38.56,12/18/2026,Consumer Cyclical,Travel Services,SP500
+DRI,25.81,12/18/2026,Consumer Cyclical,Restaurants,SP500
+PAYX,38.14,12/22/2026,Technology,Software - Application,SP500
+KBH,2.43,12/22/2026,Consumer Cyclical,Residential Construction,
+STZ,23.34,01/06/2027,Consumer Defensive,Beverages - Brewers,SP500
+APLD,3.33,01/06/2027,Technology,Information Technology Services,
+BMNR,6.68,01/12/2027,Financial Services,Capital Markets,
+UNH,303.64,01/12/2027,Healthcare,Healthcare Plans,SP500
+DAL,52.24,01/13/2027,Industrials,Airlines,SP500
+INFY,48.16,01/13/2027,Technology,Information Technology Services,
+BLK,167.18,01/14/2027,Financial Services,Asset Management,SP500
+WFC,222.86,01/14/2027,Financial Services,Banks - Diversified,SP500
+C,174.56,01/14/2027,Financial Services,Banks - Diversified,SP500
+JPM,775.46,01/14/2027,Financial Services,Banks - Diversified,SP500
+TSM,1729.17,01/14/2027,Technology,Semiconductors,
+MS,252.21,01/14/2027,Financial Services,Capital Markets,SP500
+STT,40.99,01/15/2027,Financial Services,Asset Management,SP500
+CFG,22.37,01/15/2027,Financial Services,Banks - Regional,SP500
+BNY,91.1,01/15/2027,Financial Services,Banks - Diversified,SP500
+BAC,308.99,01/15/2027,Financial Services,Banks - Diversified,SP500
+USB,79.06,01/15/2027,Financial Services,Banks - Regional,SP500
+JBHT,19.66,01/15/2027,Industrials,Integrated Freight & Logistics,SP500
+PNC,75.98,01/15/2027,Financial Services,Banks - Regional,SP500
+GS,228.71,01/19/2027,Financial Services,Capital Markets,SP500
+MTB,26.54,01/19/2027,Financial Services,Banks - Regional,SP500
+DHI,35.48,01/19/2027,Consumer Cyclical,Residential Construction,SP500
+FAST,58.79,01/19/2027,Industrials,Industrial Distribution,SP500
+COF,98.36,01/19/2027,Financial Services,Credit Services,SP500
+MMM,92.31,01/19/2027,Industrials,Conglomerates,SP500
+FITB,40.69,01/19/2027,Financial Services,Banks - Regional,SP500
+ONB,7.75,01/20/2027,Financial Services,Banks - Regional,
+KEY,18.38,01/20/2027,Financial Services,Banks - Regional,SP500
+TEL,58.53,01/20/2027,Technology,Electronic Components,SP500
+TDY,29.65,01/20/2027,Technology,Scientific & Technical Instruments,SP500
+TFC,48.91,01/20/2027,Financial Services,Banks - Regional,SP500
+ISRG,141.14,01/21/2027,Healthcare,Medical Instruments & Supplies,SP500
+TRV,76.23,01/21/2027,Financial Services,Insurance - Property & Casualty,SP500
+FCX,69.03,01/21/2027,Basic Materials,Copper,SP500
+NTRS,27.33,01/21/2027,Financial Services,Asset Management,SP500
+HBAN,25.88,01/21/2027,Financial Services,Banks - Regional,SP500
+GE,330.88,01/21/2027,Industrials,Aerospace & Defense,SP500
+SCHW,154.51,01/21/2027,Financial Services,Capital Markets,SP500
+PLD,122.18,01/21/2027,Real Estate,REIT - Industrial,SP500
+AA,8.93,01/21/2027,Basic Materials,Aluminum,
+ALK,4.13,01/21/2027,Industrials,Airlines,
+MKC,12.62,01/21/2027,Consumer Defensive,Packaged Foods,SP500
+NFLX,244.74,01/21/2027,Communication Services,Entertainment,SP500
+SLB,61.85,01/22/2027,Energy,Oil & Gas Equipment & Services,SP500
+RF,19.97,01/22/2027,Financial Services,Banks - Regional,SP500
+PG,400.47,01/22/2027,Consumer Defensive,Household & Personal Products,SP500
+BKR,44.08,01/25/2027,Energy,Oil & Gas Equipment & Services,SP500
+WRB,26.62,01/25/2027,Financial Services,Insurance - Property & Casualty,SP500
+STLD,29.75,01/25/2027,Basic Materials,Steel,SP500
+ARE,6.7,01/25/2027,Real Estate,REIT - Healthcare Facilities,SP500
+NUE,54.81,01/25/2027,Basic Materials,Steel,SP500
+BRO,23.75,01/25/2027,Financial Services,Insurance Brokers,SP500
+IVZ,11.84,01/26/2027,Financial Services,Asset Management,SP500
+LMT,133.59,01/26/2027,Industrials,Aerospace & Defense,SP500
+IBKR,129.75,01/26/2027,Financial Services,Capital Markets,SP500
+JNJ,610.25,01/26/2027,Healthcare,Drug Manufacturers - General,SP500
+BXP,11.05,01/26/2027,Real Estate,REIT - Office,SP500
+MSCI,45.21,01/26/2027,Financial Services,Financial Data & Stock Exchanges,SP500
+V,781.07,01/26/2027,Financial Services,Credit Services,SP500
+SCCO,114.26,01/26/2027,Basic Materials,Copper,
+SYF,18.7,01/26/2027,Financial Services,Credit Services,SP500
+FFIV,24.88,01/26/2027,Technology,Software - Infrastructure,SP500
+TXN,249.7,01/26/2027,Technology,Semiconductors,SP500
+RCL,81.89,01/26/2027,Consumer Cyclical,Travel Services,SP500
+RTX,265.31,01/26/2027,Industrials,Aerospace & Defense,SP500
+GLW,90.96,01/26/2027,Technology,Electronic Components,SP500
+ROP,44.11,01/26/2027,Technology,Software - Application,SP500
+UPS,91.69,01/26/2027,Industrials,Integrated Freight & Logistics,SP500
+PKG,20.7,01/26/2027,Consumer Cyclical,Packaging & Containers,SP500
+HCA,100.05,01/26/2027,Healthcare,Medical Care Facilities,SP500
+HAL,22.89,01/26/2027,Energy,Oil & Gas Equipment & Services,SP500
+STX,130.29,01/26/2027,Technology,Computer Hardware,SP500
+UNP,163.86,01/26/2027,Industrials,Railroads,SP500
+SHW,80.92,01/26/2027,Basic Materials,Specialty Chemicals,SP500
+NOC,77.33,01/26/2027,Industrials,Aerospace & Defense,SP500
+BA,119.28,01/26/2027,Industrials,Aerospace & Defense,SP500
+UAL,34.03,01/26/2027,Industrials,Airlines,SP500
+PPG,25.01,01/26/2027,Basic Materials,Specialty Chemicals,SP500
+GM,69.64,01/27/2027,Consumer Cyclical,Auto Manufacturers,SP500
+ASML,512.4,01/27/2027,Technology,Semiconductor Equipment & Materials,
+URI,64.11,01/27/2027,Industrials,Rental & Leasing Services,SP500
+IBM,253.07,01/27/2027,Technology,Information Technology Services,SP500
+DHR,162.68,01/27/2027,Healthcare,Diagnostics & Research,SP500
+GEV,203.03,01/27/2027,Industrials,Specialty Industrial Machinery,SP500
+GD,97.0,01/27/2027,Industrials,Aerospace & Defense,SP500
+TXT,12.96,01/27/2027,Industrials,Aerospace & Defense,SP500
+WHR,1.33,01/27/2027,Consumer Cyclical,"Furnishings, Fixtures & Appliances",
+FLEX,30.11,01/27/2027,Technology,Electronic Components,SP500
+RJF,28.16,01/27/2027,Financial Services,Asset Management,SP500
+PGR,128.93,01/27/2027,Financial Services,Insurance - Property & Casualty,SP500
+T,151.1,01/27/2027,Communication Services,Telecom Services,SP500
+ADP,120.36,01/27/2027,Technology,Software - Application,SP500
+OTIS,26.14,01/27/2027,Industrials,Specialty Industrial Machinery,SP500
+SKHY,905.09,01/27/2027,Technology,Semiconductors,
+NOW,78.79,01/27/2027,Technology,Software - Application,SP500
+NVR,13.02,01/27/2027,Consumer Cyclical,Residential Construction,SP500
+KMI,68.88,01/27/2027,Energy,Oil & Gas Midstream,SP500
+NEE,167.97,01/27/2027,Utilities,Utilities - Regulated Electric,SP500
+SBUX,114.71,01/27/2027,Consumer Cyclical,Restaurants,SP500
+LUV,20.19,01/27/2027,Industrials,Airlines,SP500
+CHRW,16.03,01/27/2027,Industrials,Integrated Freight & Logistics,SP500
+TSLA,1437.06,01/27/2027,Consumer Cyclical,Auto Manufacturers,SP500
+TER,37.11,01/27/2027,Technology,Semiconductor Equipment & Materials,SP500
+LRCX,230.93,01/27/2027,Technology,Semiconductor Equipment & Materials,SP500
+LVS,21.47,01/27/2027,Consumer Cyclical,Resorts & Casinos,SP500
+FICO,14.07,01/27/2027,Technology,Software - Application,SP500
+NXT,11.15,01/27/2027,Technology,Solar,
+META,1732.9,01/27/2027,Communication Services,Internet Content & Information,SP500
+MSFT,3136.01,01/27/2027,Technology,Software - Infrastructure,SP500
+APH,181.76,01/27/2027,Technology,Electronic Components,SP500
+WM,93.17,01/27/2027,Industrials,Waste Management,SP500
+WY,13.89,01/28/2027,Real Estate,REIT - Specialty,SP500
+REGN,105.78,01/28/2027,Healthcare,Biotechnology,SP500
+ELV,77.26,01/28/2027,Healthcare,Healthcare Plans,SP500
+MO,124.29,01/28/2027,Consumer Defensive,Tobacco,SP500
+WDC,130.19,01/28/2027,Technology,Computer Hardware,SP500
+VZ,198.24,01/28/2027,Communication Services,Telecom Services,SP500
+LHX,47.75,01/28/2027,Industrials,Aerospace & Defense,SP500
+VLO,93.0,01/28/2027,Energy,Oil & Gas Refining & Marketing,SP500
+RMD,33.39,01/28/2027,Healthcare,Medical Instruments & Supplies,SP500
+PHM,21.11,01/28/2027,Consumer Cyclical,Residential Construction,SP500
+AOS,8.02,01/28/2027,Industrials,Specialty Industrial Machinery,SP500
+ABT,181.49,01/28/2027,Healthcare,Medical Devices,SP500
+PH,115.04,01/28/2027,Industrials,Specialty Industrial Machinery,SP500
+NSC,69.4,01/28/2027,Industrials,Railroads,SP500
+NDAQ,60.64,01/28/2027,Financial Services,Financial Data & Stock Exchanges,SP500
+SYK,110.86,01/28/2027,Healthcare,Medical Devices,SP500
+TMUS,163.2,01/28/2027,Communication Services,Telecom Services,SP500
+MA,559.85,01/28/2027,Financial Services,Credit Services,SP500
+MRSH,98.31,01/28/2027,Financial Services,Insurance Brokers,SP500
+KLAC,183.6,01/28/2027,Technology,Semiconductor Equipment & Materials,SP500
+TMO,258.79,01/28/2027,Healthcare,Diagnostics & Research,SP500
+TSCO,17.92,01/28/2027,Consumer Cyclical,Specialty Retail,SP500
+TT,85.34,01/28/2027,Industrials,Building Products & Equipment,SP500
+INTC,285.15,01/28/2027,Technology,Semiconductors,SP500
+HON,68.53,01/28/2027,Industrials,Conglomerates,SP500
+HIG,32.88,01/28/2027,Financial Services,Insurance - Diversified,SP500
+DOW,18.12,01/28/2027,Basic Materials,Chemicals,SP500
+AAPL,4745.77,01/28/2027,Technology,Consumer Electronics,SP500
+DOV,25.55,01/28/2027,Industrials,Specialty Industrial Machinery,SP500
+SAP,222.96,01/28/2027,Technology,Software - Application,
+AMP,39.53,01/28/2027,Financial Services,Asset Management,SP500
+CNX,4.47,01/28/2027,Energy,Oil & Gas E&P,
+BX,133.9,01/28/2027,Financial Services,Asset Management,SP500
+NOK,43.52,01/28/2027,Technology,Communication Equipment,
+CSX,86.31,01/28/2027,Industrials,Railroads,SP500
+AJG,70.55,01/28/2027,Financial Services,Insurance Brokers,SP500
+DECK,9.85,01/28/2027,Consumer Cyclical,Footwear & Accessories,SP500
+CMCSA,90.87,01/28/2027,Communication Services,Telecom Services,SP500
+APD,62.78,01/29/2027,Basic Materials,Specialty Chemicals,SP500
+XOM,599.24,01/29/2027,Energy,Oil & Gas Integrated,SP500
+LYB,14.51,01/29/2027,Basic Materials,Specialty Chemicals,SP500
+CHTR,30.86,01/29/2027,Communication Services,Telecom Services,SP500
+BEPC,6.41,01/29/2027,Utilities,Utilities - Renewable,
+CVX,376.22,01/29/2027,Energy,Oil & Gas Integrated,SP500
+BEN,15.75,01/29/2027,Financial Services,Asset Management,SP500
+AON,66.48,01/29/2027,Financial Services,Insurance Brokers,SP500
+CHD,25.96,01/29/2027,Consumer Defensive,Household & Personal Products,SP500
+SOFI,15.55,01/29/2027,Financial Services,Credit Services,
+AXP,193.84,01/29/2027,Financial Services,Credit Services,SP500
+CL,74.92,01/29/2027,Consumer Defensive,Household & Personal Products,SP500
+DVA,9.78,02/01/2027,Healthcare,Medical Care Facilities,SP500
+APTV,7.07,02/01/2027,Consumer Cyclical,Auto Parts,SP500
+RVTY,17.43,02/01/2027,Healthcare,Diagnostics & Research,SP500
+TWST,7.9,02/01/2027,Healthcare,Biotechnology,
+DOC,14.35,02/01/2027,Real Estate,REIT - Healthcare Facilities,SP500
+IDXX,55.08,02/01/2027,Healthcare,Diagnostics & Research,SP500
+SYM,19.04,02/01/2027,Industrials,Specialty Industrial Machinery,
+PLTR,440.84,02/01/2027,Technology,Software - Infrastructure,SP500
+SPG,82.82,02/01/2027,Real Estate,REIT - Retail,SP500
+NXPI,63.68,02/01/2027,Technology,Semiconductors,SP500
+DIS,215.62,02/01/2027,Communication Services,Entertainment,SP500
+IP,15.44,02/02/2027,Consumer Cyclical,Packaging & Containers,SP500
+HUBB,22.21,02/02/2027,Industrials,Electrical Equipment & Parts,SP500
+JKHY,10.33,02/02/2027,Technology,Information Technology Services,SP500
+ITW,76.04,02/02/2027,Industrials,Specialty Industrial Machinery,SP500
+CRUS,5.43,02/02/2027,Technology,Semiconductors,
+TDG,67.47,02/02/2027,Industrials,Aerospace & Defense,SP500
+J,16.52,02/02/2027,Industrials,Engineering & Construction,SP500
+CLX,13.24,02/02/2027,Consumer Defensive,Household & Personal Products,SP500
+LITE,57.17,02/02/2027,Technology,Communication Equipment,SP500
+CB,133.15,02/02/2027,Financial Services,Insurance - Property & Casualty,SP500
+ADM,28.95,02/02/2027,Consumer Defensive,Farm Products,SP500
+PRU,35.7,02/02/2027,Financial Services,Insurance - Life,SP500
+ENPH,2.72,02/02/2027,Technology,Solar,
+PFE,145.35,02/02/2027,Healthcare,Drug Manufacturers - General,SP500
+PNR,10.34,02/02/2027,Industrials,Specialty Industrial Machinery,SP500
+PYPL,44.58,02/02/2027,Financial Services,Credit Services,SP500
+BALL,16.33,02/02/2027,Consumer Cyclical,Packaging & Containers,SP500
+PCAR,54.27,02/02/2027,Industrials,Farm & Heavy Construction Machinery,SP500
+SWKS,18.53,02/02/2027,Technology,Semiconductors,SP500
+KMB,62.83,02/02/2027,Consumer Defensive,Household & Personal Products,SP500
+BR,21.62,02/02/2027,Technology,Information Technology Services,SP500
+MDLZ,79.23,02/02/2027,Consumer Defensive,Confectioners,SP500
+SMCI,15.19,02/02/2027,Technology,Computer Hardware,SP500
+AMGN,252.56,02/02/2027,Healthcare,Drug Manufacturers - General,SP500
+MRK,331.01,02/02/2027,Healthcare,Drug Manufacturers - General,SP500
+SYY,37.25,02/02/2027,Consumer Defensive,Food Distribution,SP500
+CAT,249.22,02/02/2027,Industrials,Farm & Heavy Construction Machinery,SP500
+MPC,92.7,02/02/2027,Energy,Oil & Gas Refining & Marketing,SP500
+AME,52.94,02/02/2027,Industrials,Specialty Industrial Machinery,SP500
+CMG,44.86,02/02/2027,Consumer Cyclical,Restaurants,SP500
+AMD,752.14,02/02/2027,Technology,Semiconductors,SP500
+VLTO,27.86,02/02/2027,Industrials,Pollution & Treatment Controls,SP500
+CTVA,5.06,02/02/2027,Basic Materials,Agricultural Inputs,
+ETN,122.47,02/02/2027,Industrials,Specialty Industrial Machinery,SP500
+AMCR,18.52,02/02/2027,Consumer Cyclical,Packaging & Containers,SP500
+FDX,68.43,02/02/2027,Industrials,Integrated Freight & Logistics,SP500
+FDXF,17.21,02/02/2027,Industrials,Integrated Freight & Logistics,SP500
+GWW,65.24,02/02/2027,Industrials,Industrial Distribution,SP500
+WEC,37.17,02/02/2027,Utilities,Utilities - Regulated Electric,SP500
+EMR,86.15,02/02/2027,Industrials,Specialty Industrial Machinery,SP500
+IT,10.89,02/02/2027,Technology,Information Technology Services,SP500
+ELF,6.46,02/03/2027,Consumer Defensive,Household & Personal Products,
+ATEN,3.18,02/03/2027,Technology,Software - Infrastructure,
+ATO,27.39,02/03/2027,Utilities,Utilities - Regulated Gas,SP500
+VVV,4.63,02/03/2027,Consumer Cyclical,Auto & Truck Dealerships,
+GOOGL,3270.2,02/03/2027,Communication Services,Internet Content & Information,SP500
+LII,11.73,02/03/2027,Industrials,Building Products & Equipment,SP500
+LLY,1185.68,02/03/2027,Healthcare,Drug Manufacturers - General,SP500
+COR,66.52,02/03/2027,Healthcare,Medical Distribution,SP500
+CDW,21.69,02/03/2027,Technology,Information Technology Services,SP500
+VYLR,44.45,02/03/2027,Financial Services,Shell Companies,SP500
+ALL,60.6,02/03/2027,Financial Services,Insurance - Property & Casualty,SP500
+PSX,91.66,02/03/2027,Energy,Oil & Gas Refining & Marketing,SP500
+TROW,19.65,02/03/2027,Financial Services,Asset Management,SP500
+YUM,44.26,02/03/2027,Consumer Cyclical,Restaurants,SP500
+EFX,19.59,02/03/2027,Industrials,Consulting Services,SP500
+SNAP,9.17,02/03/2027,Communication Services,Internet Content & Information,
+SWK,14.37,02/03/2027,Industrials,Tools & Accessories,SP500
+ABBV,502.89,02/03/2027,Healthcare,Drug Manufacturers - General,SP500
+ESS,18.7,02/03/2027,Real Estate,REIT - Residential,SP500
+EL,38.23,02/03/2027,Consumer Defensive,Household & Personal Products,SP500
+BG,16.59,02/03/2027,Consumer Defensive,Farm Products,SP500
+EG,14.24,02/03/2027,Financial Services,Insurance - Reinsurance,SP500
+STE,24.26,02/03/2027,Healthcare,Medical Devices,SP500
+MAA,13.95,02/03/2027,Real Estate,REIT - Residential,SP500
+AFL,55.58,02/03/2027,Financial Services,Insurance - Life,SP500
+MCK,119.68,02/03/2027,Healthcare,Medical Distribution,SP500
+GOOG,3220.54,02/03/2027,Communication Services,Internet Content & Information,SP500
+AVY,12.95,02/03/2027,Consumer Cyclical,Packaging & Containers,SP500
+JCI,82.11,02/03/2027,Industrials,Building Products & Equipment,SP500
+FTV,18.68,02/03/2027,Technology,Scientific & Technical Instruments,SP500
+GL,10.62,02/03/2027,Financial Services,Insurance - Life,SP500
+CCI,37.35,02/03/2027,Real Estate,REIT - Specialty,SP500
+VTR,46.7,02/03/2027,Real Estate,REIT - Healthcare Facilities,SP500
+CPAY,28.79,02/03/2027,Technology,Software - Infrastructure,SP500
+BOOT,4.02,02/03/2027,Consumer Cyclical,Apparel Retail,
+ALGN,10.04,02/03/2027,Healthcare,Medical Instruments & Supplies,SP500
+UHAL,10.0,02/03/2027,Industrials,Rental & Leasing Services,
+UBER,119.04,02/03/2027,Technology,Software - Application,SP500
+ARM,182.75,02/03/2027,Technology,Semiconductors,
+COHR,51.01,02/03/2027,Technology,Scientific & Technical Instruments,SP500
+IEX,16.52,02/03/2027,Industrials,Specialty Industrial Machinery,SP500
+GEHC,34.9,02/03/2027,Healthcare,Medical Devices,SP500
+QCOM,168.21,02/03/2027,Technology,Semiconductors,SP500
+CTSH,25.79,02/03/2027,Technology,Information Technology Services,SP500
+ODFL,33.46,02/03/2027,Industrials,Trucking,SP500
+CME,109.9,02/03/2027,Financial Services,Financial Data & Stock Exchanges,SP500
+ARES,40.63,02/04/2027,Financial Services,Asset Management,SP500
+PM,276.05,02/04/2027,Consumer Defensive,Tobacco,SP500
+FTNT,127.94,02/04/2027,Technology,Software - Infrastructure,SP500
+RL,22.66,02/04/2027,Consumer Cyclical,Apparel Manufacturing,SP500
+XEL,49.23,02/04/2027,Utilities,Utilities - Regulated Electric,SP500
+MSTR,23.36,02/04/2027,Technology,Software - Application,
+VRSN,29.4,02/04/2027,Technology,Software - Infrastructure,SP500
+AFRM,22.43,02/04/2027,Financial Services,Credit Services,
+HSY,33.62,02/04/2027,Consumer Defensive,Confectioners,SP500
+AMZN,2706.42,02/04/2027,Consumer Cyclical,Internet Retail,SP500
+CARR,40.16,02/04/2027,Industrials,Building Products & Equipment,SP500
+CART,13.44,02/04/2027,Consumer Cyclical,Internet Retail,
+MTD,33.08,02/04/2027,Healthcare,Diagnostics & Research,SP500
+MGM,8.24,02/04/2027,Consumer Cyclical,Resorts & Casinos,SP500
+MCHP,32.27,02/04/2027,Technology,Semiconductors,SP500
+COP,146.07,02/04/2027,Energy,Oil & Gas E&P,SP500
+CAH,61.04,02/04/2027,Healthcare,Medical Distribution,SP500
+TEAM,30.84,02/04/2027,Technology,Software - Application,
+AEHR,1.59,02/04/2027,Technology,Semiconductor Equipment & Materials,
+WTW,31.54,02/04/2027,Financial Services,Insurance Brokers,SP500
+MPWR,67.43,02/04/2027,Technology,Semiconductors,SP500
+RBLX,49.71,02/04/2027,Communication Services,Electronic Gaming & Multimedia,
+GEN,18.02,02/04/2027,Technology,Software - Infrastructure,SP500
+CMI,58.09,02/04/2027,Industrials,Specialty Industrial Machinery,SP500
+NWSA,13.78,02/04/2027,Communication Services,Entertainment,SP500
+CLSK,1.16,02/04/2027,Financial Services,Capital Markets,
+KKR,78.93,02/04/2027,Financial Services,Asset Management,SP500
+CMS,21.29,02/04/2027,Utilities,Utilities - Regulated Electric,SP500
+ICE,97.01,02/04/2027,Financial Services,Financial Data & Stock Exchanges,SP500
+REG,13.59,02/04/2027,Real Estate,REIT - Retail,SP500
+ENTG,23.11,02/04/2027,Technology,Semiconductor Equipment & Materials,
+ILMN,33.99,02/04/2027,Healthcare,Diagnostics & Research,SP500
+SNA,17.29,02/04/2027,Industrials,Tools & Accessories,SP500
+BE,56.77,02/04/2027,Industrials,Electrical Equipment & Parts,SP500
+CPT,9.68,02/04/2027,Real Estate,REIT - Residential,SP500
+FOX,25.98,02/04/2027,Communication Services,Entertainment,SP500
+CI,65.19,02/04/2027,Healthcare,Healthcare Plans,SP500
+ROK,41.74,02/04/2027,Industrials,Specialty Industrial Machinery,SP500
+LIN,223.99,02/04/2027,Basic Materials,Specialty Chemicals,SP500
+HII,11.55,02/04/2027,Industrials,Aerospace & Defense,SP500
+FOXA,39.22,02/04/2027,Communication Services,Entertainment,SP500
+RDDT,18.89,02/04/2027,Communication Services,Internet Content & Information,SP500
+TPR,23.39,02/04/2027,Consumer Cyclical,Luxury Goods,SP500
+BMY,109.28,02/04/2027,Healthcare,Drug Manufacturers - General,SP500
+NWS,15.52,02/04/2027,Communication Services,Entertainment,SP500
+IREN,5.22,02/04/2027,Financial Services,Capital Markets,
+AER,25.7,02/05/2027,Industrials,Rental & Leasing Services,
+KIM,16.17,02/05/2027,Real Estate,REIT - Retail,SP500
+CBOE,37.93,02/05/2027,Financial Services,Financial Data & Stock Exchanges,SP500
+BIIB,44.18,02/05/2027,Healthcare,Drug Manufacturers - General,SP500
+L,20.67,02/08/2027,Financial Services,Insurance - Property & Casualty,SP500
+ON,25.17,02/08/2027,Technology,Semiconductors,SP500
+ACGL,32.25,02/08/2027,Financial Services,Insurance - Diversified,SP500
+CLF,6.12,02/08/2027,Basic Materials,Steel,
+MNDY,2.69,02/08/2027,Technology,Software - Application,
+TSN,21.82,02/08/2027,Consumer Defensive,Farm Products,SP500
+CINF,26.5,02/08/2027,Financial Services,Insurance - Property & Casualty,SP500
+LSCC,24.25,02/08/2027,Technology,Semiconductors,
+PFG,19.63,02/08/2027,Financial Services,Asset Management,SP500
+APO,62.79,02/08/2027,Financial Services,Asset Management,SP500
+ANET,257.87,02/09/2027,Technology,Computer Hardware,SP500
+BDX,56.28,02/09/2027,Healthcare,Medical Instruments & Supplies,SP500
+PTC,21.42,02/09/2027,Technology,Software - Application,SP500
+EW,61.35,02/09/2027,Healthcare,Medical Devices,SP500
+AIZ,14.54,02/09/2027,Financial Services,Insurance - Property & Casualty,SP500
+Z,6.12,02/09/2027,Communication Services,Internet Content & Information,
+DD,19.74,02/09/2027,Basic Materials,Specialty Chemicals,SP500
+ECL,83.28,02/09/2027,Basic Materials,Specialty Chemicals,SP500
+SPGI,129.94,02/09/2027,Financial Services,Financial Data & Stock Exchanges,SP500
+DUK,96.62,02/09/2027,Utilities,Utilities - Regulated Electric,SP500
+DGX,29.55,02/09/2027,Healthcare,Diagnostics & Research,SP500
+SPOT,125.88,02/09/2027,Communication Services,Internet Content & Information,
+NET,124.9,02/09/2027,Technology,Software - Infrastructure,
+GT,0.87,02/09/2027,Consumer Cyclical,Auto Parts,
+CNC,29.44,02/09/2027,Healthcare,Healthcare Plans,SP500
+LDOS,16.28,02/09/2027,Technology,Information Technology Services,SP500
+TRMB,12.72,02/09/2027,Technology,Scientific & Technical Instruments,SP500
+KO,400.68,02/09/2027,Consumer Defensive,Beverages - Non-Alcoholic,SP500
+MAR,101.91,02/09/2027,Consumer Cyclical,Lodging,SP500
+TTWO,37.74,02/09/2027,Communication Services,Electronic Gaming & Multimedia,SP500
+MAS,14.87,02/09/2027,Industrials,Building Products & Equipment,SP500
+GILD,192.55,02/09/2027,Healthcare,Drug Manufacturers - General,SP500
+WELL,185.72,02/09/2027,Real Estate,REIT - Healthcare Facilities,SP500
+WMB,86.01,02/09/2027,Energy,Oil & Gas Midstream,SP500
+GLXY,3.48,02/09/2027,Financial Services,Capital Markets,
+MSI,89.65,02/09/2027,Technology,Communication Equipment,SP500
+INCY,23.7,02/09/2027,Healthcare,Biotechnology,SP500
+CVS,98.19,02/09/2027,Healthcare,Healthcare Plans,SP500
+XYL,20.82,02/09/2027,Industrials,Specialty Industrial Machinery,SP500
+SPCX,1999.27,02/09/2027,Industrials,Aerospace & Defense,
+HAS,16.49,02/09/2027,Consumer Cyclical,Leisure,SP500
+ZBRA,14.63,02/09/2027,Technology,Communication Equipment,SP500
+UPST,1.63,02/09/2027,Financial Services,Credit Services,
+VRT,69.75,02/10/2027,Industrials,Electrical Equipment & Parts,SP500
+UDR,13.45,02/10/2027,Real Estate,REIT - Residential,SP500
+HOOD,58.17,02/10/2027,Financial Services,Capital Markets,SP500
+ARMK,15.1,02/10/2027,Industrials,Specialty Business Services,
+ROL,17.31,02/10/2027,Consumer Cyclical,Personal Services,SP500
+TYL,16.02,02/10/2027,Technology,Software - Application,SP500
+PURR,2.11,02/10/2027,Financial Services,Capital Markets,
+WAT,47.21,02/10/2027,Healthcare,Diagnostics & Research,SP500
+WAB,46.62,02/10/2027,Industrials,Railroads,SP500
+LYFT,5.47,02/10/2027,Technology,Software - Application,
+SN,34.19,02/10/2027,Consumer Cyclical,"Furnishings, Fixtures & Appliances",SP500
+BWA,9.56,02/10/2027,Consumer Cyclical,Auto Parts,
+CGNX,7.98,02/10/2027,Technology,Scientific & Technical Instruments,
+PSN,5.98,02/10/2027,Technology,Information Technology Services,
+SNDK,104.74,02/10/2027,Technology,Computer Hardware,SP500
+SHOP,216.47,02/10/2027,Technology,Software - Application,
+U,20.61,02/10/2027,Technology,Software - Application,
+SW,19.65,02/10/2027,Consumer Cyclical,Packaging & Containers,SP500
+GFS,20.95,02/10/2027,Technology,Semiconductors,
+HUBS,7.94,02/10/2027,Technology,Software - Application,
+ZBH,19.71,02/10/2027,Healthcare,Medical Devices,SP500
+OSCR,7.48,02/10/2027,Healthcare,Healthcare Plans,
+GMAB,32.25,02/10/2027,Healthcare,Biotechnology,
+ORLY,68.92,02/10/2027,Consumer Cyclical,Auto Parts,SP500
+F,45.64,02/10/2027,Consumer Cyclical,Auto Manufacturers,SP500
+MLM,38.47,02/10/2027,Basic Materials,Building Materials,SP500
+IFF,19.53,02/10/2027,Basic Materials,Specialty Chemicals,SP500
+HUM,51.15,02/10/2027,Healthcare,Healthcare Plans,SP500
+MET,54.04,02/10/2027,Financial Services,Insurance - Life,SP500
+HST,16.44,02/10/2027,Real Estate,REIT - Hotel & Motel,SP500
+HLT,77.94,02/10/2027,Consumer Cyclical,Lodging,SP500
+APP,148.5,02/10/2027,Communication Services,Advertising Agencies,SP500
+AEE,29.03,02/10/2027,Utilities,Utilities - Regulated Electric,SP500
+NI,20.0,02/10/2027,Utilities,Utilities - Regulated Gas,SP500
+GNRC,12.89,02/10/2027,Industrials,Specialty Industrial Machinery,SP500
+ALB,9.23,02/10/2027,Basic Materials,Specialty Chemicals,SP500
+KHC,27.6,02/10/2027,Consumer Defensive,Packaged Foods,SP500
+FISV,25.07,02/10/2027,Unknown,Unknown,SP500
+AIG,38.0,02/10/2027,Financial Services,Insurance - Diversified,SP500
+BSX,66.26,02/10/2027,Healthcare,Medical Devices,SP500
+EQIX,102.39,02/10/2027,Real Estate,REIT - Specialty,SP500
+PEP,185.47,02/10/2027,Consumer Defensive,Beverages - Non-Alcoholic,SP500
+CSCO,473.69,02/10/2027,Technology,Communication Equipment,SP500
+EXC,44.28,02/11/2027,Utilities,Utilities - Regulated Electric,SP500
+DDOG,67.26,02/11/2027,Technology,Software - Application,SP500
+DE,162.86,02/11/2027,Industrials,Farm & Heavy Construction Machinery,SP500
+IRM,32.66,02/11/2027,Real Estate,REIT - Specialty,SP500
+IQV,44.09,02/11/2027,Healthcare,Diagnostics & Research,SP500
+VALE,40.17,02/11/2027,Basic Materials,Other Industrial Metals & Mining,
+BROS,4.44,02/11/2027,Consumer Cyclical,Restaurants,
+TWLO,27.71,02/11/2027,Technology,Software - Infrastructure,SP500
+IR,31.69,02/11/2027,Industrials,Specialty Industrial Machinery,SP500
+AEM,83.42,02/11/2027,Basic Materials,Gold,
+CROX,6.56,02/11/2027,Consumer Cyclical,Footwear & Accessories,
+BIRK,4.17,02/11/2027,Consumer Cyclical,Footwear & Accessories,
+RIVN,17.24,02/11/2027,Consumer Cyclical,Auto Manufacturers,
+NBIS,27.36,02/11/2027,Communication Services,Internet Content & Information,
+ES,25.8,02/11/2027,Utilities,Utilities - Regulated Electric,SP500
+ZTS,31.03,02/11/2027,Healthcare,Drug Manufacturers - Specialty & Generic,SP500
+ETR,48.29,02/11/2027,Utilities,Utilities - Regulated Electric,SP500
+DKNG,7.82,02/11/2027,Consumer Cyclical,Gambling,
+VRTX,131.06,02/11/2027,Healthcare,Biotechnology,SP500
+AEP,66.18,02/11/2027,Utilities,Utilities - Regulated Electric,SP500
+AMAT,240.0,02/11/2027,Technology,Semiconductor Equipment & Materials,SP500
+DXCM,29.04,02/11/2027,Healthcare,Medical Devices,SP500
+VMRK,51.14,02/11/2027,Real Estate,REIT - Residential,SP500
+WYNN,8.14,02/11/2027,Consumer Cyclical,Resorts & Casinos,SP500
+H,16.93,02/11/2027,Consumer Cyclical,Lodging,
+DLR,64.59,02/11/2027,Real Estate,REIT - Specialty,SP500
+FRT,9.33,02/11/2027,Real Estate,REIT - Retail,SP500
+PINS,10.91,02/11/2027,Communication Services,Internet Content & Information,
+EXPE,27.26,02/11/2027,Consumer Cyclical,Travel Services,SP500
+BAX,13.2,02/11/2027,Healthcare,Medical Instruments & Supplies,SP500
+CALY,2.99,02/11/2027,Consumer Cyclical,Leisure,
+TOST,18.26,02/11/2027,Technology,Software - Infrastructure,
+CBRE,37.82,02/11/2027,Real Estate,Real Estate Services,SP500
+PCG,31.78,02/11/2027,Utilities,Utilities - Regulated Electric,SP500
+COIN,22.92,02/11/2027,Financial Services,Financial Data & Stock Exchanges,SP500
+ABNB,108.73,02/11/2027,Consumer Cyclical,Travel Services,SP500
+PSA,60.36,02/11/2027,Real Estate,REIT - Industrial,SP500
+COHU,1.95,02/11/2027,Technology,Semiconductor Equipment & Materials,
+MCD,196.91,02/11/2027,Consumer Cyclical,Restaurants,SP500
+CRSP,3.79,02/11/2027,Healthcare,Biotechnology,
+FROG,13.89,02/11/2027,Technology,Software - Application,
+CCJ,28.0,02/12/2027,Energy,Uranium,
+MRNA,89.35,02/12/2027,Healthcare,Biotechnology,SP500
+BHP,179.94,02/15/2027,Basic Materials,Other Industrial Metals & Mining,
+RSG,73.59,02/16/2027,Industrials,Waste Management,SP500
+VMC,35.74,02/16/2027,Basic Materials,Building Materials,SP500
+GPC,15.52,02/16/2027,Consumer Cyclical,Auto Parts,SP500
+CE,4.48,02/16/2027,Basic Materials,Chemicals,
+EXPD,25.37,02/16/2027,Industrials,Integrated Freight & Logistics,SP500
+EXE,18.52,02/16/2027,Energy,Oil & Gas E&P,SP500
+CZR,5.98,02/16/2027,Consumer Cyclical,Resorts & Casinos,
+FE,25.86,02/16/2027,Utilities,Utilities - Regulated Electric,SP500
+DTE,27.52,02/16/2027,Utilities,Utilities - Regulated Electric,SP500
+PANW,373.78,02/16/2027,Technology,Software - Infrastructure,SP500
+ALLE,15.14,02/16/2027,Industrials,Security & Protection Services,SP500
+TOL,11.56,02/16/2027,Consumer Cyclical,Residential Construction,
+DVN,44.94,02/16/2027,Energy,Oil & Gas E&P,SP500
+HUN,1.27,02/16/2027,Basic Materials,Chemicals,
+SEDG,1.19,02/17/2027,Technology,Solar,
+BABA,206.43,02/17/2027,Consumer Cyclical,Internet Retail,
+INVH,15.67,02/17/2027,Real Estate,REIT - Residential,SP500
+CRL,16.23,02/17/2027,Healthcare,Diagnostics & Research,SP500
+TPL,17.97,02/17/2027,Energy,Oil & Gas E&P,SP500
+CF,15.42,02/17/2027,Basic Materials,Agricultural Inputs,SP500
+OMC,23.22,02/17/2027,Communication Services,Advertising Agencies,SP500
+PODD,9.64,02/17/2027,Healthcare,Medical Devices,SP500
+CRH,56.09,02/17/2027,Basic Materials,Building Materials,SP500
+OXY,48.33,02/17/2027,Energy,Oil & Gas E&P,SP500
+EIX,24.06,02/17/2027,Utilities,Utilities - Regulated Electric,SP500
+DASH,72.4,02/17/2027,Consumer Cyclical,Internet Retail,SP500
+AWK,30.46,02/17/2027,Utilities,Utilities - Regulated Water,SP500
+ADI,163.74,02/17/2027,Technology,Semiconductors,SP500
+CAKE,4.74,02/17/2027,Consumer Cyclical,Restaurants,
+CVNA,84.66,02/17/2027,Consumer Cyclical,Auto & Truck Dealerships,SP500
+GRMN,52.65,02/17/2027,Technology,Scientific & Technical Instruments,SP500
+AGI,11.3,02/17/2027,Basic Materials,Gold,
+NDSN,18.14,02/17/2027,Industrials,Specialty Industrial Machinery,SP500
+VRSK,26.54,02/17/2027,Industrials,Consulting Services,SP500
+GPN,22.5,02/17/2027,Industrials,Specialty Business Services,SP500
+MCO,80.01,02/17/2027,Financial Services,Financial Data & Stock Exchanges,SP500
+CSTM,2.76,02/17/2027,Basic Materials,Aluminum,
+FIG,7.98,02/17/2027,Technology,Software - Application,
+WING,4.03,02/17/2027,Consumer Cyclical,Restaurants,
+FIX,40.34,02/18/2027,Industrials,Engineering & Construction,SP500
+TXRH,11.74,02/18/2027,Consumer Cyclical,Restaurants,
+PWR,91.31,02/18/2027,Industrials,Engineering & Construction,SP500
+CENX,2.55,02/18/2027,Basic Materials,Aluminum,
+RIO,121.47,02/18/2027,Basic Materials,Other Industrial Metals & Mining,
+LYV,45.37,02/18/2027,Communication Services,Entertainment,SP500
+WMT,945.7,02/18/2027,Consumer Defensive,Discount Stores,SP500
+CNP,25.68,02/18/2027,Utilities,Utilities - Regulated Electric,SP500
+CDNS,84.3,02/18/2027,Technology,Software - Application,SP500
+TRGP,62.3,02/18/2027,Energy,Oil & Gas Midstream,SP500
+W,12.76,02/18/2027,Consumer Cyclical,Internet Retail,
+POOL,7.19,02/18/2027,Industrials,Industrial Distribution,
+HWM,93.43,02/18/2027,Industrials,Aerospace & Defense,SP500
+LNT,17.86,02/18/2027,Utilities,Utilities - Regulated Electric,SP500
+CPRT,28.65,02/18/2027,Industrials,Specialty Business Services,SP500
+NEM,106.89,02/18/2027,Basic Materials,Gold,SP500
+AKAM,15.92,02/18/2027,Technology,Software - Infrastructure,SP500
+OPEN,0.85,02/18/2027,Real Estate,Real Estate Services,
+ED,42.14,02/18/2027,Utilities,Utilities - Regulated Electric,SP500
+EVRG,18.91,02/18/2027,Utilities,Utilities - Regulated Electric,SP500
+FND,4.56,02/18/2027,Consumer Cyclical,Home Improvement Retail,
+WST,26.58,02/18/2027,Healthcare,Medical Instruments & Supplies,SP500
+EXR,33.84,02/18/2027,Real Estate,REIT - Industrial,SP500
+BLDR,5.02,02/18/2027,Industrials,Building Products & Equipment,
+PPL,24.41,02/19/2027,Utilities,Utilities - Regulated Electric,SP500
+RKT,44.04,02/22/2027,Financial Services,Mortgage Finance,SP500
+ALSN,9.99,02/22/2027,Consumer Cyclical,Auto Parts,
+OKE,53.92,02/22/2027,Energy,Oil & Gas Midstream,SP500
+D,55.77,02/22/2027,Utilities,Utilities - Regulated Electric,SP500
+BMRN,12.63,02/22/2027,Healthcare,Biotechnology,
+ERIE,13.07,02/22/2027,Financial Services,Insurance Brokers,SP500
+FANG,45.39,02/22/2027,Energy,Oil & Gas E&P,SP500
+DPZ,11.91,02/22/2027,Consumer Cyclical,Restaurants,SP500
+CWH,0.43,02/23/2027,Consumer Cyclical,Auto & Truck Dealerships,
+CSGP,12.01,02/23/2027,Real Estate,Real Estate Services,SP500
+SHLS,1.11,02/23/2027,Technology,Solar,
+TEM,11.67,02/23/2027,Healthcare,Health Information Services,
+O,55.29,02/23/2027,Real Estate,REIT - Retail,SP500
+CAVA,6.39,02/23/2027,Consumer Cyclical,Restaurants,
+ELAN,13.62,02/23/2027,Healthcare,Drug Manufacturers - Specialty & Generic,
+HPQ,25.12,02/23/2027,Technology,Computer Hardware,SP500
+LH,30.83,02/23/2027,Healthcare,Diagnostics & Research,SP500
+HD,327.83,02/23/2027,Consumer Cyclical,Home Improvement Retail,SP500
+KTOS,5.94,02/23/2027,Industrials,Aerospace & Defense,
+MDT,115.83,02/23/2027,Healthcare,Medical Devices,SP500
+HSIC,9.29,02/23/2027,Healthcare,Medical Distribution,SP500
+BEAM,2.79,02/23/2027,Healthcare,Biotechnology,
+KEYS,53.49,02/23/2027,Technology,Scientific & Technical Instruments,SP500
+FSLR,15.11,02/23/2027,Technology,Solar,SP500
+MOS,6.64,02/23/2027,Basic Materials,Agricultural Inputs,SP500
+AMT,90.72,02/23/2027,Real Estate,REIT - Specialty,SP500
+CIFR,3.01,02/23/2027,Technology,Information Technology Services,
+FIS,11.85,02/23/2027,Technology,Information Technology Services,SP500
+EOG,69.61,02/23/2027,Energy,Oil & Gas E&P,SP500
+EQT,28.44,02/23/2027,Energy,Oil & Gas E&P,SP500
+KDP,46.15,02/23/2027,Consumer Defensive,Beverages - Non-Alcoholic,SP500
+WDAY,38.15,02/23/2027,Technology,Software - Application,SP500
+SKYD,38.54,02/24/2027,Communication Services,Entertainment,SP500
+CEG,88.61,02/24/2027,Utilities,Utilities - Independent Power Producers,SP500
+SNOW,100.04,02/24/2027,Technology,Software - Application,
+SEZL,4.97,02/24/2027,Financial Services,Credit Services,
+LOW,120.91,02/24/2027,Consumer Cyclical,Home Improvement Retail,SP500
+A,51.69,02/24/2027,Healthcare,Diagnostics & Research,SP500
+CRM,124.79,02/24/2027,Technology,Software - Application,SP500
+NRG,21.8,02/24/2027,Utilities,Utilities - Independent Power Producers,SP500
+BKNG,108.65,02/24/2027,Consumer Cyclical,Travel Services,SP500
+SNPS,85.95,02/24/2027,Technology,Software - Infrastructure,SP500
+NVDA,2958.72,02/24/2027,Technology,Semiconductors,SP500
+TJX,152.98,02/24/2027,Consumer Cyclical,Apparel Retail,SP500
+UHS,10.54,02/24/2027,Healthcare,Medical Care Facilities,SP500
+IMAX,2.73,02/24/2027,Communication Services,Entertainment,
+TKO,41.74,02/24/2027,Communication Services,Entertainment,SP500
+CYTK,6.74,02/24/2027,Healthcare,Biotechnology,
+HONA,52.78,02/24/2027,Industrials,Aerospace & Defense,SP500
+AXON,31.86,02/24/2027,Industrials,Aerospace & Defense,SP500
+EBAY,44.43,02/24/2027,Consumer Cyclical,Internet Retail,SP500
+APA,12.78,02/24/2027,Energy,Oil & Gas E&P,SP500
+VICI,25.63,02/24/2027,Real Estate,REIT - Diversified,SP500
+P,40.54,02/24/2027,Technology,Computer Hardware,SP500
+CRCL,10.44,02/24/2027,Financial Services,Capital Markets,
+WULF,5.05,02/25/2027,Financial Services,Capital Markets,
+NVAX,1.15,02/25/2027,Healthcare,Biotechnology,
+NOMD,1.62,02/25/2027,Consumer Defensive,Packaged Foods,
+BIDU,20.88,02/25/2027,Communication Services,Internet Content & Information,
+UUUU,1.36,02/25/2027,Energy,Uranium,
+ZS,43.03,02/25/2027,Technology,Software - Infrastructure,
+DUOL,7.76,02/25/2027,Technology,Software - Application,
+RUN,1.73,02/25/2027,Technology,Solar,
+RKLB,36.2,02/25/2027,Industrials,Aerospace & Defense,
+ADSK,45.1,02/25/2027,Technology,Software - Application,SP500
+SOUN,1.14,02/25/2027,Technology,Software - Application,
+NTLA,1.29,02/25/2027,Healthcare,Biotechnology,
+ZM,25.88,02/25/2027,Technology,Software - Application,
+HUT,6.87,02/25/2027,Financial Services,Capital Markets,
+CRWV,26.56,02/25/2027,Technology,Software - Infrastructure,
+ETSY,6.4,02/25/2027,Consumer Cyclical,Internet Retail,
+MNST,86.01,02/25/2027,Consumer Defensive,Beverages - Non-Alcoholic,SP500
+VTRS,22.12,02/25/2027,Healthcare,Drug Manufacturers - Specialty & Generic,SP500
+GDDY,11.56,02/25/2027,Technology,Software - Infrastructure,SP500
+SHAK,2.78,02/25/2027,Consumer Cyclical,Restaurants,
+LKQ,4.46,02/25/2027,Consumer Cyclical,Auto Parts,
+VST,44.21,02/25/2027,Utilities,Utilities - Independent Power Producers,SP500
+EME,28.6,02/25/2027,Industrials,Engineering & Construction,SP500
+HRL,10.02,02/25/2027,Consumer Defensive,Packaged Foods,SP500
+INTU,71.11,02/25/2027,Technology,Software - Application,SP500
+MARA,1.69,02/25/2027,Financial Services,Capital Markets,
+RY,243.93,02/25/2027,Financial Services,Banks - Diversified,
+PZZA,0.52,02/25/2027,Consumer Cyclical,Restaurants,
+CELH,8.55,02/25/2027,Consumer Defensive,Beverages - Non-Alcoholic,
+DELL,201.21,02/25/2027,Technology,Computer Hardware,SP500
+TD,172.34,02/25/2027,Financial Services,Banks - Diversified,
+SOLV,14.76,02/25/2027,Healthcare,Medical Instruments & Supplies,SP500
+PENN,2.4,02/25/2027,Consumer Cyclical,Resorts & Casinos,
+SJM,13.3,02/25/2027,Consumer Defensive,Packaged Foods,SP500
+SRE,50.62,02/25/2027,Utilities,Utilities - Diversified,SP500
+MELI,71.91,02/25/2027,Consumer Cyclical,Internet Retail,
+PNW,11.96,02/25/2027,Utilities,Utilities - Regulated Electric,SP500
+PEG,35.83,02/25/2027,Utilities,Utilities - Regulated Electric,SP500
+MP,5.8,02/25/2027,Basic Materials,Other Industrial Metals & Mining,
+TECK,24.96,02/25/2027,Basic Materials,Copper,
+Q,23.02,02/25/2027,Technology,Semiconductor Equipment & Materials,SP500
+SO,105.65,02/25/2027,Utilities,Utilities - Regulated Electric,SP500
+SQM,13.73,02/26/2027,Basic Materials,Specialty Chemicals,
+AMR,1.67,02/26/2027,Basic Materials,Coking Coal,
+XYZ,43.99,03/01/2027,Technology,Software - Infrastructure,SP500
+RIOT,6.28,03/01/2027,Financial Services,Capital Markets,
+FERG,45.62,03/01/2027,Industrials,Industrial Distribution,SP500
+OUST,1.92,03/01/2027,Technology,Electronic Components,
+ASTS,9.22,03/01/2027,Technology,Communication Equipment,
+HIMS,2.92,03/01/2027,Healthcare,Drug Manufacturers - Specialty & Generic,
+NCLH,8.21,03/01/2027,Consumer Cyclical,Travel Services,SP500
+ECHO,27.59,03/01/2027,Communication Services,Telecom Services,SP500
+SBAC,19.22,03/01/2027,Real Estate,REIT - Specialty,SP500
+POET,0.67,03/01/2027,Technology,Semiconductors,
+CORZ,3.45,03/01/2027,Technology,Software - Infrastructure,
+BRK-B,1185.84,03/01/2027,Financial Services,Insurance - Diversified,SP500
+BNTX,20.62,03/02/2027,Healthcare,Biotechnology,
+AVAV,6.27,03/02/2027,Industrials,Aerospace & Defense,
+HPE,58.27,03/02/2027,Technology,Communication Equipment,SP500
+STAA,1.2,03/02/2027,Healthcare,Medical Instruments & Supplies,
+CRWD,242.32,03/02/2027,Technology,Software - Infrastructure,SP500
+AZO,46.64,03/02/2027,Consumer Cyclical,Auto Parts,SP500
+ONON,9.55,03/02/2027,Consumer Cyclical,Footwear & Accessories,
+SE,43.6,03/02/2027,Consumer Cyclical,Internet Retail,
+MDB,20.87,03/02/2027,Technology,Software - Infrastructure,
+GTLB,8.19,03/02/2027,Technology,Software - Infrastructure,
+BBY,19.48,03/02/2027,Consumer Cyclical,Specialty Retail,SP500
+AI,0.76,03/03/2027,Technology,Software - Infrastructure,
+AVGO,1721.75,03/03/2027,Technology,Semiconductors,SP500
+OKTA,36.66,03/03/2027,Technology,Software - Infrastructure,SP500
+TGT,73.51,03/03/2027,Consumer Defensive,Discount Stores,SP500
+BF-B,12.67,03/03/2027,Consumer Defensive,Beverages - Wineries & Distilleries,SP500
+AEO,3.23,03/03/2027,Consumer Cyclical,Apparel Retail,
+ANF,7.58,03/03/2027,Consumer Cyclical,Apparel Retail,
+CRDO,17.52,03/03/2027,Technology,Semiconductors,
+CHPT,0.25,03/03/2027,Consumer Cyclical,Specialty Retail,
+COST,449.8,03/04/2027,Consumer Defensive,Discount Stores,SP500
+ROST,62.97,03/04/2027,Consumer Cyclical,Apparel Retail,SP500
+MRVL,143.23,03/04/2027,Technology,Semiconductors,SP500
+SWBI,0.89,03/04/2027,Industrials,Aerospace & Defense,
+NTAP,34.72,03/04/2027,Technology,Software - Infrastructure,SP500
+JD,35.46,03/04/2027,Consumer Cyclical,Internet Retail,
+BURL,13.89,03/04/2027,Consumer Cyclical,Apparel Retail,
+RGTI,3.57,03/04/2027,Technology,Computer Hardware,
+KR,39.26,03/04/2027,Consumer Defensive,Grocery Stores,SP500
+CASY,27.61,03/08/2027,Consumer Cyclical,Specialty Retail,SP500
+ZIM,3.95,03/08/2027,Industrials,Marine Shipping,
+UEC,2.55,03/09/2027,Energy,Uranium,
+NIO,6.31,03/09/2027,Consumer Cyclical,Auto Manufacturers,
+DKS,10.68,03/09/2027,Consumer Cyclical,Specialty Retail,
+VEEV,43.62,03/10/2027,Healthcare,Health Information Services,SP500
+BULL,2.01,03/10/2027,Technology,Software - Application,
+FNV,48.18,03/10/2027,Basic Materials,Gold,
+PATH,4.7,03/10/2027,Technology,Software - Infrastructure,
+DG,29.98,03/11/2027,Consumer Defensive,Discount Stores,SP500
+ORCL,350.49,03/11/2027,Technology,Software - Infrastructure,SP500
+ADBE,78.34,03/11/2027,Technology,Software - Application,SP500
+COO,11.02,03/11/2027,Healthcare,Medical Instruments & Supplies,SP500
+CIEN,39.61,03/11/2027,Technology,Communication Equipment,SP500
+WPM,59.98,03/11/2027,Basic Materials,Gold,
+ULTA,25.97,03/11/2027,Consumer Cyclical,Specialty Retail,SP500
+SMTC,10.83,03/15/2027,Technology,Semiconductors,
+DLTR,27.28,03/15/2027,Consumer Defensive,Discount Stores,SP500
+DOCU,14.99,03/16/2027,Technology,Software - Application,
+LULU,9.77,03/16/2027,Consumer Cyclical,Apparel Retail,SP500
+WSM,21.34,03/17/2027,Consumer Cyclical,Specialty Retail,SP500
+M,4.6,03/17/2027,Consumer Cyclical,Department Stores,
+CBRS,31.01,03/18/2027,Technology,Semiconductors,
+CSIQ,0.29,03/18/2027,Technology,Solar,
+ONDS,2.23,03/22/2027,Technology,Communication Equipment,
+JKS,0.37,03/24/2027,Technology,Solar,
+WYFI,0.44,03/25/2027,Technology,Information Technology Services,
+PDD,123.17,03/25/2027,Consumer Cyclical,Internet Retail,
+USAR,1.67,03/29/2027,Basic Materials,Other Industrial Metals & Mining,
+RH,1.12,03/31/2027,Consumer Cyclical,Specialty Retail,
