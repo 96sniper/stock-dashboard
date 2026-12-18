@@ -1,0 +1,29 @@
+TICKER,DESCRIPTION,DATE,CLOSE,8_EMA,8_EMA_ABOVE_BELOW,8_EMA_SLOPE,8_EMA_20_SMA_CROSS,DAILY_CLOSE_ABV_BLW,WEEKLY_8_EMA_20_SMA_CROSS,WEEKLY_CLOSE_ABV_BLW,MONTHLY_CLOSE_ABV_BLW,TOTAL_SCORE
+KWEB,China Internet,2026-12-17,21.790000915527344,21.79,Above,Upward,Above,Below,Below,Above,Below,57
+FXI,China Large-Caps,2026-12-17,30.43000030517578,30.78,Below,Downward,Below,Above,Below,Below,Below,14
+SLV,Silver,2026-12-17,39.290000915527344,39.22,Above,Upward,Below,Above,Below,Above,Below,57
+GLD,Gold,2026-12-17,339.19000244140625,339.16,Above,Upward,Above,Above,Below,Above,Below,71
+URA,Uranium,2026-12-17,30.09000015258789,29.25,Above,Upward,Above,Above,Below,Below,Below,57
+TAN,Solar,2026-12-17,38.529998779296875,37.38,Above,Upward,Above,Above,Below,Above,Below,71
+EEM,Emerging Markets,2026-12-17,57.529998779296875,57.0,Above,Upward,Below,Above,Below,Below,Below,43
+GDX,Gold Miners,2026-12-17,77.26000213623047,77.81,Below,Downward,Above,Above,Below,Below,Below,29
+ICLN,Clean Energy,2026-12-17,14.920000076293945,14.63,Above,Upward,Below,Above,Below,Below,Below,43
+COPX,Copper Miners,2026-12-17,61.38999938964844,60.62,Above,Upward,Below,Above,Below,Below,Below,43
+TNX,10-Year Yield,2026-12-17,4.970999717712402,4.92,Above,Upward,Below,Above,Above,Below,Above,71
+TBT,Short Treasuries,2026-12-17,39.150001525878906,38.41,Above,Upward,Below,Above,Below,Below,Above,57
+MJ,Marijuana,2026-12-17,18.8700008392334,18.8,Above,Upward,Below,Above,Below,Below,Below,43
+UGA,Gasoline,2026-12-17,115.37000274658203,113.52,Above,Upward,Below,Above,Below,Below,Below,43
+TLT,Long Treasuries,2026-12-17,80.58000183105469,81.35,Below,Downward,Above,Below,Below,Above,Below,29
+HYG,High-Yield Bonds,2026-12-17,76.26000213623047,76.17,Above,Upward,Below,Above,Below,Below,Below,43
+JNK,High-Yield Bonds,2026-12-17,91.29000091552734,91.2,Above,Upward,Below,Above,Below,Below,Below,43
+DJP,Commodities,2026-12-17,45.75,45.39,Above,Upward,Below,Above,Below,Below,Below,43
+IBIT,Bitcoin,2026-12-17,26.049999237060547,26.66,Below,Downward,Below,Above,Below,Below,Below,14
+DRAM,Memory Chips,2026-12-17,44.400001525878906,41.17,Above,Upward,Above,Above,Below,Above,Below,71
+MAGS,Magnificent Seven,2026-12-17,64.75499725341797,63.5,Above,Upward,Below,Above,Below,Below,Below,43
+QQQE,Equal-Weight Nasdaq,2026-12-17,114.12999725341797,111.59,Above,Upward,Below,Above,Below,Below,Below,43
+RSP,Equal-Weight S&P,2026-12-17,212.57000732421875,212.16,Above,Upward,Below,Above,Below,Below,Below,43
+BUG,Cybersecurity,2026-12-17,56.63999938964844,54.87,Above,Upward,Above,Above,Above,Above,Above,100
+HACK,Cybersecurity,2026-12-17,142.35000610351562,137.95,Above,Upward,Above,Above,Above,Above,Above,100
+IFRA,Infrastructure,2026-12-17,56.119998931884766,56.1,Above,Upward,Below,Above,Below,Below,Below,43
+NCLD,Neocloud,2026-12-17,12.229999542236328,11.33,Above,Upward,Below,Above,Below,Above,Below,57
+ETHA,Ethereum,2026-12-17,33.689998626708984,32.92,Above,Upward,Below,Above,Below,Below,Below,43
