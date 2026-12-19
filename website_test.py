@@ -1305,7 +1305,7 @@ with tab_8ema_study:
             st.warning("Stock 8 EMA breadth chart not found. Run the combined analysis script to generate it.")
         ema_daily_path = latest_valid_png(os.path.join(base_dir, "stocks_8_ema_daily_net_*_graph.png"))
         if ema_daily_path:
-            show_chart(ema_daily_path)
+            st.image(ema_daily_path, use_container_width=True)
         else:
             st.warning("Daily stock 8 EMA chart not found. Run the combined analysis script to generate it.")
     with ema_full_data_tab:
@@ -1595,8 +1595,8 @@ with tab_ytd:
     )
 
     row_height = 24
-    ytd_sub_sector, ytd_sub_all, sub_tab_yearly, sub_tab_ytd, sub_tab_qtd, sub_tab_ytd_lines, sub_tab_datasets = st.tabs(
-        ["Sector ETFs", "All Stocks", "Yearly Table", "Year-to-Date", "Quarter-to-Date", "YTD Line Charts", "Full Datasets"]
+    ytd_sub_all, sub_tab_yearly, sub_tab_ytd, sub_tab_qtd, sub_tab_ytd_lines, sub_tab_datasets = st.tabs(
+        ["All Stocks", "Yearly Table", "Year-to-Date", "Quarter-to-Date", "YTD Line Charts", "Full Datasets"]
     )
     with sub_tab_ytd_lines:
         ytd_line_symbols = [
@@ -1615,54 +1615,6 @@ with tab_ytd:
             ["Sector ETFs", "Favorites", "Industry/Group YTD"]
         )
 
-    with ytd_sub_sector:
-        st.subheader("Sector ETFs")
-        if sector_matches:
-            latest_sector_file = max(sector_matches, key=os.path.getmtime)
-            try:
-                sector_df = pd.read_excel(latest_sector_file)
-                # --- %_FROM_ATH chart ---
-                ath_col = find_matching_column(sector_df, ["%_FROM_ATH", "PCT_FROM_ATH", "% From ATH", "pct_from_ath"])
-                ticker_col = find_matching_column(sector_df, ["Ticker", "TICKER", "Symbol", "SYMBOL"])
-                if ath_col and ticker_col:
-                    ath_df = sector_df[[ticker_col, ath_col]].dropna().copy()
-                    ath_df[ath_col] = pd.to_numeric(ath_df[ath_col], errors="coerce")
-                    ath_df = ath_df.dropna(subset=[ath_col])
-                    ath_df = ath_df.sort_values(by=ath_col, ascending=True)  # worst on left
-                    colors = ["#e74c3c" if v <= -20 else "#2ecc71" for v in ath_df[ath_col]]
-
-                    import matplotlib.pyplot as plt
-                    import matplotlib.ticker as mticker
-                    fig, ax = plt.subplots(figsize=(max(10, len(ath_df) * 0.7), 6))
-                    ax.bar(ath_df[ticker_col], ath_df[ath_col], color=colors, edgecolor="black", linewidth=0.5)
-                    ax.set_ylim(-100, 0)
-                    ax.yaxis.set_major_formatter(mticker.FuncFormatter(lambda x, _: f"{x:.0f}%"))
-                    ax.axhline(-20, color="#e74c3c", linestyle="--", linewidth=1, label="-20% threshold")
-                    ax.set_title("Sector ETFs — % From ATH", fontsize=14, fontweight="bold")
-                    ax.set_xlabel("Ticker")
-                    ax.set_ylabel("% From ATH")
-                    ax.legend(fontsize=9)
-                    ax.tick_params(axis="x", rotation=45)
-                    fig.patch.set_facecolor("#0e1117")
-                    ax.set_facecolor("#0e1117")
-                    ax.title.set_color("white")
-                    ax.xaxis.label.set_color("white")
-                    ax.yaxis.label.set_color("white")
-                    ax.tick_params(colors="white")
-                    for spine in ax.spines.values():
-                        spine.set_edgecolor("#444")
-                    ax.yaxis.set_major_formatter(mticker.FuncFormatter(lambda x, _: f"{x:.0f}%"))
-                    plt.tight_layout()
-                    st.pyplot(fig)
-                    plt.close(fig)
-                else:
-                    st.info("No `%_FROM_ATH` or `Ticker` column found in Sector ETF file for chart.")
-
-            except Exception as e:
-                st.error(f"⚠️ Failed to load sector ETF XLSX file: {e}")
-        else:
-            st.warning("Sector ETF YTD analysis file not found.")
-
     with ytd_sub_all:
         ath_breadth_path = latest_valid_png(os.path.join(base_dir, "stocks_ath_breadth_*_graph.png"))
         if ath_breadth_path:
@@ -1675,9 +1627,9 @@ with tab_ytd:
             st.warning("Stock ATH breadth chart not found. Run the combined analysis script to generate it.")
         ath_history_path = latest_valid_png(os.path.join(base_dir, "stocks_ath_history_*_graph.png"))
         if ath_history_path:
-            show_chart(ath_history_path)
+            st.image(ath_history_path, use_container_width=True)
             st.caption(
-                "Last four years: percentage of the current tracked stocks with an available daily close "
+                "Last ten years: percentage of the current tracked stocks with an available daily close "
                 "below -19.99% from their recorded high as of that day. "
                 "Available stocks vary by date; highs use up to 20 years of downloaded history."
             )
