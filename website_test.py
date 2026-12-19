@@ -457,14 +457,40 @@ with tab_trend_summary:
                         "DAILY_CLOSE_ABV_BLW", "WEEKLY_8_EMA_20_SMA_CROSS",
                         "WEEKLY_CLOSE_ABV_BLW", "MONTHLY_CLOSE_ABV_BLW",
                     ]
-                    stock_trends = stock_trends[["TICKER", "DATE", *trend_columns, "TOTAL_SCORE"]]
+                    macd_columns = [
+                        column for column in ("Daily_MACD_Extension", "Weekly_MACD_Extension")
+                        if column in stock_trends.columns
+                    ]
+                    if len(macd_columns) < 2:
+                        st.warning("MACD extension fields are missing from this CSV. Run the combined analysis script to update it.")
+                    trend_columns.extend(macd_columns)
+                    stock_trends = stock_trends[[
+                        "DAILY_CLOSE_ABV_BLW", "TICKER", "DATE",
+                        *[column for column in trend_columns if column != "DAILY_CLOSE_ABV_BLW"],
+                        "TOTAL_SCORE",
+                    ]]
                     if stock_trends.empty:
                         raise ValueError("The all-stock trend summary contains no ticker rows.")
                     unavailable = stock_trends[trend_columns].eq("Unavailable").any(axis=1)
                     if unavailable.any():
                         st.warning(f"Trend data unavailable for {int(unavailable.sum())} tickers; those rows are marked Unavailable.")
-                    st.caption("Short term: 8 EMA Above/Below, 8 EMA Slope, daily 8 EMA / 20 SMA, Daily. Longer term: weekly 8 EMA / 20 SMA, Weekly, Monthly. Total score is the percentage of available indicators that are Above or Upward; the current weekly candle may still be developing.")
-                    st.dataframe(stock_trends, use_container_width=True, hide_index=True)
+                    st.caption("TOTAL_SCORE = 50 × (1 + average signed score). Above, Upward, and Oversold = +1; Below, Downward, and Overbought = −1; Neither OB/OS = 0. Unavailable indicators and neutral close states are excluded. Weekly indicators include the developing candle.")
+                    styled_trends = stock_trends.style.apply(
+                        lambda column: column.map({
+                            "Overbought": "background-color: #FF0000; color: #000000",
+                            "Oversold": "background-color: #00B050; color: #000000",
+                            "Neither OB/OS": "background-color: #FFFF00; color: #000000",
+                        }).fillna(""),
+                        subset=macd_columns,
+                    ) if macd_columns else stock_trends
+                    st.dataframe(
+                        styled_trends, use_container_width=True, hide_index=True,
+                        column_config={
+                            "DAILY_CLOSE_ABV_BLW": "Daily Close Abv Blw",
+                            "8_EMA_ABOVE_BELOW": "Close Above or Below 8 EMA",
+                            "8_EMA_20_SMA_CROSS": "DAILY 8 EMA/20 SMA CROSS",
+                        },
+                    )
                 except (OSError, ValueError, KeyError, pd.errors.ParserError) as e:
                     st.error(f"Unable to load All Stocks trend summary: {e}")
                 continue
@@ -1464,10 +1490,9 @@ with tab_spy_analysis:
 
     base_dir = DATA_DIR
 
-    day_tab1, day_tab2, spy_projection_tab, day_tab3, day_tab4, day_tab5, day_tab6, spy_top_month_tab, spy_ath_tab = st.tabs([
+    day_tab1, day_tab2, day_tab3, day_tab4, day_tab5, day_tab6, spy_top_month_tab, spy_ath_tab = st.tabs([
         "Daily SPY Gain Chart",
         "SPY Daily Positive Count Ghart",
-        "Two-Week Projection",
         "Monthly Gain Chart",
         "Yearly Gain Chart",
         "SPY Last 10 Weeks",
@@ -1503,18 +1528,6 @@ with tab_spy_analysis:
             st.image(positive_count_path, use_container_width=True)
         else:
             st.warning("SPY Daily Positive Count Ghart image not found.")
-
-    with spy_projection_tab:
-        projection_path = os.path.join(base_dir, "SPY_Two_Week_Seasonality_Projection.png")
-        if os.path.exists(projection_path):
-            show_chart(projection_path, max_width=1850, max_height=650)
-            st.caption(
-                "Two calendar weeks of NYSE sessions. Blue dots compound the displayed historical "
-                "calendar-date average gains from the current SPY baseline; past-date dots are hypothetical. "
-                "Completed regular-hours hourly candles show actual prices. Historical patterns are not forecasts."
-            )
-        else:
-            st.warning("SPY two-week projection not found. Run the combined analysis script to generate it.")
 
     with day_tab3:
         for monthly_row in (["SPY", "QQQ", "IWM"], ["BTC", "CL1!"]):
@@ -1891,8 +1904,8 @@ with tab_fed_funds_spy:
 
     base_dir = DATA_DIR
 
-    fed_calendar_tab, yield_curve_tab, gdp_growth_tab, fed_datasets_tab = st.tabs(
-        ["Calendar", "Yield Curve", "GDP Growth", "Full Datasets"]
+    fed_calendar_tab, yield_curve_tab, gdp_growth_tab, two_year_fed_tab, fed_datasets_tab = st.tabs(
+        ["Calendar", "Yield Curve", "GDP Growth", "2-Year Yield vs Fed Funds", "Full Datasets"]
     )
     with gdp_growth_tab:
         gdp_growth_path = latest_valid_png(os.path.join(base_dir, "gdp_quarterly_growth_*.png"))
@@ -1900,6 +1913,14 @@ with tab_fed_funds_spy:
             show_chart(gdp_growth_path, max_width=1850, max_height=650)
         else:
             st.warning("GDP growth PNG not found. Run the combined analysis script to generate it.")
+    with two_year_fed_tab:
+        two_year_fed_path = latest_valid_png(
+            os.path.join(base_dir, "two_year_yield_fed_funds_*.png")
+        )
+        if two_year_fed_path:
+            show_chart(two_year_fed_path, max_width=1850, max_height=650)
+        else:
+            st.warning("2-year yield/Fed Funds PNG not found. Run the combined analysis script to generate it.")
     with yield_curve_tab:
         yield_curve_path = latest_valid_png(os.path.join(base_dir, "treasury_yield_curve_*.png"))
         if yield_curve_path:
