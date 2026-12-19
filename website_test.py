@@ -423,16 +423,39 @@ tab_trend_summary, tab1, tab_spy_vix, tab_spy_analysis, tab_ytd, tab_candle_stre
 ###############################################################################################################################################################
 
 with tab_intraday_statistics:
-    btc_hour_tab, btc_weekday_tab = st.tabs(["BTC Hourly", "BTC Weekdays"])
-    for stats_tab, prefix in (
-        (btc_hour_tab, "btc_hourly_average_gain"), (btc_weekday_tab, "btc_weekday_average_gain"),
-    ):
-        with stats_tab:
-            stats_path = latest_valid_png(os.path.join(DATA_DIR, f"{prefix}_*.png"))
-            if stats_path:
-                show_chart(stats_path, max_width=1850, max_height=700)
-            else:
-                st.warning("BTC statistics PNG not found. Run the combined analysis script to generate it.")
+    intraday_crypto_tab, intraday_spy_tab = st.tabs(["Crypto", "SPY"])
+    with intraday_crypto_tab:
+        crypto_stats = [
+            ("BTC Hourly Gain", "btc_hourly_average_gain"),
+            ("BTC Hourly % Positive", "btc_hourly_positive_rate"),
+            ("BTC Hourly Volume", "btc_hourly_average_volume"),
+            ("BTC Weekday Gain", "btc_weekday_average_gain"),
+            ("BTC Weekday % Positive", "btc_weekday_positive_rate"),
+        ]
+        for stats_tab, (_, prefix) in zip(
+            st.tabs([label for label, _ in crypto_stats]), crypto_stats,
+        ):
+            with stats_tab:
+                stats_path = latest_valid_png(os.path.join(DATA_DIR, f"{prefix}_*.png"))
+                if stats_path:
+                    show_chart(stats_path, max_width=1850, max_height=700)
+                else:
+                    st.warning("BTC statistics PNG not found. Run the combined analysis script to generate it.")
+    with intraday_spy_tab:
+        spy_stats = [
+            ("SPY Hourly Gain", "spy_hourly_average_gain"),
+            ("SPY Hourly % Positive", "spy_hourly_positive_rate"),
+            ("SPY Hourly Volume", "spy_hourly_average_volume"),
+        ]
+        for stats_tab, (_, prefix) in zip(
+            st.tabs([label for label, _ in spy_stats]), spy_stats,
+        ):
+            with stats_tab:
+                stats_path = latest_valid_png(os.path.join(DATA_DIR, f"{prefix}_*.png"))
+                if stats_path:
+                    show_chart(stats_path, max_width=1850, max_height=700)
+                else:
+                    st.warning("SPY statistics PNG not found. Run the combined analysis script to generate it.")
 
 with tab_trend_summary:
     summary_groups = [
