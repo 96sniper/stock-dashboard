@@ -416,8 +416,8 @@ DATA_DIR = resolve_data_dir()
 ####################################################################################################################################################################
 
 # Tabs
-tab_trend_summary, tab1, tab_spy_vix, tab_spy_analysis, tab_ytd, tab_candle_strength, tab_beta, tab_fed_funds_spy, tab2, tab3, tab8, tab_market_cap, tab9, tab_drawdown, tab_52_week, tab_intraday_statistics, tab11 = st.tabs([
-                                                          "Trend Summary", "Seasonality", "SPY/VIX Analysis", "Index Analysis", "YTD Analysis", "Candle Strength", "Price and Volume Stats", "Fed Funds Rate - SPY", "Tail Candles (D-W-M)", "Close Above/Below",
+tab_calendar, tab1, tab_spy_vix, tab_spy_analysis, tab_ytd, tab_candle_strength, tab_beta, tab_fed_funds_spy, tab2, tab3, tab8, tab_market_cap, tab9, tab_drawdown, tab_52_week, tab_intraday_statistics, tab11 = st.tabs([
+                                                          "Calendar", "Seasonality", "SPY/VIX Analysis", "Index Analysis", "YTD Analysis", "Candle Strength", "Price and Volume Stats", "Fed Funds Rate - SPY", "Tail Candles (D-W-M)", "Close Above/Below",
                                                           "Upcoming Earnings", "Market Cap",                                                           "Moving Average Studies", "Drawdown", "52-Week Highs/Lows", "Intraday Statistics", "Notes"])
 
 ###############################################################################################################################################################
@@ -457,71 +457,23 @@ with tab_intraday_statistics:
                 else:
                     st.warning("SPY statistics PNG not found. Run the combined analysis script to generate it.")
 
-with tab_trend_summary:
-    summary_groups = [
-        ("SPY / QQQ / IWM", "indices_trend_summary"),
-        ("Sector ETFs", "sector_etfs_trend_summary"),
-        ("Favorites", "favorites_trend_summary"),
-        ("Additional ETFs", "additional_ETFS_trend_summary"),
-        ("Crypto", "crypto_trend_summary"),
-        ("All Stocks", "all_stocks_trend_summary"),
-    ]
-    for summary_tab, (label, prefix) in zip(st.tabs([label for label, _ in summary_groups]), summary_groups):
-        with summary_tab:
-            if prefix == "all_stocks_trend_summary":
-                csv_matches = glob.glob(os.path.join(DATA_DIR, f"{prefix}_*.csv"))
-                if not csv_matches:
-                    st.warning("All Stocks trend summary CSV not found. Run the combined analysis script to generate it.")
-                    continue
-                try:
-                    stock_trends = pd.read_csv(max(csv_matches, key=os.path.getmtime), keep_default_na=False)
-                    trend_columns = [
-                        "8_EMA_ABOVE_BELOW", "8_EMA_SLOPE", "8_EMA_20_SMA_CROSS",
-                        "DAILY_CLOSE_ABV_BLW", "WEEKLY_8_EMA_20_SMA_CROSS",
-                        "WEEKLY_CLOSE_ABV_BLW", "MONTHLY_CLOSE_ABV_BLW",
-                    ]
-                    macd_columns = [
-                        column for column in ("Daily_MACD_Extension", "Weekly_MACD_Extension")
-                        if column in stock_trends.columns
-                    ]
-                    if len(macd_columns) < 2:
-                        st.warning("MACD extension fields are missing from this CSV. Run the combined analysis script to update it.")
-                    trend_columns.extend(macd_columns)
-                    stock_trends = stock_trends[[
-                        "DAILY_CLOSE_ABV_BLW", "TICKER", "DATE",
-                        *[column for column in trend_columns if column != "DAILY_CLOSE_ABV_BLW"],
-                        "TOTAL_SCORE",
-                    ]]
-                    if stock_trends.empty:
-                        raise ValueError("The all-stock trend summary contains no ticker rows.")
-                    unavailable = stock_trends[trend_columns].eq("Unavailable").any(axis=1)
-                    if unavailable.any():
-                        st.warning(f"Trend data unavailable for {int(unavailable.sum())} tickers; those rows are marked Unavailable.")
-                    st.caption("TOTAL_SCORE = 50 × (1 + average signed score). Above, Upward, and Oversold = +1; Below, Downward, and Overbought = −1; Neither OB/OS = 0. Unavailable indicators and neutral close states are excluded. Weekly indicators include the developing candle.")
-                    styled_trends = stock_trends.style.apply(
-                        lambda column: column.map({
-                            "Overbought": "background-color: #FF0000; color: #000000",
-                            "Oversold": "background-color: #00B050; color: #000000",
-                            "Neither OB/OS": "background-color: #FFFF00; color: #000000",
-                        }).fillna(""),
-                        subset=macd_columns,
-                    ) if macd_columns else stock_trends
-                    st.dataframe(
-                        styled_trends, use_container_width=True, hide_index=True,
-                        column_config={
-                            "DAILY_CLOSE_ABV_BLW": "Daily Close Abv Blw",
-                            "8_EMA_ABOVE_BELOW": "Close Above or Below 8 EMA",
-                            "8_EMA_20_SMA_CROSS": "DAILY 8 EMA/20 SMA CROSS",
-                        },
-                    )
-                except (OSError, ValueError, KeyError, pd.errors.ParserError) as e:
-                    st.error(f"Unable to load All Stocks trend summary: {e}")
-                continue
-            summary_path = latest_valid_png(os.path.join(DATA_DIR, f"{prefix}_*.png"))
-            if summary_path:
-                st.image(summary_path, use_container_width=True)
+with tab_calendar:
+    current_year = date.today().year
+    for calendar_tab, (label, year) in zip(
+        st.tabs(["Current Year", "Next Year"]),
+        (("Current Year", current_year), ("Next Year", current_year + 1)),
+    ):
+        with calendar_tab:
+            calendar_path = latest_valid_png(
+                os.path.join(DATA_DIR, f"market_events_calendar_{year}_*.png")
+            )
+            if calendar_path:
+                st.image(calendar_path, use_container_width=True)
             else:
-                st.warning(f"{label} trend summary PNG not found. Run the combined analysis script to generate it.")
+                st.warning(
+                    f"{label} market events calendar not found. "
+                    "Run the combined analysis script to generate it."
+                )
 
 # Home Page
 with tab1:
@@ -1879,9 +1831,86 @@ with tab_fed_funds_spy:
 
     base_dir = DATA_DIR
 
-    fed_calendar_tab, yield_curve_tab, gdp_growth_tab, two_year_fed_tab, fed_datasets_tab = st.tabs(
-        ["Calendar", "Yield Curve", "GDP Growth", "2-Year Yield vs Fed Funds", "Full Datasets"]
+    fed_calendar_tab, cpi_tab, ppi_tab, pce_tab, yield_curve_tab, gdp_growth_tab, two_year_fed_tab, fed_datasets_tab = st.tabs(
+        ["Calendar", "CPI", "PPI", "PCE", "Yield Curve", "GDP Growth", "2-Year Yield vs Fed Funds", "Full Datasets"]
     )
+    with cpi_tab:
+        cpi_upcoming_tab, historical_cpi_tab = st.tabs(["Upcoming Calendar", "Historical CPI"])
+        with cpi_upcoming_tab:
+            cpi_calendar_path = latest_valid_png(
+                os.path.join(base_dir, "cpi_release_calendar_*.png")
+            )
+            if cpi_calendar_path:
+                st.image(cpi_calendar_path, use_container_width=True)
+            else:
+                st.warning("CPI release calendar PNG not found. Run the combined analysis script to generate it.")
+        with historical_cpi_tab:
+            for chart_title, pattern in (
+                ("20-Year Index History", "cpi_20_year_history_*.png"),
+                ("Month-over-Month Change", "cpi_month_over_month_*.png"),
+                ("Year-over-Year Change", "cpi_year_over_year_*.png"),
+            ):
+                st.subheader(chart_title)
+                cpi_history_path = latest_valid_png(os.path.join(base_dir, pattern))
+                if cpi_history_path:
+                    st.image(cpi_history_path, use_container_width=True)
+                else:
+                    st.warning(f"{chart_title} CPI PNG not found. Run the combined analysis script to generate it.")
+    with ppi_tab:
+        ppi_upcoming_tab, historical_ppi_tab = st.tabs(["Upcoming Calendar", "Historical PPI"])
+        with ppi_upcoming_tab:
+            ppi_calendar_path = latest_valid_png(
+                os.path.join(base_dir, "ppi_release_calendar_*.png")
+            )
+            if ppi_calendar_path:
+                st.image(ppi_calendar_path, use_container_width=True)
+            else:
+                st.warning("PPI release calendar PNG not found. Run the combined analysis script to generate it.")
+        with historical_ppi_tab:
+            for chart_title, pattern in (
+                ("20-Year Index History", "ppi_20_year_history_*.png"),
+                ("Month-over-Month Change", "ppi_month_over_month_*.png"),
+                ("Year-over-Year Change", "ppi_year_over_year_*.png"),
+            ):
+                st.subheader(chart_title)
+                ppi_history_path = latest_valid_png(os.path.join(base_dir, pattern))
+                if ppi_history_path:
+                    st.image(ppi_history_path, use_container_width=True)
+                else:
+                    st.warning(f"{chart_title} PPI PNG not found. Run the combined analysis script to generate it.")
+    with pce_tab:
+        pce_upcoming_tab, historical_pce_tab = st.tabs(["Upcoming Calendar", "Historical PCE"])
+        with pce_upcoming_tab:
+            pce_calendar_path = latest_valid_png(
+                os.path.join(base_dir, "pce_release_calendar_*.png")
+            )
+            if pce_calendar_path:
+                st.image(pce_calendar_path, use_container_width=True)
+            else:
+                st.warning("PCE release calendar PNG not found. Run the combined analysis script to generate it.")
+        with historical_pce_tab:
+            headline_pce_tab, core_pce_tab = st.tabs(["Headline PCE", "Core PCE"])
+            for pce_container, prefix, label in (
+                (headline_pce_tab, "pce_headline", "Headline PCE"),
+                (core_pce_tab, "pce_core", "Core PCE"),
+            ):
+                with pce_container:
+                    for chart_title, suffix in (
+                        ("20-Year Index History", "20_year_history"),
+                        ("Month-over-Month Change", "month_over_month"),
+                        ("Year-over-Year Change", "year_over_year"),
+                    ):
+                        st.subheader(chart_title)
+                        pce_history_path = latest_valid_png(
+                            os.path.join(base_dir, f"{prefix}_{suffix}_*.png")
+                        )
+                        if pce_history_path:
+                            st.image(pce_history_path, use_container_width=True)
+                        else:
+                            st.warning(
+                                f"{chart_title} {label} PNG not found. "
+                                "Run the combined analysis script to generate it."
+                            )
     with gdp_growth_tab:
         gdp_growth_path = latest_valid_png(os.path.join(base_dir, "gdp_quarterly_growth_*.png"))
         if gdp_growth_path:
