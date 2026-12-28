@@ -1,0 +1,689 @@
+TICKER,Sector,Industry,DATE,TIMEFRAME,CLOSE,OPEN,LOW,HIGH,VOLUME,8_EMA,8_EMA_SLOPE,8_EMA_ABOVE_BELOW
+MMM,Industrials,Conglomerates,2026-12-28,1D,189.33,186.28,186.28,189.37,1906421,186.02,Upward,Above
+AOS,Industrials,Specialty Industrial Machinery,2026-12-28,1D,61.66,61.61,61.46,62.01,755754,61.55,Upward,Above
+ABT,Healthcare,Medical Devices,2026-12-28,1D,107.52,108.0,107.5,108.47,3955199,106.3,Upward,Above
+ABBV,Healthcare,Drug Manufacturers - General,2026-12-28,1D,293.21,292.96,292.5,294.75,2735336,289.78,Upward,Above
+ACN,Technology,Information Technology Services,2026-12-28,1D,227.42,226.58,225.86,230.52,2193912,225.73,Upward,Above
+ADBE,Technology,Software - Application,2026-12-28,1D,207.25,208.03,206.25,208.76,2822221,206.38,Upward,Above
+AMD,Technology,Semiconductors,2026-12-28,1D,484.13,473.49,467.79,486.53,14183544,478.65,Upward,Above
+AFL,Financial Services,Insurance - Life,2026-12-28,1D,116.89,117.0,116.54,117.31,1427752,115.75,Upward,Above
+A,Healthcare,Diagnostics & Research,2026-12-28,1D,184.84,184.88,184.56,186.27,2031721,183.95,Upward,Above
+APD,Basic Materials,Specialty Chemicals,2026-12-28,1D,296.69,296.7,295.86,297.73,386361,294.25,Upward,Above
+ABNB,Consumer Cyclical,Travel Services,2026-12-28,1D,182.44,184.0,180.33,184.04,1832522,183.76,Downward,Below
+AKAM,Technology,Software - Infrastructure,2026-12-28,1D,117.29,117.45,115.62,118.4,2295541,116.14,Upward,Above
+ALB,Basic Materials,Specialty Chemicals,2026-12-28,1D,82.61,81.46,81.21,82.93,1168446,82.02,Upward,Above
+ALGN,Healthcare,Medical Instruments & Supplies,2026-12-28,1D,145.93,146.15,145.13,146.98,1155007,146.05,Downward,Below
+ALLE,Industrials,Security & Protection Services,2026-12-28,1D,182.16,182.75,181.54,183.24,319609,181.86,Upward,Above
+LNT,Utilities,Utilities - Regulated Electric,2026-12-28,1D,71.22,71.6,71.16,71.81,1368114,70.58,Upward,Above
+ALL,Financial Services,Insurance - Property & Casualty,2026-12-28,1D,263.74,265.93,263.19,266.05,1131911,259.75,Upward,Above
+GOOGL,Communication Services,Internet Content & Information,2026-12-28,1D,290.16,289.26,287.11,291.13,16528871,286.38,Upward,Above
+GOOG,Communication Services,Internet Content & Information,2026-12-28,1D,285.76,285.3,283.04,287.0,12695842,282.35,Upward,Above
+MO,Consumer Defensive,Tobacco,2026-12-28,1D,77.56,76.49,76.33,78.01,5984506,76.73,Upward,Above
+AMZN,Consumer Cyclical,Internet Retail,2026-12-28,1D,274.04,272.15,271.91,274.95,19815361,268.53,Upward,Above
+AMCR,Consumer Cyclical,Packaging & Containers,2026-12-28,1D,41.24,41.35,41.0,41.64,2407978,41.19,Upward,Above
+AEE,Utilities,Utilities - Regulated Electric,2026-12-28,1D,109.47,109.92,109.37,110.2,999059,108.38,Upward,Above
+AEP,Utilities,Utilities - Regulated Electric,2026-12-28,1D,126.9,127.43,126.56,127.43,2770606,125.32,Upward,Above
+AXP,Financial Services,Credit Services,2026-12-28,1D,306.86,305.61,304.7,307.57,2081441,302.95,Upward,Above
+AIG,Financial Services,Insurance - Diversified,2026-12-28,1D,77.83,77.79,77.5,78.0,1895677,76.28,Upward,Above
+AMT,Real Estate,REIT - Specialty,2026-12-28,1D,204.34,204.29,203.65,205.38,1543877,199.88,Upward,Above
+AWK,Utilities,Utilities - Regulated Water,2026-12-28,1D,153.73,154.58,151.18,155.16,810651,153.67,Upward,Above
+AMP,Financial Services,Asset Management,2026-12-28,1D,482.46,484.53,481.89,485.99,364438,477.22,Upward,Above
+AME,Industrials,Specialty Industrial Machinery,2026-12-28,1D,242.33,241.07,237.32,242.33,564775,238.94,Upward,Above
+AMGN,Healthcare,Drug Manufacturers - General,2026-12-28,1D,474.83,476.0,474.61,478.31,1032524,473.1,Upward,Above
+APH,Technology,Electronic Components,2026-12-28,1D,79.0,78.01,77.93,79.06,6466612,77.71,Upward,Above
+ADI,Technology,Semiconductors,2026-12-28,1D,362.43,357.15,355.72,363.21,1837325,357.6,Upward,Above
+AON,Financial Services,Insurance Brokers,2026-12-28,1D,330.26,329.57,328.34,331.23,487316,324.85,Upward,Above
+APA,Energy,Oil & Gas E&P,2026-12-28,1D,42.4,42.14,41.99,42.5,2935420,41.43,Upward,Above
+APO,Financial Services,Asset Management,2026-12-28,1D,118.01,116.62,115.71,118.01,2378252,115.35,Upward,Above
+AAPL,Technology,Consumer Electronics,2026-12-28,1D,343.76,346.89,342.71,347.99,22134137,341.26,Upward,Above
+AMAT,Technology,Semiconductor Equipment & Materials,2026-12-28,1D,303.99,294.55,293.92,306.3,5661066,306.5,Downward,Below
+APP,Communication Services,Advertising Agencies,2026-12-28,1D,499.06,499.33,492.98,503.26,2303605,485.09,Upward,Above
+APTV,Consumer Cyclical,Auto Parts,2026-12-28,1D,37.73,37.28,37.08,37.73,1901755,37.04,Upward,Above
+ACGL,Financial Services,Insurance - Diversified,2026-12-28,1D,103.71,103.88,103.5,104.22,982932,102.23,Upward,Above
+ADM,Consumer Defensive,Farm Products,2026-12-28,1D,62.74,62.04,61.74,62.86,2663718,62.01,Upward,Above
+ARES,Financial Services,Asset Management,2026-12-28,1D,131.13,131.09,130.35,131.85,862088,129.92,Upward,Above
+ANET,Technology,Computer Hardware,2026-12-28,1D,234.69,232.56,232.5,235.44,4978860,224.71,Upward,Above
+AJG,Financial Services,Insurance Brokers,2026-12-28,1D,287.76,287.11,286.11,289.67,544021,282.92,Upward,Above
+AIZ,Financial Services,Insurance - Property & Casualty,2026-12-28,1D,305.68,306.77,305.1,307.51,225701,303.3,Upward,Above
+T,Communication Services,Telecom Services,2026-12-28,1D,24.48,24.47,24.46,24.69,20532218,23.83,Upward,Above
+ATO,Utilities,Utilities - Regulated Gas,2026-12-28,1D,166.8,167.57,166.54,167.68,464733,165.55,Upward,Above
+ADSK,Technology,Software - Application,2026-12-28,1D,216.89,217.5,215.5,219.26,972659,219.6,Downward,Below
+ADP,Technology,Software - Application,2026-12-28,1D,319.25,319.9,318.14,321.15,943876,313.56,Upward,Above
+AZO,Consumer Cyclical,Auto Parts,2026-12-28,1D,3055.01,3049.84,3041.51,3090.78,104679,3015.64,Upward,Above
+AVY,Consumer Cyclical,Packaging & Containers,2026-12-28,1D,175.74,175.94,175.57,176.54,293898,174.99,Upward,Above
+AXON,Industrials,Aerospace & Defense,2026-12-28,1D,432.0,433.04,424.57,436.95,807572,425.47,Upward,Above
+BKR,Energy,Oil & Gas Equipment & Services,2026-12-28,1D,48.69,48.93,48.55,49.13,3671492,47.77,Upward,Above
+BALL,Consumer Cyclical,Packaging & Containers,2026-12-28,1D,65.3,64.8,64.11,65.57,1071665,64.07,Upward,Above
+BAC,Financial Services,Banks - Diversified,2026-12-28,1D,47.23,47.15,47.03,47.32,15897838,46.71,Upward,Above
+BAX,Healthcare,Medical Instruments & Supplies,2026-12-28,1D,26.3,26.47,26.23,26.6,3908023,26.11,Upward,Above
+BDX,Healthcare,Medical Instruments & Supplies,2026-12-28,1D,213.05,212.27,212.01,214.27,977091,210.37,Upward,Above
+BRK-B,Financial Services,Insurance - Diversified,2026-12-28,1D,589.19,588.33,588.63,591.53,2849637,580.66,Upward,Above
+BBY,Consumer Cyclical,Specialty Retail,2026-12-28,1D,94.98,92.74,92.59,95.47,2787166,93.89,Upward,Above
+BIIB,Healthcare,Drug Manufacturers - General,2026-12-28,1D,303.62,304.13,302.46,305.99,662262,300.31,Upward,Above
+BLK,Financial Services,Asset Management,2026-12-28,1D,1141.53,1139.3,1136.03,1141.67,391259,1123.21,Upward,Above
+BX,Financial Services,Asset Management,2026-12-28,1D,115.25,114.44,114.44,115.7,3135712,114.36,Upward,Above
+XYZ,Technology,Software - Infrastructure,2026-12-28,1D,74.79,73.64,73.19,74.79,2938084,74.25,Upward,Above
+BE,Industrials,Electrical Equipment & Parts,2026-12-28,1D,214.14,207.78,206.01,214.45,5735706,208.35,Upward,Above
+BNY,Financial Services,Banks - Diversified,2026-12-28,1D,142.05,141.72,141.38,142.4,1381973,140.84,Upward,Above
+BA,Industrials,Aerospace & Defense,2026-12-28,1D,161.74,161.9,160.22,162.05,5271015,159.95,Upward,Above
+BKNG,Consumer Cyclical,Travel Services,2026-12-28,1D,151.58,152.42,150.25,152.42,3035322,151.48,Upward,Above
+BSX,Healthcare,Medical Devices,2026-12-28,1D,47.04,46.9,46.62,47.21,7719839,46.12,Upward,Above
+BMY,Healthcare,Drug Manufacturers - General,2026-12-28,1D,56.93,56.58,56.33,56.93,7210595,56.41,Upward,Above
+AVGO,Technology,Semiconductors,2026-12-28,1D,404.12,398.54,393.62,404.61,14640620,388.05,Upward,Above
+BR,Technology,Information Technology Services,2026-12-28,1D,197.42,198.49,197.2,199.56,476607,195.26,Upward,Above
+BRO,Financial Services,Insurance Brokers,2026-12-28,1D,74.33,74.58,74.25,75.04,1054788,73.39,Upward,Above
+BF-B,Consumer Defensive,Beverages - Wineries & Distilleries,2026-12-28,1D,27.51,27.74,27.5,27.89,1374588,27.62,Downward,Below
+BG,Consumer Defensive,Farm Products,2026-12-28,1D,89.09,88.06,87.5,89.19,948554,88.0,Upward,Above
+BXP,Real Estate,REIT - Office,2026-12-28,1D,64.28,63.92,63.85,64.45,756096,63.29,Upward,Above
+CHRW,Industrials,Integrated Freight & Logistics,2026-12-28,1D,147.44,147.18,146.19,148.6,1057244,145.49,Upward,Above
+CDNS,Technology,Software - Application,2026-12-28,1D,278.42,277.7,275.51,279.44,1771995,291.57,Downward,Below
+CPT,Real Estate,REIT - Residential,2026-12-28,1D,101.97,101.59,101.5,102.35,617282,99.57,Upward,Above
+COF,Financial Services,Credit Services,2026-12-28,1D,171.33,171.08,170.54,172.03,2560483,170.7,Upward,Above
+CAH,Healthcare,Medical Distribution,2026-12-28,1D,279.77,280.99,279.24,281.1,1359220,274.38,Upward,Above
+CCL,Consumer Cyclical,Travel Services,2026-12-28,1D,29.92,29.5,29.33,30.18,15356007,30.11,Downward,Below
+CARR,Industrials,Building Products & Equipment,2026-12-28,1D,50.64,50.88,50.45,51.15,4688545,50.42,Upward,Above
+CVNA,Consumer Cyclical,Auto & Truck Dealerships,2026-12-28,1D,79.92,80.13,78.53,80.49,4314016,79.64,Upward,Above
+CASY,Consumer Cyclical,Specialty Retail,2026-12-28,1D,775.77,786.92,774.22,791.16,239956,770.25,Upward,Above
+CAT,Industrials,Farm & Heavy Construction Machinery,2026-12-28,1D,586.31,583.5,582.51,587.79,1594156,576.29,Upward,Above
+CBOE,Financial Services,Financial Data & Stock Exchanges,2026-12-28,1D,375.5,375.78,374.43,379.38,432273,372.24,Upward,Above
+CBRE,Real Estate,Real Estate Services,2026-12-28,1D,139.98,139.16,138.93,140.21,831235,137.16,Upward,Above
+CDW,Technology,Information Technology Services,2026-12-28,1D,188.68,186.45,186.45,189.74,737635,183.86,Upward,Above
+COR,Healthcare,Medical Distribution,2026-12-28,1D,365.36,365.0,364.03,367.04,591305,359.14,Upward,Above
+CNC,Healthcare,Healthcare Plans,2026-12-28,1D,64.35,64.38,63.53,64.88,1953033,63.43,Upward,Above
+CNP,Utilities,Utilities - Regulated Electric,2026-12-28,1D,40.8,40.91,40.74,40.99,2640247,40.33,Upward,Above
+CF,Basic Materials,Agricultural Inputs,2026-12-28,1D,111.56,111.24,110.54,111.74,999220,110.4,Upward,Above
+CRL,Healthcare,Diagnostics & Research,2026-12-28,1D,361.4,359.01,357.8,363.51,462756,350.94,Upward,Above
+SCHW,Financial Services,Capital Markets,2026-12-28,1D,95.2,95.5,94.87,95.56,3794082,94.07,Upward,Above
+CHTR,Communication Services,Telecom Services,2026-12-28,1D,185.51,185.38,183.06,186.59,1557378,179.29,Upward,Above
+LNG,Energy,Oil & Gas Midstream,2026-12-28,1D,314.16,315.54,313.28,316.33,1205804,312.0,Upward,Above
+CVX,Energy,Oil & Gas Integrated,2026-12-28,1D,213.21,211.12,210.34,213.38,5172800,206.97,Upward,Above
+CMG,Consumer Cyclical,Restaurants,2026-12-28,1D,36.84,37.07,36.6,37.34,7804884,36.83,Upward,Above
+CB,Financial Services,Insurance - Property & Casualty,2026-12-28,1D,363.79,364.25,363.04,365.55,760195,360.1,Upward,Above
+CHD,Consumer Defensive,Household & Personal Products,2026-12-28,1D,108.43,111.15,108.32,111.45,1384773,109.98,Downward,Below
+CIEN,Technology,Communication Equipment,2026-12-28,1D,266.31,260.99,260.1,268.79,1629782,272.52,Downward,Below
+CI,Healthcare,Healthcare Plans,2026-12-28,1D,265.45,264.95,263.75,266.36,979010,261.61,Upward,Above
+CINF,Financial Services,Insurance - Property & Casualty,2026-12-28,1D,181.18,181.3,180.3,181.74,324761,178.62,Upward,Above
+CTAS,Industrials,Specialty Business Services,2026-12-28,1D,229.5,229.01,228.26,230.49,988255,225.49,Upward,Above
+CSCO,Technology,Communication Equipment,2026-12-28,1D,132.2,133.32,131.67,133.57,19396791,128.84,Upward,Above
+C,Financial Services,Banks - Diversified,2026-12-28,1D,112.05,111.09,111.19,112.12,6217387,110.85,Upward,Above
+CFG,Financial Services,Banks - Regional,2026-12-28,1D,55.81,55.78,55.49,55.91,3091931,55.38,Upward,Above
+CLX,Consumer Defensive,Household & Personal Products,2026-12-28,1D,103.88,105.27,103.56,105.85,2203633,106.17,Downward,Below
+CME,Financial Services,Financial Data & Stock Exchanges,2026-12-28,1D,321.86,322.03,321.74,323.45,653442,317.76,Upward,Above
+CMS,Utilities,Utilities - Regulated Electric,2026-12-28,1D,70.99,71.0,70.89,71.35,1153844,70.07,Upward,Above
+KO,Consumer Defensive,Beverages - Non-Alcoholic,2026-12-28,1D,94.86,94.32,94.3,95.24,9047354,93.93,Upward,Above
+CTSH,Technology,Information Technology Services,2026-12-28,1D,61.06,60.35,60.19,61.38,2482702,60.37,Upward,Above
+COHR,Technology,Scientific & Technical Instruments,2026-12-28,1D,252.0,251.29,247.23,255.35,3640312,260.43,Downward,Below
+COIN,Financial Services,Financial Data & Stock Exchanges,2026-12-28,1D,98.08,97.23,96.86,99.13,6559997,97.48,Upward,Above
+CL,Consumer Defensive,Household & Personal Products,2026-12-28,1D,95.72,96.41,95.64,96.68,2831102,95.69,Upward,Above
+CMCSA,Communication Services,Telecom Services,2026-12-28,1D,27.53,27.39,27.32,27.68,15552333,26.84,Upward,Above
+FIX,Industrials,Engineering & Construction,2026-12-28,1D,1186.03,1188.52,1175.02,1194.98,207781,1184.24,Upward,Above
+COP,Energy,Oil & Gas E&P,2026-12-28,1D,137.63,137.25,136.87,137.85,3572288,133.9,Upward,Above
+ED,Utilities,Utilities - Regulated Electric,2026-12-28,1D,117.78,118.46,117.66,118.81,1114185,116.64,Upward,Above
+STZ,Consumer Defensive,Beverages - Brewers,2026-12-28,1D,130.92,133.01,129.91,133.6,2533590,134.74,Downward,Below
+CEG,Utilities,Utilities - Independent Power Producers,2026-12-28,1D,275.06,279.1,273.56,280.0,1791405,271.81,Upward,Above
+COO,Healthcare,Medical Instruments & Supplies,2026-12-28,1D,58.55,59.0,58.44,59.21,1287289,58.85,Downward,Below
+CPRT,Industrials,Specialty Business Services,2026-12-28,1D,33.96,34.15,33.77,34.15,10784147,33.35,Upward,Above
+GLW,Technology,Electronic Components,2026-12-28,1D,107.07,105.0,104.83,107.3,3973318,107.68,Downward,Below
+CPAY,Technology,Software - Infrastructure,2026-12-28,1D,470.14,469.87,468.52,472.89,410703,463.71,Upward,Above
+CSGP,Real Estate,Real Estate Services,2026-12-28,1D,31.84,31.92,31.72,32.19,2318119,31.76,Upward,Above
+COST,Consumer Defensive,Discount Stores,2026-12-28,1D,1053.08,1056.01,1052.45,1059.75,868607,1045.87,Upward,Above
+CRH,Basic Materials,Building Materials,2026-12-28,1D,88.75,88.09,87.89,88.81,2013097,87.85,Upward,Above
+CRWD,Technology,Software - Infrastructure,2026-12-28,1D,259.28,257.0,252.73,259.69,4006483,253.1,Upward,Above
+CCI,Real Estate,REIT - Specialty,2026-12-28,1D,91.83,91.92,91.2,92.03,1800487,89.96,Upward,Above
+CSX,Industrials,Railroads,2026-12-28,1D,49.82,49.44,49.44,49.96,4929511,48.92,Upward,Above
+CMI,Industrials,Specialty Industrial Machinery,2026-12-28,1D,453.15,455.5,450.75,456.52,994381,445.24,Upward,Above
+CVS,Healthcare,Healthcare Plans,2026-12-28,1D,79.99,80.75,79.72,80.91,5999769,79.69,Upward,Above
+DHR,Healthcare,Diagnostics & Research,2026-12-28,1D,239.1,238.68,237.23,240.12,1457255,235.71,Upward,Above
+DRI,Consumer Cyclical,Restaurants,2026-12-28,1D,245.98,244.0,243.9,247.23,814049,241.76,Upward,Above
+DDOG,Technology,Software - Application,2026-12-28,1D,194.53,194.9,191.96,195.93,1758560,194.49,Upward,Above
+DVA,Healthcare,Medical Care Facilities,2026-12-28,1D,165.46,164.55,164.55,166.42,392973,162.9,Upward,Above
+DECK,Consumer Cyclical,Footwear & Accessories,2026-12-28,1D,74.92,75.89,74.75,76.21,2061777,75.5,Downward,Below
+DE,Industrials,Farm & Heavy Construction Machinery,2026-12-28,1D,639.28,640.0,635.42,641.87,550951,633.44,Upward,Above
+DELL,Technology,Computer Hardware,2026-12-28,1D,357.63,360.54,351.32,364.0,4272721,351.95,Upward,Above
+DAL,Industrials,Airlines,2026-12-28,1D,83.58,82.88,82.73,83.88,2954417,82.78,Upward,Above
+DVN,Energy,Oil & Gas E&P,2026-12-28,1D,43.41,43.72,43.24,43.9,6794708,42.44,Upward,Above
+DXCM,Healthcare,Medical Devices,2026-12-28,1D,81.76,81.62,81.12,81.92,1836932,80.31,Upward,Above
+FANG,Energy,Oil & Gas E&P,2026-12-28,1D,175.01,175.72,174.68,176.75,1178166,172.63,Upward,Above
+DLR,Real Estate,REIT - Specialty,2026-12-28,1D,175.67,174.2,174.14,175.68,876442,172.28,Upward,Above
+DG,Consumer Defensive,Discount Stores,2026-12-28,1D,144.42,141.83,140.0,145.07,2192843,140.56,Upward,Above
+DLTR,Consumer Defensive,Discount Stores,2026-12-28,1D,153.58,147.87,147.87,155.78,2533068,148.69,Upward,Above
+D,Utilities,Utilities - Regulated Electric,2026-12-28,1D,67.18,67.29,66.89,67.37,2471614,66.19,Upward,Above
+DPZ,Consumer Cyclical,Restaurants,2026-12-28,1D,380.4,376.91,376.78,383.97,456349,371.26,Upward,Above
+DASH,Consumer Cyclical,Internet Retail,2026-12-28,1D,175.22,175.62,173.45,176.54,1833798,174.07,Upward,Above
+DOV,Industrials,Specialty Industrial Machinery,2026-12-28,1D,197.18,195.99,195.46,197.18,420514,196.52,Upward,Above
+DOW,Basic Materials,Chemicals,2026-12-28,1D,26.64,26.13,26.05,26.65,5763119,26.16,Upward,Above
+DHI,Consumer Cyclical,Residential Construction,2026-12-28,1D,131.21,131.02,130.64,132.11,1651426,132.48,Downward,Below
+DTE,Utilities,Utilities - Regulated Electric,2026-12-28,1D,137.42,138.1,137.37,138.54,726091,135.44,Upward,Above
+DUK,Utilities,Utilities - Regulated Electric,2026-12-28,1D,129.1,129.83,128.05,130.15,2333925,127.66,Upward,Above
+DD,Basic Materials,Specialty Chemicals,2026-12-28,1D,153.48,151.27,151.23,153.85,627857,152.13,Upward,Above
+ETN,Industrials,Specialty Industrial Machinery,2026-12-28,1D,336.07,333.01,330.17,336.19,1372110,332.45,Upward,Above
+EBAY,Consumer Cyclical,Internet Retail,2026-12-28,1D,97.47,97.8,96.89,98.24,4266559,99.75,Downward,Below
+ECHO,Communication Services,Telecom Services,2026-12-28,1D,99.92,102.05,99.18,102.47,1922876,100.23,Downward,Below
+ECL,Basic Materials,Specialty Chemicals,2026-12-28,1D,306.3,307.08,305.25,308.28,447376,304.03,Upward,Above
+EIX,Utilities,Utilities - Regulated Electric,2026-12-28,1D,64.98,65.0,64.76,65.19,1743629,64.13,Upward,Above
+EW,Healthcare,Medical Devices,2026-12-28,1D,105.39,106.21,105.32,106.21,1810488,105.8,Downward,Below
+ELV,Healthcare,Healthcare Plans,2026-12-28,1D,390.14,388.18,386.39,390.6,693611,380.99,Upward,Above
+EME,Industrials,Engineering & Construction,2026-12-28,1D,692.28,691.82,686.18,693.22,164564,681.6,Upward,Above
+EMR,Industrials,Specialty Industrial Machinery,2026-12-28,1D,164.77,164.01,163.91,165.04,1197990,162.38,Upward,Above
+ETR,Utilities,Utilities - Regulated Electric,2026-12-28,1D,106.5,106.82,106.36,107.18,1710327,104.97,Upward,Above
+EOG,Energy,Oil & Gas E&P,2026-12-28,1D,148.39,149.04,147.93,149.26,1986844,145.26,Upward,Above
+EQT,Energy,Oil & Gas E&P,2026-12-28,1D,46.99,48.35,46.81,48.64,6317665,47.74,Downward,Below
+EFX,Industrials,Consulting Services,2026-12-28,1D,174.32,172.9,171.7,174.56,970220,171.69,Upward,Above
+EQIX,Real Estate,REIT - Specialty,2026-12-28,1D,1077.65,1072.9,1071.1,1078.0,394174,1055.4,Upward,Above
+ERIE,Financial Services,Insurance Brokers,2026-12-28,1D,254.71,256.07,254.43,258.07,83854,254.99,Downward,Below
+ESS,Real Estate,REIT - Residential,2026-12-28,1D,282.03,282.01,281.71,283.24,225773,276.88,Upward,Above
+EL,Consumer Defensive,Household & Personal Products,2026-12-28,1D,102.3,103.12,101.75,103.97,2014545,104.84,Downward,Below
+EG,Financial Services,Insurance - Reinsurance,2026-12-28,1D,405.71,405.35,403.52,406.91,184195,398.34,Upward,Above
+EVRG,Utilities,Utilities - Regulated Electric,2026-12-28,1D,84.5,84.97,84.4,85.22,1833567,83.52,Upward,Above
+P,Technology,Computer Hardware,2026-12-28,1D,137.76,138.78,135.53,139.38,1346934,132.96,Upward,Above
+ES,Utilities,Utilities - Regulated Electric,2026-12-28,1D,70.41,70.65,70.25,70.93,1357424,69.63,Upward,Above
+EXC,Utilities,Utilities - Regulated Electric,2026-12-28,1D,44.16,44.14,44.01,44.38,3818594,43.82,Upward,Above
+EXE,Energy,Oil & Gas E&P,2026-12-28,1D,82.36,85.28,82.06,85.54,2796170,83.71,Downward,Below
+EXPE,Consumer Cyclical,Travel Services,2026-12-28,1D,233.35,234.6,231.1,235.33,873603,236.27,Downward,Below
+EXPD,Industrials,Integrated Freight & Logistics,2026-12-28,1D,203.71,203.4,202.87,205.15,524488,201.34,Upward,Above
+EXR,Real Estate,REIT - Industrial,2026-12-28,1D,159.0,159.4,158.75,159.64,665886,157.3,Upward,Above
+XOM,Energy,Oil & Gas Integrated,2026-12-28,1D,161.4,161.3,160.4,161.56,9811239,157.8,Upward,Above
+FFIV,Technology,Software - Infrastructure,2026-12-28,1D,448.74,450.0,445.26,454.0,439400,440.86,Upward,Above
+FDS,Financial Services,Financial Data & Stock Exchanges,2026-12-28,1D,312.78,309.95,309.05,314.89,264189,307.53,Upward,Above
+FICO,Technology,Software - Application,2026-12-28,1D,640.4,631.25,629.66,644.32,351643,632.81,Upward,Above
+FAST,Industrials,Industrial Distribution,2026-12-28,1D,52.52,52.49,52.33,52.7,2576740,52.09,Upward,Above
+FRT,Real Estate,REIT - Retail,2026-12-28,1D,110.93,110.68,110.26,111.31,406248,109.8,Upward,Above
+FDX,Industrials,Integrated Freight & Logistics,2026-12-28,1D,315.96,311.26,311.0,315.97,612119,307.58,Upward,Above
+FDXF,Industrials,Integrated Freight & Logistics,2026-12-28,1D,125.4,124.7,124.64,126.26,497727,122.65,Upward,Above
+FERG,Industrials,Industrial Distribution,2026-12-28,1D,243.02,241.63,241.77,244.72,738548,241.6,Upward,Above
+FIS,Technology,Information Technology Services,2026-12-28,1D,25.16,24.93,24.83,25.42,8775697,24.56,Upward,Above
+FITB,Financial Services,Banks - Regional,2026-12-28,1D,47.21,47.15,46.9,47.39,4109996,46.88,Upward,Above
+FSLR,Technology,Solar,2026-12-28,1D,149.97,148.29,147.98,151.08,1891630,149.28,Upward,Above
+FE,Utilities,Utilities - Regulated Electric,2026-12-28,1D,45.94,45.89,45.77,46.09,1966830,45.38,Upward,Above
+FISV,Unknown,Unknown,2026-12-28,1D,51.03,50.33,50.01,51.09,3583053,50.06,Upward,Above
+FLEX,Technology,Electronic Components,2026-12-28,1D,85.35,84.44,83.6,85.41,2812310,83.82,Upward,Above
+F,Consumer Cyclical,Auto Manufacturers,2026-12-28,1D,12.55,12.64,12.42,12.7,36779866,12.32,Upward,Above
+FTNT,Technology,Software - Infrastructure,2026-12-28,1D,202.79,202.75,199.22,203.46,2735679,193.37,Upward,Above
+FTV,Technology,Scientific & Technical Instruments,2026-12-28,1D,65.04,65.06,64.87,65.26,891437,64.59,Upward,Above
+FOXA,Communication Services,Entertainment,2026-12-28,1D,73.84,74.0,73.62,74.41,3441079,72.14,Upward,Above
+FOX,Communication Services,Entertainment,2026-12-28,1D,65.86,65.93,65.71,66.39,542834,64.43,Upward,Above
+BEN,Financial Services,Asset Management,2026-12-28,1D,31.45,31.32,31.32,31.7,2666443,31.35,Upward,Above
+FCX,Basic Materials,Copper,2026-12-28,1D,51.47,50.45,50.27,51.47,7295672,51.04,Upward,Above
+GRMN,Technology,Scientific & Technical Instruments,2026-12-28,1D,286.43,284.69,283.8,287.36,504536,281.08,Upward,Above
+IT,Technology,Information Technology Services,2026-12-28,1D,174.64,173.72,173.71,175.21,366704,173.96,Upward,Above
+GE,Industrials,Aerospace & Defense,2026-12-28,1D,359.23,358.08,357.65,360.84,2824592,349.78,Upward,Above
+GEHC,Healthcare,Medical Devices,2026-12-28,1D,80.4,80.02,79.43,80.46,1668715,79.04,Upward,Above
+GEV,Industrials,Specialty Industrial Machinery,2026-12-28,1D,816.09,806.08,805.01,816.5,1429900,799.29,Upward,Above
+GEN,Technology,Software - Infrastructure,2026-12-28,1D,32.56,32.7,32.31,32.78,3340600,32.16,Upward,Above
+GNRC,Industrials,Specialty Industrial Machinery,2026-12-28,1D,242.21,236.99,237.0,244.25,876185,229.62,Upward,Above
+GD,Industrials,Aerospace & Defense,2026-12-28,1D,380.61,384.03,380.12,384.6,582202,375.84,Upward,Above
+GIS,Consumer Defensive,Packaged Foods,2026-12-28,1D,31.36,30.88,30.8,31.53,9553450,30.85,Upward,Above
+GM,Consumer Cyclical,Auto Manufacturers,2026-12-28,1D,90.83,91.5,90.36,91.5,3822071,88.71,Upward,Above
+GPC,Consumer Cyclical,Auto Parts,2026-12-28,1D,118.69,119.12,118.29,119.9,900853,118.06,Upward,Above
+GILD,Healthcare,Drug Manufacturers - General,2026-12-28,1D,165.6,163.87,163.2,166.06,4129042,161.83,Upward,Above
+GPN,Industrials,Specialty Business Services,2026-12-28,1D,89.97,89.96,89.6,90.87,838969,88.98,Upward,Above
+GL,Financial Services,Insurance - Life,2026-12-28,1D,142.92,143.12,142.3,143.41,425289,142.46,Upward,Above
+GDDY,Technology,Software - Infrastructure,2026-12-28,1D,104.37,104.23,103.08,104.82,1279139,103.17,Upward,Above
+GS,Financial Services,Capital Markets,2026-12-28,1D,817.37,812.55,811.0,818.1,973557,813.47,Upward,Above
+HAL,Energy,Oil & Gas Equipment & Services,2026-12-28,1D,31.17,31.1,31.01,31.28,4344113,30.23,Upward,Above
+HIG,Financial Services,Insurance - Diversified,2026-12-28,1D,129.88,129.87,129.24,130.37,896095,127.89,Upward,Above
+HAS,Consumer Cyclical,Leisure,2026-12-28,1D,108.33,107.45,107.01,108.93,1234444,109.78,Downward,Below
+HCA,Healthcare,Medical Care Facilities,2026-12-28,1D,513.82,516.8,512.63,518.98,460884,501.37,Upward,Above
+DOC,Real Estate,REIT - Healthcare Facilities,2026-12-28,1D,20.93,21.0,20.89,21.11,4085458,20.54,Upward,Above
+HSIC,Healthcare,Medical Distribution,2026-12-28,1D,86.0,86.87,85.75,86.87,553784,85.74,Upward,Above
+HSY,Consumer Defensive,Confectioners,2026-12-28,1D,180.25,174.74,174.11,181.82,1681666,174.0,Upward,Above
+HPE,Technology,Communication Equipment,2026-12-28,1D,49.92,49.65,49.48,50.54,11166932,48.55,Upward,Above
+HLT,Consumer Cyclical,Lodging,2026-12-28,1D,358.35,355.67,355.16,358.72,1136877,355.54,Upward,Above
+HD,Consumer Cyclical,Home Improvement Retail,2026-12-28,1D,331.55,330.49,330.25,332.63,2102118,332.68,Downward,Below
+HONA,Industrials,Aerospace & Defense,2026-12-28,1D,174.31,173.5,172.12,174.88,1435996,171.29,Upward,Above
+HON,Industrials,Conglomerates,2026-12-28,1D,234.9,234.29,233.67,235.93,1146759,230.36,Upward,Above
+HRL,Consumer Defensive,Packaged Foods,2026-12-28,1D,18.93,18.75,18.71,18.99,4826220,18.7,Upward,Above
+HST,Real Estate,REIT - Hotel & Motel,2026-12-28,1D,24.21,24.0,23.93,24.23,2873903,24.17,Upward,Above
+HWM,Industrials,Aerospace & Defense,2026-12-28,1D,249.42,249.85,247.4,250.1,1164227,244.46,Upward,Above
+HPQ,Technology,Computer Hardware,2026-12-28,1D,32.7,32.9,32.01,33.15,8713129,31.4,Upward,Above
+HUBB,Industrials,Electrical Equipment & Parts,2026-12-28,1D,447.48,445.44,444.09,448.43,221889,438.76,Upward,Above
+HUM,Healthcare,Healthcare Plans,2026-12-28,1D,439.91,437.0,432.22,439.98,531364,431.57,Upward,Above
+HBAN,Financial Services,Banks - Regional,2026-12-28,1D,13.48,13.55,13.43,13.58,13353637,13.35,Upward,Above
+HII,Industrials,Aerospace & Defense,2026-12-28,1D,319.86,324.77,319.45,325.5,208140,314.67,Upward,Above
+IBM,Technology,Information Technology Services,2026-12-28,1D,281.79,283.01,281.21,284.59,2142345,278.95,Upward,Above
+IEX,Industrials,Specialty Industrial Machinery,2026-12-28,1D,230.97,231.26,229.9,231.63,323241,230.13,Upward,Above
+IDXX,Healthcare,Diagnostics & Research,2026-12-28,1D,730.1,732.14,729.45,735.0,150538,721.32,Upward,Above
+ITW,Industrials,Specialty Industrial Machinery,2026-12-28,1D,282.54,280.93,279.81,283.46,876163,277.89,Upward,Above
+ILMN,Healthcare,Diagnostics & Research,2026-12-28,1D,234.18,231.66,230.15,234.76,635930,229.55,Upward,Above
+INCY,Healthcare,Biotechnology,2026-12-28,1D,114.06,114.33,113.0,115.03,742663,115.55,Downward,Below
+IR,Industrials,Specialty Industrial Machinery,2026-12-28,1D,85.31,85.35,85.0,85.9,1296562,84.68,Upward,Above
+PODD,Healthcare,Medical Devices,2026-12-28,1D,143.86,143.52,142.96,144.87,829562,141.43,Upward,Above
+INTC,Technology,Semiconductors,2026-12-28,1D,58.44,55.96,55.91,58.74,70133566,57.35,Upward,Above
+IBKR,Financial Services,Capital Markets,2026-12-28,1D,81.82,81.29,81.08,82.24,2123752,81.18,Upward,Above
+ICE,Financial Services,Financial Data & Stock Exchanges,2026-12-28,1D,182.04,181.69,180.19,182.82,1196517,179.44,Upward,Above
+IFF,Basic Materials,Specialty Chemicals,2026-12-28,1D,78.64,79.4,78.32,78.83,859435,79.03,Downward,Below
+IP,Consumer Cyclical,Packaging & Containers,2026-12-28,1D,30.55,29.93,29.77,30.55,3149098,29.84,Upward,Above
+INTU,Technology,Software - Application,2026-12-28,1D,279.92,282.77,279.19,284.0,2074780,278.94,Upward,Above
+ISRG,Healthcare,Medical Instruments & Supplies,2026-12-28,1D,436.4,437.5,435.7,440.2,1104296,428.43,Upward,Above
+IVZ,Financial Services,Asset Management,2026-12-28,1D,28.1,28.03,27.9,28.22,2526756,27.94,Upward,Above
+INVH,Real Estate,REIT - Residential,2026-12-28,1D,28.13,28.22,28.08,28.36,2921218,27.69,Upward,Above
+IQV,Healthcare,Diagnostics & Research,2026-12-28,1D,275.4,275.75,274.21,277.61,672633,271.17,Upward,Above
+IRM,Real Estate,REIT - Specialty,2026-12-28,1D,115.87,115.24,114.2,115.99,1091098,112.78,Upward,Above
+JBHT,Industrials,Integrated Freight & Logistics,2026-12-28,1D,226.34,224.7,224.01,226.41,384131,223.08,Upward,Above
+JBL,Technology,Electronic Components,2026-12-28,1D,297.9,299.46,295.76,300.93,644269,293.18,Upward,Above
+JKHY,Technology,Information Technology Services,2026-12-28,1D,159.53,158.79,158.29,160.98,522777,156.19,Upward,Above
+J,Industrials,Engineering & Construction,2026-12-28,1D,146.8,148.0,146.04,148.71,516290,146.47,Upward,Above
+JNJ,Healthcare,Drug Manufacturers - General,2026-12-28,1D,259.13,258.11,257.71,260.74,3892264,257.09,Upward,Above
+JCI,Industrials,Building Products & Equipment,2026-12-28,1D,142.03,142.15,140.57,142.77,1489150,140.81,Upward,Above
+JPM,Financial Services,Banks - Diversified,2026-12-28,1D,311.42,310.37,309.75,311.82,4106361,307.51,Upward,Above
+KDP,Consumer Defensive,Beverages - Non-Alcoholic,2026-12-28,1D,33.35,33.44,33.33,33.81,6657716,33.17,Upward,Above
+KEY,Financial Services,Banks - Regional,2026-12-28,1D,18.15,18.11,18.06,18.19,8485941,18.06,Upward,Above
+KEYS,Technology,Scientific & Technical Instruments,2026-12-28,1D,307.32,306.48,304.14,308.03,722416,312.38,Downward,Below
+KMB,Consumer Defensive,Household & Personal Products,2026-12-28,1D,102.89,102.99,102.8,103.81,3970194,102.88,Upward,Above
+KIM,Real Estate,REIT - Retail,2026-12-28,1D,25.15,25.07,25.04,25.24,3512268,24.85,Upward,Above
+KMI,Energy,Oil & Gas Midstream,2026-12-28,1D,33.76,34.15,33.67,34.25,7548537,33.13,Upward,Above
+KKR,Financial Services,Asset Management,2026-12-28,1D,93.94,93.58,93.03,94.08,2098005,92.5,Upward,Above
+KLAC,Technology,Semiconductor Equipment & Materials,2026-12-28,1D,141.76,137.06,136.24,142.4,5888376,141.88,Downward,Below
+KHC,Consumer Defensive,Packaged Foods,2026-12-28,1D,24.61,24.52,24.46,24.79,8254336,24.14,Upward,Above
+KR,Consumer Defensive,Grocery Stores,2026-12-28,1D,69.5,69.25,69.24,70.26,3473608,68.51,Upward,Above
+LHX,Industrials,Aerospace & Defense,2026-12-28,1D,273.31,277.54,272.7,277.83,697569,270.6,Upward,Above
+LH,Healthcare,Diagnostics & Research,2026-12-28,1D,382.61,382.13,382.17,383.75,361618,380.47,Upward,Above
+LRCX,Technology,Semiconductor Equipment & Materials,2026-12-28,1D,185.93,176.97,176.87,186.75,9390639,184.86,Upward,Above
+LVS,Consumer Cyclical,Resorts & Casinos,2026-12-28,1D,36.73,36.11,36.1,36.81,4082163,36.04,Upward,Above
+LDOS,Technology,Information Technology Services,2026-12-28,1D,138.5,141.59,138.46,140.79,468220,138.64,Downward,Below
+LEN,Consumer Cyclical,Residential Construction,2026-12-28,1D,63.96,62.75,62.62,64.68,4884511,65.43,Downward,Below
+LII,Industrials,Building Products & Equipment,2026-12-28,1D,356.07,356.58,353.19,357.48,340624,352.78,Upward,Above
+LLY,Healthcare,Drug Manufacturers - General,2026-12-28,1D,1346.24,1347.48,1340.07,1353.23,1361122,1340.2,Upward,Above
+LIN,Basic Materials,Specialty Chemicals,2026-12-28,1D,510.27,509.42,507.98,511.73,852491,504.35,Upward,Above
+LYV,Communication Services,Entertainment,2026-12-28,1D,195.33,197.16,194.82,197.9,1815526,194.18,Upward,Above
+LMT,Industrials,Aerospace & Defense,2026-12-28,1D,623.61,630.79,622.59,634.54,576079,614.06,Upward,Above
+L,Financial Services,Insurance - Property & Casualty,2026-12-28,1D,106.27,106.65,106.06,107.08,692036,105.28,Upward,Above
+LOW,Consumer Cyclical,Home Improvement Retail,2026-12-28,1D,219.73,218.0,217.9,220.61,1460999,219.37,Upward,Above
+LULU,Consumer Cyclical,Apparel Retail,2026-12-28,1D,99.08,95.75,95.74,99.35,3151830,94.96,Upward,Above
+LITE,Technology,Communication Equipment,2026-12-28,1D,633.54,613.49,610.26,638.0,2655598,637.67,Downward,Below
+LYB,Basic Materials,Specialty Chemicals,2026-12-28,1D,47.48,47.31,47.15,47.61,2969692,47.45,Upward,Above
+MTB,Financial Services,Banks - Regional,2026-12-28,1D,191.84,192.15,191.32,193.0,691215,190.89,Upward,Above
+MPC,Energy,Oil & Gas Refining & Marketing,2026-12-28,1D,365.38,367.62,362.53,368.3,1024150,361.86,Upward,Above
+MAR,Consumer Cyclical,Lodging,2026-12-28,1D,406.12,401.68,401.08,406.66,750644,403.93,Upward,Above
+MRSH,Financial Services,Insurance Brokers,2026-12-28,1D,214.74,214.1,212.96,215.77,726809,211.26,Upward,Above
+MLM,Basic Materials,Building Materials,2026-12-28,1D,566.5,565.0,563.74,568.97,464161,556.64,Upward,Above
+MRVL,Technology,Semiconductors,2026-12-28,1D,161.91,156.77,155.76,162.94,10415115,162.75,Downward,Below
+MAS,Industrials,Building Products & Equipment,2026-12-28,1D,77.1,78.35,76.92,77.98,1093521,77.97,Downward,Below
+MA,Financial Services,Credit Services,2026-12-28,1D,682.01,684.55,680.8,686.0,1398302,670.23,Upward,Above
+MKC,Consumer Defensive,Packaged Foods,2026-12-28,1D,48.18,47.8,47.51,48.43,3270708,47.56,Upward,Above
+MCD,Consumer Cyclical,Restaurants,2026-12-28,1D,287.81,287.03,286.5,289.63,2126646,284.67,Upward,Above
+MCK,Healthcare,Medical Distribution,2026-12-28,1D,1098.5,1099.01,1092.86,1102.94,281992,1077.92,Upward,Above
+MDT,Healthcare,Medical Devices,2026-12-28,1D,93.56,94.26,93.53,94.77,3868757,93.16,Upward,Above
+MRK,Healthcare,Drug Manufacturers - General,2026-12-28,1D,138.22,138.47,137.1,139.0,4521483,137.69,Upward,Above
+META,Communication Services,Internet Content & Information,2026-12-28,1D,729.11,726.67,722.0,733.0,8666798,716.16,Upward,Above
+MET,Financial Services,Insurance - Life,2026-12-28,1D,92.76,92.08,91.88,92.78,2005825,91.27,Upward,Above
+MTD,Healthcare,Diagnostics & Research,2026-12-28,1D,1686.86,1684.87,1683.57,1698.2,64086,1677.52,Upward,Above
+MGM,Consumer Cyclical,Resorts & Casinos,2026-12-28,1D,33.33,32.88,32.86,33.38,2398370,33.14,Upward,Above
+MCHP,Technology,Semiconductors,2026-12-28,1D,68.04,66.88,66.28,68.35,8092532,65.28,Upward,Above
+MU,Technology,Semiconductors,2026-12-28,1D,746.26,725.77,725.32,752.85,23939811,768.19,Downward,Below
+MSFT,Technology,Software - Infrastructure,2026-12-28,1D,463.73,465.92,461.62,467.08,10979039,456.82,Upward,Above
+MAA,Real Estate,REIT - Residential,2026-12-28,1D,123.13,123.39,122.96,123.8,676204,120.45,Upward,Above
+MRNA,Healthcare,Biotechnology,2026-12-28,1D,234.82,242.25,228.25,242.26,8735880,242.54,Downward,Below
+MDLZ,Consumer Defensive,Confectioners,2026-12-28,1D,64.32,63.95,63.85,64.61,4955873,63.65,Upward,Above
+MPWR,Technology,Semiconductors,2026-12-28,1D,1444.68,1414.01,1407.01,1455.85,445742,1438.8,Upward,Above
+MNST,Consumer Defensive,Beverages - Non-Alcoholic,2026-12-28,1D,44.35,44.51,44.22,44.64,5358414,44.17,Upward,Above
+MCO,Financial Services,Financial Data & Stock Exchanges,2026-12-28,1D,486.1,483.22,484.03,487.79,592978,480.33,Upward,Above
+MS,Financial Services,Capital Markets,2026-12-28,1D,167.95,167.4,167.11,168.13,3228797,167.24,Upward,Above
+MSI,Technology,Communication Equipment,2026-12-28,1D,569.8,570.0,568.0,573.98,438525,562.27,Upward,Above
+MSCI,Financial Services,Financial Data & Stock Exchanges,2026-12-28,1D,652.29,651.26,650.06,657.16,252608,645.01,Upward,Above
+NDAQ,Financial Services,Financial Data & Stock Exchanges,2026-12-28,1D,114.51,114.77,114.44,115.29,1910900,113.3,Upward,Above
+NTAP,Technology,Software - Infrastructure,2026-12-28,1D,200.73,204.91,199.45,206.0,954092,196.1,Upward,Above
+NFLX,Communication Services,Entertainment,2026-12-28,1D,64.6,65.12,63.92,65.46,26411297,63.28,Upward,Above
+NEM,Basic Materials,Gold,2026-12-28,1D,107.98,107.16,106.59,108.12,3022382,107.23,Upward,Above
+NWSA,Communication Services,Entertainment,2026-12-28,1D,26.8,26.87,26.77,27.06,3493043,26.49,Upward,Above
+NWS,Communication Services,Entertainment,2026-12-28,1D,30.35,30.35,30.2,30.63,557527,29.93,Upward,Above
+NEE,Utilities,Utilities - Regulated Electric,2026-12-28,1D,84.14,84.14,83.86,84.37,4384611,83.09,Upward,Above
+NKE,Consumer Cyclical,Footwear & Accessories,2026-12-28,1D,33.69,32.89,32.9,33.84,18982468,33.31,Upward,Above
+NI,Utilities,Utilities - Regulated Gas,2026-12-28,1D,43.73,43.69,43.57,43.8,3725386,43.22,Upward,Above
+NDSN,Industrials,Specialty Industrial Machinery,2026-12-28,1D,323.58,326.75,322.53,326.75,236714,324.79,Downward,Below
+NSC,Industrials,Railroads,2026-12-28,1D,334.63,332.69,332.32,334.96,435138,326.71,Upward,Above
+NTRS,Financial Services,Asset Management,2026-12-28,1D,156.51,156.6,156.18,157.64,653756,155.75,Upward,Above
+NOC,Industrials,Aerospace & Defense,2026-12-28,1D,580.26,588.79,579.24,591.0,390480,573.16,Upward,Above
+NCLH,Consumer Cyclical,Travel Services,2026-12-28,1D,17.9,17.92,17.47,18.09,20523097,18.41,Downward,Below
+NRG,Utilities,Utilities - Independent Power Producers,2026-12-28,1D,107.72,109.19,106.85,109.36,1411451,106.87,Upward,Above
+NUE,Basic Materials,Steel,2026-12-28,1D,278.66,274.6,274.15,279.41,602444,268.71,Upward,Above
+NVDA,Technology,Semiconductors,2026-12-28,1D,141.85,138.65,137.71,142.29,139280600,138.32,Upward,Above
+NVR,Consumer Cyclical,Residential Construction,2026-12-28,1D,4845.34,4855.5,4804.81,4882.5,26853,4917.26,Downward,Below
+NXPI,Technology,Semiconductors,2026-12-28,1D,271.95,266.62,264.56,273.24,1904101,266.78,Upward,Above
+ORLY,Consumer Cyclical,Auto Parts,2026-12-28,1D,90.63,89.75,89.44,90.75,3257761,88.89,Upward,Above
+OXY,Energy,Oil & Gas E&P,2026-12-28,1D,53.06,52.87,52.76,53.22,5302264,51.78,Upward,Above
+OKTA,Technology,Software - Infrastructure,2026-12-28,1D,230.97,230.14,225.45,231.84,1242289,224.18,Upward,Above
+ODFL,Industrials,Trucking,2026-12-28,1D,172.61,172.08,170.43,173.57,766717,170.74,Upward,Above
+OMC,Communication Services,Advertising Agencies,2026-12-28,1D,90.6,90.85,90.36,91.63,2385726,89.27,Upward,Above
+ON,Technology,Semiconductors,2026-12-28,1D,69.19,68.39,67.65,69.6,4945362,68.46,Upward,Above
+OKE,Energy,Oil & Gas Midstream,2026-12-28,1D,94.57,95.26,94.44,95.83,2007925,92.27,Upward,Above
+ORCL,Technology,Software - Infrastructure,2026-12-28,1D,117.71,117.1,115.45,117.85,15218595,116.35,Upward,Above
+OTIS,Industrials,Specialty Industrial Machinery,2026-12-28,1D,71.36,71.56,71.29,71.78,1714283,70.84,Upward,Above
+PCAR,Industrials,Farm & Heavy Construction Machinery,2026-12-28,1D,107.46,107.53,106.76,107.66,1168828,105.71,Upward,Above
+PKG,Consumer Cyclical,Packaging & Containers,2026-12-28,1D,232.74,230.57,230.44,232.74,445921,232.16,Upward,Above
+PLTR,Technology,Software - Infrastructure,2026-12-28,1D,206.82,205.43,203.05,207.65,11747710,201.67,Upward,Above
+PANW,Technology,Software - Infrastructure,2026-12-28,1D,500.11,500.05,492.42,503.67,3266703,485.86,Upward,Above
+PH,Industrials,Specialty Industrial Machinery,2026-12-28,1D,958.17,956.77,950.0,959.96,246277,946.82,Upward,Above
+PAYX,Technology,Software - Application,2026-12-28,1D,113.92,113.47,113.02,114.82,2201670,111.2,Upward,Above
+PYPL,Financial Services,Credit Services,2026-12-28,1D,56.81,56.77,56.71,57.03,4916305,56.06,Upward,Above
+PNR,Industrials,Specialty Industrial Machinery,2026-12-28,1D,66.58,66.11,66.0,66.82,1073822,66.28,Upward,Above
+PEP,Consumer Defensive,Beverages - Non-Alcoholic,2026-12-28,1D,141.34,141.7,141.25,142.49,4181075,139.5,Upward,Above
+PFE,Healthcare,Drug Manufacturers - General,2026-12-28,1D,26.72,26.65,26.63,26.83,21104914,26.6,Upward,Above
+PCG,Utilities,Utilities - Regulated Electric,2026-12-28,1D,14.98,14.98,14.9,15.02,12479113,14.77,Upward,Above
+PM,Consumer Defensive,Tobacco,2026-12-28,1D,185.7,184.25,183.95,186.56,2420517,182.24,Upward,Above
+PSX,Energy,Oil & Gas Refining & Marketing,2026-12-28,1D,253.96,254.33,253.0,255.36,1156421,249.09,Upward,Above
+PNW,Utilities,Utilities - Regulated Electric,2026-12-28,1D,100.0,99.97,99.45,100.56,1555749,99.47,Upward,Above
+PNC,Financial Services,Banks - Regional,2026-12-28,1D,203.13,202.49,202.18,203.4,1471071,201.03,Upward,Above
+PPG,Basic Materials,Specialty Chemicals,2026-12-28,1D,117.24,116.3,115.97,117.91,1035751,116.59,Upward,Above
+PPL,Utilities,Utilities - Regulated Electric,2026-12-28,1D,33.5,33.53,33.41,33.6,7129518,33.24,Upward,Above
+PFG,Financial Services,Asset Management,2026-12-28,1D,99.38,99.51,99.06,99.84,672739,97.99,Upward,Above
+PG,Consumer Defensive,Household & Personal Products,2026-12-28,1D,175.35,176.61,175.21,177.01,5349589,174.61,Upward,Above
+PGR,Financial Services,Insurance - Property & Casualty,2026-12-28,1D,231.1,231.52,229.95,231.85,1306319,227.91,Upward,Above
+PLD,Real Estate,REIT - Industrial,2026-12-28,1D,133.21,133.0,132.55,133.68,1641759,130.49,Upward,Above
+PRU,Financial Services,Insurance - Life,2026-12-28,1D,111.96,111.42,111.01,112.21,809727,110.02,Upward,Above
+PTC,Technology,Software - Application,2026-12-28,1D,196.95,196.98,196.71,196.98,409117,196.6,Upward,Above
+PEG,Utilities,Utilities - Regulated Electric,2026-12-28,1D,75.5,75.68,75.33,75.92,2299110,74.49,Upward,Above
+PSA,Real Estate,REIT - Industrial,2026-12-28,1D,325.63,327.45,325.33,329.0,444739,325.01,Upward,Above
+PHM,Consumer Cyclical,Residential Construction,2026-12-28,1D,113.81,113.63,113.2,114.14,1051766,114.75,Downward,Below
+Q,Technology,Semiconductor Equipment & Materials,2026-12-28,1D,109.7,107.0,106.65,109.75,1008862,110.01,Downward,Below
+QCOM,Technology,Semiconductors,2026-12-28,1D,164.41,163.36,161.5,164.83,4250218,163.07,Upward,Above
+PWR,Industrials,Engineering & Construction,2026-12-28,1D,669.14,666.0,665.28,672.14,544976,654.1,Upward,Above
+DGX,Healthcare,Diagnostics & Research,2026-12-28,1D,271.42,272.31,271.35,273.24,387195,269.9,Upward,Above
+RL,Consumer Cyclical,Apparel Manufacturing,2026-12-28,1D,383.96,380.41,380.93,386.55,318850,381.79,Upward,Above
+RJF,Financial Services,Asset Management,2026-12-28,1D,154.22,155.0,153.93,156.09,681753,153.39,Upward,Above
+RDDT,Communication Services,Internet Content & Information,2026-12-28,1D,112.08,113.63,110.26,113.63,4336066,109.8,Upward,Above
+O,Real Estate,REIT - Retail,2026-12-28,1D,60.1,59.93,59.85,60.35,3289687,59.23,Upward,Above
+REG,Real Estate,REIT - Retail,2026-12-28,1D,73.84,73.66,73.57,73.88,990077,73.3,Upward,Above
+REGN,Healthcare,Biotechnology,2026-12-28,1D,1040.0,1048.46,1038.74,1054.39,659243,1036.39,Upward,Above
+RF,Financial Services,Banks - Regional,2026-12-28,1D,24.56,24.55,24.44,24.65,7322150,24.4,Upward,Above
+RSG,Industrials,Waste Management,2026-12-28,1D,250.81,249.53,249.31,251.65,1197432,246.54,Upward,Above
+RMD,Healthcare,Medical Instruments & Supplies,2026-12-28,1D,241.24,242.56,241.01,244.64,829657,240.53,Upward,Above
+RVTY,Healthcare,Diagnostics & Research,2026-12-28,1D,158.08,157.71,157.43,159.07,480064,156.82,Upward,Above
+HOOD,Financial Services,Capital Markets,2026-12-28,1D,73.83,74.17,73.65,75.4,11194528,73.6,Upward,Above
+RKT,Financial Services,Mortgage Finance,2026-12-28,1D,15.63,15.52,15.49,15.8,19692927,15.54,Upward,Above
+ROK,Industrials,Specialty Industrial Machinery,2026-12-28,1D,404.94,403.42,402.21,405.92,362935,398.53,Upward,Above
+ROIV,Healthcare,Biotechnology,2026-12-28,1D,43.85,43.38,43.16,43.92,3582688,43.21,Upward,Above
+ROL,Consumer Cyclical,Personal Services,2026-12-28,1D,38.71,38.74,38.69,39.01,2345465,37.99,Upward,Above
+ROP,Technology,Software - Application,2026-12-28,1D,454.75,452.35,450.95,459.34,345219,453.67,Upward,Above
+ROST,Consumer Cyclical,Apparel Retail,2026-12-28,1D,196.77,194.66,194.32,199.01,2093109,196.06,Upward,Above
+RCL,Consumer Cyclical,Travel Services,2026-12-28,1D,302.33,297.75,296.27,304.77,2038711,310.07,Downward,Below
+RTX,Industrials,Aerospace & Defense,2026-12-28,1D,210.25,212.55,210.04,213.3,2372278,206.9,Upward,Above
+SPGI,Financial Services,Financial Data & Stock Exchanges,2026-12-28,1D,470.6,470.65,469.57,473.13,759399,465.33,Upward,Above
+CRM,Technology,Software - Application,2026-12-28,1D,156.03,155.2,153.9,156.06,6555651,157.9,Downward,Below
+SNDK,Technology,Computer Hardware,2026-12-28,1D,87.7,83.46,82.8,88.28,72376534,88.68,Downward,Below
+SBAC,Real Estate,REIT - Specialty,2026-12-28,1D,192.88,192.21,191.52,193.6,430033,188.77,Upward,Above
+SLB,Energy,Oil & Gas Equipment & Services,2026-12-28,1D,47.4,47.05,46.85,47.44,6778803,46.08,Upward,Above
+STX,Technology,Computer Hardware,2026-12-28,1D,606.51,585.0,580.56,607.43,2778797,592.5,Upward,Above
+SRE,Utilities,Utilities - Diversified,2026-12-28,1D,79.17,79.44,78.84,79.55,3093760,78.77,Upward,Above
+NOW,Technology,Software - Application,2026-12-28,1D,79.62,78.7,78.6,80.09,10936978,79.37,Upward,Above
+SN,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-12-28,1D,248.53,246.35,246.02,250.44,889159,246.26,Upward,Above
+SHW,Basic Materials,Specialty Chemicals,2026-12-28,1D,344.77,345.32,344.55,347.36,683553,343.69,Upward,Above
+SPG,Real Estate,REIT - Retail,2026-12-28,1D,224.09,223.62,224.03,224.84,634164,222.95,Upward,Above
+SKYD,Communication Services,Entertainment,2026-12-28,1D,8.92,8.66,8.66,8.93,10699493,8.42,Upward,Above
+SWKS,Technology,Semiconductors,2026-12-28,1D,79.02,77.73,77.0,79.23,1290287,78.75,Upward,Above
+SJM,Consumer Defensive,Packaged Foods,2026-12-28,1D,130.72,129.91,129.65,131.62,878635,128.16,Upward,Above
+SW,Consumer Cyclical,Packaging & Containers,2026-12-28,1D,39.32,38.95,38.91,39.36,3418910,38.72,Upward,Above
+SNA,Industrials,Tools & Accessories,2026-12-28,1D,353.64,352.78,351.75,354.2,243123,348.2,Upward,Above
+SOLV,Healthcare,Medical Instruments & Supplies,2026-12-28,1D,89.23,90.07,89.21,90.34,440728,88.4,Upward,Above
+SO,Utilities,Utilities - Regulated Electric,2026-12-28,1D,94.43,94.68,94.31,95.06,3187609,93.34,Upward,Above
+LUV,Industrials,Airlines,2026-12-28,1D,43.27,43.09,42.99,43.74,2654581,42.75,Upward,Above
+SWK,Industrials,Tools & Accessories,2026-12-28,1D,102.49,101.53,101.29,102.79,888504,101.13,Upward,Above
+SBUX,Consumer Cyclical,Restaurants,2026-12-28,1D,107.89,106.75,106.55,108.39,3852582,105.59,Upward,Above
+STT,Financial Services,Asset Management,2026-12-28,1D,158.75,158.59,157.88,159.47,1223082,157.0,Upward,Above
+STLD,Basic Materials,Steel,2026-12-28,1D,225.33,222.76,219.1,225.68,542126,219.13,Upward,Above
+STE,Healthcare,Medical Devices,2026-12-28,1D,251.19,252.38,247.59,253.28,303871,250.62,Upward,Above
+SYK,Healthcare,Medical Devices,2026-12-28,1D,299.24,299.23,296.76,301.55,1372848,296.33,Upward,Above
+SMCI,Technology,Computer Hardware,2026-12-28,1D,26.73,26.45,26.44,27.09,19356985,26.05,Upward,Above
+SYF,Financial Services,Credit Services,2026-12-28,1D,63.78,64.04,63.65,64.21,1991058,63.21,Upward,Above
+SNPS,Technology,Software - Infrastructure,2026-12-28,1D,420.43,422.27,416.38,423.86,1336470,436.1,Downward,Below
+SYY,Consumer Defensive,Food Distribution,2026-12-28,1D,79.43,78.78,78.58,79.59,3089211,78.29,Upward,Above
+TMUS,Communication Services,Telecom Services,2026-12-28,1D,171.25,173.07,170.6,174.29,2227257,167.71,Upward,Above
+TROW,Financial Services,Asset Management,2026-12-28,1D,94.89,95.0,94.76,95.56,1441195,94.64,Upward,Above
+TTWO,Communication Services,Electronic Gaming & Multimedia,2026-12-28,1D,210.2,209.54,207.95,211.92,1343794,211.85,Downward,Below
+TPR,Consumer Cyclical,Luxury Goods,2026-12-28,1D,130.84,129.21,129.0,133.31,4326853,125.3,Upward,Above
+TRGP,Energy,Oil & Gas Midstream,2026-12-28,1D,315.61,317.62,315.15,318.61,676990,309.59,Upward,Above
+TGT,Consumer Defensive,Discount Stores,2026-12-28,1D,162.17,160.26,159.0,163.89,3936861,161.71,Upward,Above
+TEL,Technology,Electronic Components,2026-12-28,1D,221.27,219.0,218.45,221.72,838114,216.22,Upward,Above
+TDY,Technology,Scientific & Technical Instruments,2026-12-28,1D,666.7,668.0,663.61,685.0,185042,665.55,Upward,Above
+TER,Technology,Semiconductor Equipment & Materials,2026-12-28,1D,228.06,217.4,216.52,229.15,2571548,229.57,Downward,Below
+TSLA,Consumer Cyclical,Auto Manufacturers,2026-12-28,1D,385.83,388.91,379.78,391.25,21691353,386.05,Downward,Below
+TXN,Technology,Semiconductors,2026-12-28,1D,295.19,293.59,290.55,296.55,3022636,290.75,Upward,Above
+TPL,Energy,Oil & Gas E&P,2026-12-28,1D,282.13,277.26,276.71,282.49,382293,275.57,Upward,Above
+TXT,Industrials,Aerospace & Defense,2026-12-28,1D,82.36,82.82,82.17,83.12,1076895,81.2,Upward,Above
+TMO,Healthcare,Diagnostics & Research,2026-12-28,1D,727.25,728.63,725.01,729.68,802926,715.88,Upward,Above
+TJX,Consumer Cyclical,Apparel Retail,2026-12-28,1D,140.74,140.0,139.79,142.09,4173775,138.89,Upward,Above
+TKO,Communication Services,Entertainment,2026-12-28,1D,225.37,225.25,224.95,227.11,747492,221.52,Upward,Above
+TSCO,Consumer Cyclical,Specialty Retail,2026-12-28,1D,36.98,36.55,36.46,37.76,6390682,35.81,Upward,Above
+TT,Industrials,Building Products & Equipment,2026-12-28,1D,393.79,396.89,393.05,397.8,799920,395.76,Downward,Below
+TDG,Industrials,Aerospace & Defense,2026-12-28,1D,1304.19,1298.0,1292.5,1307.31,198330,1281.1,Upward,Above
+TRV,Financial Services,Insurance - Property & Casualty,2026-12-28,1D,386.66,387.29,385.16,388.52,594955,383.85,Upward,Above
+TRMB,Technology,Scientific & Technical Instruments,2026-12-28,1D,57.76,57.95,57.28,58.29,1452837,56.61,Upward,Above
+TFC,Financial Services,Banks - Regional,2026-12-28,1D,42.79,42.77,42.63,42.9,5085333,42.49,Upward,Above
+TWLO,Technology,Software - Infrastructure,2026-12-28,1D,174.23,174.86,172.0,175.81,1273279,175.31,Downward,Below
+TYL,Technology,Software - Application,2026-12-28,1D,412.16,409.2,407.0,413.9,257476,408.57,Upward,Above
+TSN,Consumer Defensive,Farm Products,2026-12-28,1D,64.08,63.6,63.51,64.31,1591021,63.18,Upward,Above
+USB,Financial Services,Banks - Regional,2026-12-28,1D,53.47,53.43,53.26,53.69,4975633,53.03,Upward,Above
+UBER,Technology,Software - Application,2026-12-28,1D,60.86,61.12,60.29,61.17,15324383,60.79,Upward,Above
+UDR,Real Estate,REIT - Residential,2026-12-28,1D,38.62,38.8,38.56,38.83,2352340,37.82,Upward,Above
+ULTA,Consumer Cyclical,Specialty Retail,2026-12-28,1D,604.03,614.28,596.31,616.63,529254,615.34,Downward,Below
+UNP,Industrials,Railroads,2026-12-28,1D,292.92,290.69,290.42,293.26,1472309,287.52,Upward,Above
+UAL,Industrials,Airlines,2026-12-28,1D,108.1,106.14,105.89,108.27,2507166,107.11,Upward,Above
+UPS,Industrials,Integrated Freight & Logistics,2026-12-28,1D,115.39,115.16,114.76,115.71,2681037,113.12,Upward,Above
+URI,Industrials,Rental & Leasing Services,2026-12-28,1D,1137.0,1137.28,1130.05,1145.85,195314,1112.68,Upward,Above
+UNH,Healthcare,Healthcare Plans,2026-12-28,1D,355.21,350.8,349.76,355.39,3563146,348.95,Upward,Above
+UHS,Healthcare,Medical Care Facilities,2026-12-28,1D,198.41,199.08,197.66,200.88,643786,191.99,Upward,Above
+VLO,Energy,Oil & Gas Refining & Marketing,2026-12-28,1D,366.07,368.0,362.92,369.49,1692151,359.24,Upward,Above
+VEEV,Healthcare,Health Information Services,2026-12-28,1D,277.66,274.48,273.63,278.84,626509,272.51,Upward,Above
+VTR,Real Estate,REIT - Healthcare Facilities,2026-12-28,1D,92.41,93.2,92.3,93.48,1484533,91.14,Upward,Above
+VLTO,Industrials,Pollution & Treatment Controls,2026-12-28,1D,117.88,117.88,117.65,118.56,778216,116.65,Upward,Above
+VRSN,Technology,Software - Infrastructure,2026-12-28,1D,343.37,342.07,340.0,343.67,369241,336.35,Upward,Above
+VRSK,Industrials,Consulting Services,2026-12-28,1D,215.0,215.33,214.77,216.35,532063,211.33,Upward,Above
+VZ,Communication Services,Telecom Services,2026-12-28,1D,51.33,51.37,51.28,51.68,13089522,50.28,Upward,Above
+VRTX,Healthcare,Biotechnology,2026-12-28,1D,522.51,525.19,521.45,527.0,655325,523.75,Downward,Below
+VRT,Industrials,Electrical Equipment & Parts,2026-12-28,1D,187.58,182.81,182.62,187.81,2653534,185.76,Upward,Above
+VTRS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-12-28,1D,19.38,19.52,19.33,19.68,5370595,19.54,Downward,Below
+VICI,Real Estate,REIT - Diversified,2026-12-28,1D,24.25,24.06,24.05,24.3,6808091,23.85,Upward,Above
+V,Financial Services,Credit Services,2026-12-28,1D,447.08,446.66,445.95,448.63,3208212,438.24,Upward,Above
+VST,Utilities,Utilities - Independent Power Producers,2026-12-28,1D,147.99,147.68,145.76,148.18,2038821,143.84,Upward,Above
+VMRK,Real Estate,REIT - Residential,2026-12-28,1D,68.47,68.68,68.43,68.79,2399033,67.3,Upward,Above
+VMC,Basic Materials,Building Materials,2026-12-28,1D,288.13,285.65,286.87,289.1,458507,283.12,Upward,Above
+VYLR,Financial Services,Shell Companies,2026-12-28,1D,67.59,67.75,67.11,67.99,1808594,67.62,Downward,Below
+WRB,Financial Services,Insurance - Property & Casualty,2026-12-28,1D,74.9,75.14,74.69,75.33,1166686,73.93,Upward,Above
+GWW,Industrials,Industrial Distribution,2026-12-28,1D,1423.18,1434.26,1420.42,1437.31,186165,1422.71,Upward,Above
+WAB,Industrials,Railroads,2026-12-28,1D,290.06,290.8,289.43,291.05,464811,287.22,Upward,Above
+WMT,Consumer Defensive,Discount Stores,2026-12-28,1D,124.33,124.92,124.12,125.61,18376541,123.3,Upward,Above
+DIS,Communication Services,Entertainment,2026-12-28,1D,135.3,136.0,134.84,136.0,5930089,132.84,Upward,Above
+WM,Industrials,Waste Management,2026-12-28,1D,242.98,242.58,240.5,243.72,921974,239.57,Upward,Above
+WAT,Healthcare,Diagnostics & Research,2026-12-28,1D,485.06,482.01,481.51,486.96,226547,481.73,Upward,Above
+WEC,Utilities,Utilities - Regulated Electric,2026-12-28,1D,117.9,118.42,117.76,118.74,1969929,116.48,Upward,Above
+WFC,Financial Services,Banks - Diversified,2026-12-28,1D,79.61,79.48,79.33,79.82,7120841,78.57,Upward,Above
+WELL,Real Estate,REIT - Healthcare Facilities,2026-12-28,1D,265.3,267.21,265.22,267.61,2174900,260.15,Upward,Above
+WST,Healthcare,Medical Instruments & Supplies,2026-12-28,1D,380.36,384.0,379.89,385.0,348095,378.09,Upward,Above
+WDC,Technology,Computer Hardware,2026-12-28,1D,358.47,352.2,350.02,360.0,4300462,353.63,Upward,Above
+WY,Real Estate,REIT - Specialty,2026-12-28,1D,19.49,19.26,19.22,19.49,5151396,19.33,Upward,Above
+WSM,Consumer Cyclical,Specialty Retail,2026-12-28,1D,175.39,176.8,174.03,177.75,1284128,178.75,Downward,Below
+WMB,Energy,Oil & Gas Midstream,2026-12-28,1D,74.21,75.11,73.85,75.11,5125433,73.05,Upward,Above
+WTW,Financial Services,Insurance Brokers,2026-12-28,1D,356.28,356.68,355.7,359.4,259787,350.75,Upward,Above
+WDAY,Technology,Software - Application,2026-12-28,1D,166.35,166.24,164.42,167.49,1286508,165.36,Upward,Above
+WYNN,Consumer Cyclical,Resorts & Casinos,2026-12-28,1D,81.13,80.0,79.79,81.42,1308674,80.98,Upward,Above
+XEL,Utilities,Utilities - Regulated Electric,2026-12-28,1D,79.64,79.96,79.48,80.07,3892609,79.01,Upward,Above
+XYL,Industrials,Specialty Industrial Machinery,2026-12-28,1D,98.36,98.74,98.17,98.96,1049756,96.87,Upward,Above
+YUM,Consumer Cyclical,Restaurants,2026-12-28,1D,165.72,167.27,165.71,168.31,1048375,165.88,Downward,Below
+ZBRA,Technology,Communication Equipment,2026-12-28,1D,334.51,325.0,324.81,334.56,320768,325.06,Upward,Above
+ZBH,Healthcare,Medical Devices,2026-12-28,1D,106.03,106.64,105.92,107.23,855163,105.35,Upward,Above
+ZTS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-12-28,1D,84.33,84.03,83.56,84.77,2228248,82.44,Upward,Above
+NBIS,Communication Services,Internet Content & Information,2026-12-28,1D,93.86,91.6,90.3,94.07,12566573,95.38,Downward,Below
+PINS,Communication Services,Internet Content & Information,2026-12-28,1D,20.51,20.38,20.07,20.55,6781346,20.33,Upward,Above
+RBLX,Communication Services,Electronic Gaming & Multimedia,2026-12-28,1D,78.48,76.46,76.25,79.02,7460674,75.23,Upward,Above
+SPOT,Communication Services,Internet Content & Information,2026-12-28,1D,619.51,619.53,616.33,621.54,618571,615.81,Upward,Above
+Z,Communication Services,Internet Content & Information,2026-12-28,1D,27.77,27.31,26.96,27.8,2928413,27.7,Upward,Above
+AA,Basic Materials,Aluminum,2026-12-28,1D,36.48,35.54,35.5,36.71,4052709,35.95,Upward,Above
+AEM,Basic Materials,Gold,2026-12-28,1D,169.89,169.45,167.65,170.07,759001,169.68,Upward,Above
+AGI,Basic Materials,Gold,2026-12-28,1D,27.48,27.25,27.01,27.52,1778130,27.69,Downward,Below
+CE,Basic Materials,Chemicals,2026-12-28,1D,44.97,44.23,44.1,45.03,780217,44.11,Upward,Above
+CENX,Basic Materials,Aluminum,2026-12-28,1D,27.69,27.07,26.91,27.87,1216277,27.45,Upward,Above
+CLF,Basic Materials,Steel,2026-12-28,1D,13.7,13.48,13.35,13.83,15531962,12.73,Upward,Above
+CTVA,Basic Materials,Agricultural Inputs,2026-12-28,1D,7.75,7.72,7.64,7.8,9017403,7.74,Upward,Above
+CSTM,Basic Materials,Aluminum,2026-12-28,1D,21.15,20.93,20.75,21.15,1923561,21.11,Upward,Above
+FNV,Basic Materials,Gold,2026-12-28,1D,254.3,252.33,251.51,255.15,247085,253.79,Upward,Above
+HUN,Basic Materials,Chemicals,2026-12-28,1D,8.25,7.96,7.96,8.27,2042430,8.02,Upward,Above
+MOS,Basic Materials,Agricultural Inputs,2026-12-28,1D,22.34,22.06,21.69,22.5,4261971,21.89,Upward,Above
+MP,Basic Materials,Other Industrial Metals & Mining,2026-12-28,1D,42.09,43.0,40.59,43.73,30731982,39.0,Upward,Above
+SCCO,Basic Materials,Copper,2026-12-28,1D,142.8,140.8,140.01,143.34,759724,142.25,Upward,Above
+TECK,Basic Materials,Copper,2026-12-28,1D,49.27,48.0,48.0,49.42,1646551,49.93,Downward,Below
+WPM,Basic Materials,Gold,2026-12-28,1D,136.12,134.47,133.85,136.31,645592,135.0,Upward,Above
+AEO,Consumer Cyclical,Apparel Retail,2026-12-28,1D,19.38,19.15,19.15,19.79,3536816,19.4,Downward,Below
+ALSN,Consumer Cyclical,Auto Parts,2026-12-28,1D,126.06,125.32,125.32,126.96,605954,124.1,Upward,Above
+ANF,Consumer Cyclical,Apparel Retail,2026-12-28,1D,193.04,188.99,188.59,197.5,1761635,185.1,Upward,Above
+BABA,Consumer Cyclical,Internet Retail,2026-12-28,1D,83.26,83.11,82.8,83.54,8788355,84.48,Downward,Below
+BIRK,Consumer Cyclical,Footwear & Accessories,2026-12-28,1D,27.61,28.12,27.43,28.58,3912726,27.4,Upward,Above
+BOOT,Consumer Cyclical,Apparel Retail,2026-12-28,1D,133.79,128.57,128.15,136.72,1201551,132.83,Upward,Above
+BURL,Consumer Cyclical,Apparel Retail,2026-12-28,1D,221.57,215.18,215.18,222.9,893442,221.01,Upward,Above
+BROS,Consumer Cyclical,Restaurants,2026-12-28,1D,32.99,32.13,31.77,33.09,2566838,32.91,Upward,Above
+BWA,Consumer Cyclical,Auto Parts,2026-12-28,1D,49.82,49.57,49.51,50.01,1066509,49.39,Upward,Above
+CART,Consumer Cyclical,Internet Retail,2026-12-28,1D,56.35,56.5,56.24,56.6,899683,56.38,Downward,Below
+CROX,Consumer Cyclical,Footwear & Accessories,2026-12-28,1D,142.08,140.7,140.7,143.09,497518,143.9,Downward,Below
+CWH,Consumer Cyclical,Auto & Truck Dealerships,2026-12-28,1D,4.74,4.52,4.49,4.74,1325437,4.59,Upward,Above
+CZR,Consumer Cyclical,Resorts & Casinos,2026-12-28,1D,29.82,29.63,29.63,29.82,1727543,29.59,Upward,Above
+DKNG,Consumer Cyclical,Gambling,2026-12-28,1D,17.93,17.52,17.38,18.18,6944774,17.34,Upward,Above
+DKS,Consumer Cyclical,Specialty Retail,2026-12-28,1D,125.57,126.84,125.25,127.54,1474884,128.6,Downward,Below
+ETSY,Consumer Cyclical,Internet Retail,2026-12-28,1D,73.68,74.35,73.29,75.32,2230034,74.47,Downward,Below
+FND,Consumer Cyclical,Home Improvement Retail,2026-12-28,1D,44.25,43.06,43.25,44.25,3054293,44.04,Upward,Above
+GT,Consumer Cyclical,Auto Parts,2026-12-28,1D,2.94,3.0,2.91,3.05,11521875,3.05,Downward,Below
+H,Consumer Cyclical,Lodging,2026-12-28,1D,181.61,178.44,180.43,182.88,463279,182.15,Downward,Below
+KBH,Consumer Cyclical,Residential Construction,2026-12-28,1D,40.16,39.44,39.38,40.23,1444741,40.15,Upward,Above
+KMX,Consumer Cyclical,Auto & Truck Dealerships,2026-12-28,1D,61.01,59.96,59.65,61.01,1423785,58.22,Upward,Above
+LKQ,Consumer Cyclical,Auto Parts,2026-12-28,1D,19.12,19.14,19.08,19.29,3764876,18.83,Upward,Above
+M,Consumer Cyclical,Department Stores,2026-12-28,1D,17.87,18.01,17.73,18.25,9100901,18.19,Downward,Below
+MELI,Consumer Cyclical,Internet Retail,2026-12-28,1D,1515.59,1510.13,1504.28,1524.77,228123,1494.72,Upward,Above
+ONON,Consumer Cyclical,Footwear & Accessories,2026-12-28,1D,28.68,28.38,28.28,28.77,4987552,28.63,Upward,Above
+PENN,Consumer Cyclical,Resorts & Casinos,2026-12-28,1D,17.75,17.5,17.26,17.75,2983564,17.87,Downward,Below
+PZZA,Consumer Cyclical,Restaurants,2026-12-28,1D,16.85,16.62,16.6,17.07,869244,16.65,Upward,Above
+RIVN,Consumer Cyclical,Auto Manufacturers,2026-12-28,1D,12.71,12.9,12.37,13.05,26262706,12.75,Downward,Below
+RH,Consumer Cyclical,Specialty Retail,2026-12-28,1D,55.06,56.03,53.76,55.97,2111397,59.28,Downward,Below
+SE,Consumer Cyclical,Internet Retail,2026-12-28,1D,76.22,75.79,75.16,76.32,4741016,75.23,Upward,Above
+SHAK,Consumer Cyclical,Restaurants,2026-12-28,1D,63.47,64.46,62.29,64.82,1759194,65.85,Downward,Below
+TOL,Consumer Cyclical,Residential Construction,2026-12-28,1D,131.56,130.33,130.33,131.91,785968,131.42,Upward,Above
+VVV,Consumer Cyclical,Auto & Truck Dealerships,2026-12-28,1D,36.94,36.76,36.61,37.41,1792526,37.18,Downward,Below
+W,Consumer Cyclical,Internet Retail,2026-12-28,1D,96.65,95.81,95.05,98.2,1299511,96.53,Upward,Above
+WHR,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-12-28,1D,22.61,20.79,20.72,22.63,4267754,21.84,Upward,Above
+WING,Consumer Cyclical,Restaurants,2026-12-28,1D,162.68,161.76,160.81,166.24,512221,158.32,Upward,Above
+CELH,Consumer Defensive,Beverages - Non-Alcoholic,2026-12-28,1D,33.05,34.0,32.8,34.04,4630030,34.35,Downward,Below
+ELF,Consumer Defensive,Household & Personal Products,2026-12-28,1D,96.47,95.43,94.24,96.53,1360465,101.57,Downward,Below
+HIMS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-12-28,1D,12.83,12.88,12.65,12.97,9117858,13.15,Downward,Below
+CNX,Energy,Oil & Gas E&P,2026-12-28,1D,33.62,34.89,33.46,34.91,1713046,33.85,Downward,Below
+UEC,Energy,Uranium,2026-12-28,1D,5.97,5.98,5.75,6.04,10926714,5.74,Upward,Above
+IREN,Financial Services,Capital Markets,2026-12-28,1D,13.97,13.04,13.01,14.07,68795077,13.32,Upward,Above
+MARA,Financial Services,Capital Markets,2026-12-28,1D,4.95,4.75,4.74,4.96,19856840,4.8,Upward,Above
+ONB,Financial Services,Banks - Regional,2026-12-28,1D,21.37,21.12,21.12,21.43,2522422,21.26,Upward,Above
+RY,Financial Services,Banks - Diversified,2026-12-28,1D,182.86,183.0,182.62,183.42,215705,181.77,Upward,Above
+SEZL,Financial Services,Credit Services,2026-12-28,1D,140.77,144.21,139.57,146.28,403782,146.71,Downward,Below
+SOFI,Financial Services,Credit Services,2026-12-28,1D,13.15,13.09,12.99,13.2,44889368,13.05,Upward,Above
+TD,Financial Services,Banks - Diversified,2026-12-28,1D,109.5,109.73,108.61,109.92,470182,108.9,Upward,Above
+UPST,Financial Services,Credit Services,2026-12-28,1D,17.85,17.99,17.76,18.34,3626649,17.84,Upward,Above
+CRSP,Healthcare,Biotechnology,2026-12-28,1D,39.62,39.66,39.31,39.98,1149469,40.45,Downward,Below
+TEM,Healthcare,Health Information Services,2026-12-28,1D,65.79,64.42,64.13,65.88,2023053,65.53,Upward,Above
+AER,Industrials,Rental & Leasing Services,2026-12-28,1D,177.82,176.96,176.73,178.46,627312,174.24,Upward,Above
+ARMK,Industrials,Specialty Business Services,2026-12-28,1D,61.37,60.62,60.6,61.4,1451929,60.24,Upward,Above
+BLDR,Industrials,Building Products & Equipment,2026-12-28,1D,46.75,46.48,46.01,47.03,1411826,47.79,Downward,Below
+SPCX,Industrials,Aerospace & Defense,2026-12-28,1D,154.47,155.3,152.5,156.75,59130654,151.92,Upward,Above
+UHAL,Industrials,Rental & Leasing Services,2026-12-28,1D,52.56,52.88,52.29,53.25,194350,52.5,Upward,Above
+ZIM,Industrials,Marine Shipping,2026-12-28,1D,33.6,33.31,32.92,33.71,1254849,33.16,Upward,Above
+AI,Technology,Software - Infrastructure,2026-12-28,1D,4.75,4.72,4.64,4.78,5332824,4.93,Downward,Below
+AFRM,Financial Services,Credit Services,2026-12-28,1D,68.36,67.92,67.25,68.62,1808634,67.61,Upward,Above
+ARM,Technology,Semiconductors,2026-12-28,1D,187.12,180.27,179.3,187.91,2392459,183.86,Upward,Above
+ASML,Technology,Semiconductor Equipment & Materials,2026-12-28,1D,1402.11,1353.05,1352.51,1406.77,1502413,1367.01,Upward,Above
+BULL,Technology,Software - Application,2026-12-28,1D,3.89,3.9,3.81,3.94,8781406,3.93,Downward,Below
+CORZ,Technology,Software - Infrastructure,2026-12-28,1D,11.72,11.18,11.17,11.73,9954217,11.37,Upward,Above
+CRUS,Technology,Semiconductors,2026-12-28,1D,109.14,109.08,108.4,109.46,280682,109.16,Downward,Below
+CRWV,Technology,Software - Infrastructure,2026-12-28,1D,57.79,54.91,54.41,57.95,33250233,53.79,Upward,Above
+CSIQ,Technology,Solar,2026-12-28,1D,4.4,4.45,4.36,4.8,2307996,4.4,Downward,Below
+DOCU,Technology,Software - Application,2026-12-28,1D,80.26,80.39,79.7,80.81,1050016,80.43,Downward,Below
+ENTG,Technology,Semiconductor Equipment & Materials,2026-12-28,1D,147.53,142.75,141.54,148.26,1564523,147.93,Downward,Below
+GTLB,Technology,Software - Infrastructure,2026-12-28,1D,52.87,52.71,51.86,52.95,1089542,52.23,Upward,Above
+INFY,Technology,Information Technology Services,2026-12-28,1D,11.82,11.89,11.77,11.9,5846247,12.07,Downward,Below
+JKS,Technology,Solar,2026-12-28,1D,7.56,7.07,7.05,7.69,711926,7.28,Upward,Above
+LSCC,Technology,Semiconductors,2026-12-28,1D,180.11,183.95,175.52,183.95,4455627,178.33,Upward,Above
+LYFT,Technology,Software - Application,2026-12-28,1D,15.99,16.1,15.51,16.16,8780849,15.57,Upward,Above
+MDB,Technology,Software - Infrastructure,2026-12-28,1D,282.14,279.3,275.31,282.32,771504,277.23,Upward,Above
+MSTR,Technology,Software - Application,2026-12-28,1D,63.6,63.08,62.25,64.21,25664496,62.19,Upward,Above
+NET,Technology,Software - Infrastructure,2026-12-28,1D,393.82,393.49,386.46,395.99,1695319,382.15,Upward,Above
+PSN,Technology,Information Technology Services,2026-12-28,1D,55.85,56.18,55.35,56.44,686326,56.59,Downward,Below
+SAP,Technology,Software - Application,2026-12-28,1D,204.8,203.77,203.39,205.34,685435,202.09,Upward,Above
+SHOP,Technology,Software - Application,2026-12-28,1D,175.07,178.61,171.4,178.92,7269230,172.57,Upward,Above
+SNOW,Technology,Software - Application,2026-12-28,1D,302.31,298.28,295.45,302.62,2666132,294.22,Upward,Above
+TOST,Technology,Software - Infrastructure,2026-12-28,1D,34.05,34.0,33.82,34.47,3347561,33.59,Upward,Above
+TSM,Technology,Semiconductors,2026-12-28,1D,348.03,345.0,341.39,349.2,8260151,347.33,Upward,Above
+U,Technology,Software - Application,2026-12-28,1D,53.79,53.1,52.14,54.52,10333509,51.94,Upward,Above
+ZM,Technology,Software - Application,2026-12-28,1D,88.16,87.97,87.29,88.32,1070279,88.32,Downward,Below
+ZS,Technology,Software - Infrastructure,2026-12-28,1D,289.85,287.9,282.86,290.24,640396,282.36,Upward,Above
+CBRS,Technology,Semiconductors,2026-12-28,1D,124.55,124.8,118.0,125.58,6483869,127.65,Downward,Below
+CRDO,Technology,Semiconductors,2026-12-28,1D,93.34,91.11,90.5,94.1,4549880,95.57,Downward,Below
+GFS,Technology,Semiconductors,2026-12-28,1D,39.03,37.28,37.12,39.21,3290441,38.32,Upward,Above
+SKHY,Technology,Semiconductors,2026-12-28,1D,121.48,119.5,118.47,122.32,15249525,126.21,Downward,Below
+PATH,Technology,Software - Infrastructure,2026-12-28,1D,9.15,9.15,9.02,9.2,15155942,9.2,Downward,Below
+DUOL,Technology,Software - Application,2026-12-28,1D,172.68,167.35,166.26,172.98,746707,170.32,Upward,Above
+FIG,Technology,Software - Application,2026-12-28,1D,14.16,13.8,13.63,14.2,7582965,14.53,Downward,Below
+HUBS,Technology,Software - Application,2026-12-28,1D,159.87,158.13,156.58,160.07,536570,162.11,Downward,Below
+MNDY,Technology,Software - Application,2026-12-28,1D,66.78,66.46,66.15,67.7,533417,66.63,Upward,Above
+SOUN,Technology,Software - Application,2026-12-28,1D,2.55,2.55,2.46,2.59,19056905,2.61,Downward,Below
+TEAM,Technology,Software - Application,2026-12-28,1D,127.47,126.58,125.27,128.82,1157596,127.73,Downward,Below
+RGTI,Technology,Computer Hardware,2026-12-28,1D,10.23,10.34,9.95,10.63,17386071,10.99,Downward,Below
+OUST,Technology,Electronic Components,2026-12-28,1D,28.72,28.11,27.96,28.96,1123346,28.92,Downward,Below
+ASTS,Technology,Communication Equipment,2026-12-28,1D,26.5,27.05,25.86,27.45,14863451,27.66,Downward,Below
+NOK,Technology,Communication Equipment,2026-12-28,1D,8.23,8.18,8.15,8.24,34413791,8.15,Upward,Above
+ENPH,Technology,Solar,2026-12-28,1D,22.45,21.21,21.1,22.5,5498620,21.64,Upward,Above
+RUN,Technology,Solar,2026-12-28,1D,8.32,8.09,8.04,8.36,4818689,7.94,Upward,Above
+SEDG,Technology,Solar,2026-12-28,1D,20.82,19.95,19.6,20.92,2394759,20.54,Upward,Above
+SHLS,Technology,Solar,2026-12-28,1D,6.88,6.68,6.58,6.91,1659906,6.86,Upward,Above
+WYFI,Technology,Information Technology Services,2026-12-28,1D,7.73,7.95,7.43,8.14,1778156,8.85,Downward,Below
+APLD,Technology,Information Technology Services,2026-12-28,1D,11.91,11.24,11.18,11.95,19891516,11.62,Upward,Above
+NXT,Technology,Solar,2026-12-28,1D,77.11,73.82,73.73,77.25,1579481,75.26,Upward,Above
+PURR,Financial Services,Capital Markets,2026-12-28,1D,8.16,8.24,8.11,8.38,5638447,8.12,Upward,Above
+BIDU,Communication Services,Internet Content & Information,2026-12-28,1D,60.9,61.0,60.61,61.31,4243451,62.54,Downward,Below
+SNAP,Communication Services,Internet Content & Information,2026-12-28,1D,5.66,5.73,5.47,5.78,32639772,5.68,Downward,Below
+IMAX,Communication Services,Entertainment,2026-12-28,1D,49.19,49.87,48.89,50.17,391530,49.53,Downward,Below
+BHP,Basic Materials,Other Industrial Metals & Mining,2026-12-28,1D,76.31,75.35,75.35,76.44,2279162,75.18,Upward,Above
+RIO,Basic Materials,Other Industrial Metals & Mining,2026-12-28,1D,77.99,77.68,77.56,78.1,1497243,77.73,Upward,Above
+VALE,Basic Materials,Other Industrial Metals & Mining,2026-12-28,1D,9.7,9.66,9.61,9.7,15191804,9.73,Downward,Below
+SQM,Basic Materials,Specialty Chemicals,2026-12-28,1D,48.43,48.25,48.03,48.46,745458,48.67,Downward,Below
+AMR,Basic Materials,Coking Coal,2026-12-28,1D,150.17,149.98,147.46,150.96,123273,145.68,Upward,Above
+JD,Consumer Cyclical,Internet Retail,2026-12-28,1D,27.42,27.34,27.18,27.57,10335600,26.89,Upward,Above
+PDD,Consumer Cyclical,Internet Retail,2026-12-28,1D,89.34,88.82,87.94,89.56,4680917,88.82,Upward,Above
+CHPT,Consumer Cyclical,Specialty Retail,2026-12-28,1D,12.22,12.36,12.13,12.98,975326,11.72,Upward,Above
+CAVA,Consumer Cyclical,Restaurants,2026-12-28,1D,54.41,53.44,53.13,55.36,1510656,55.41,Downward,Below
+TXRH,Consumer Cyclical,Restaurants,2026-12-28,1D,184.15,177.72,177.37,185.19,872480,181.09,Upward,Above
+NIO,Consumer Cyclical,Auto Manufacturers,2026-12-28,1D,2.54,2.56,2.52,2.58,37714893,2.62,Downward,Below
+NOMD,Consumer Defensive,Packaged Foods,2026-12-28,1D,12.05,12.01,11.94,12.11,456996,11.84,Upward,Above
+BMNR,Financial Services,Capital Markets,2026-12-28,1D,13.29,13.17,13.12,13.62,25331576,12.87,Upward,Above
+CLSK,Financial Services,Capital Markets,2026-12-28,1D,5.34,5.08,5.08,5.39,16951726,5.09,Upward,Above
+CRCL,Financial Services,Capital Markets,2026-12-28,1D,46.28,46.09,45.62,46.83,6993567,46.13,Upward,Above
+GLXY,Financial Services,Capital Markets,2026-12-28,1D,10.65,10.1,10.1,10.69,6458042,10.24,Upward,Above
+HUT,Financial Services,Capital Markets,2026-12-28,1D,58.62,56.85,56.31,58.9,1606724,58.82,Downward,Below
+RIOT,Financial Services,Capital Markets,2026-12-28,1D,18.15,17.16,17.16,18.16,10391531,17.68,Upward,Above
+OSCR,Healthcare,Healthcare Plans,2026-12-28,1D,25.61,25.87,25.24,26.11,2096061,25.59,Upward,Above
+TWST,Healthcare,Biotechnology,2026-12-28,1D,121.4,119.84,117.83,121.52,982216,122.05,Downward,Below
+BEAM,Healthcare,Biotechnology,2026-12-28,1D,26.11,25.82,25.31,26.18,777212,26.62,Downward,Below
+BMRN,Healthcare,Biotechnology,2026-12-28,1D,63.6,63.95,63.41,64.21,934235,64.35,Downward,Below
+BNTX,Healthcare,Biotechnology,2026-12-28,1D,81.74,82.79,81.51,82.97,772150,84.12,Downward,Below
+CYTK,Healthcare,Biotechnology,2026-12-28,1D,50.33,50.3,49.81,50.62,909751,50.69,Downward,Below
+GMAB,Healthcare,Biotechnology,2026-12-28,1D,53.17,52.83,52.73,53.49,1238717,53.11,Upward,Above
+NTLA,Healthcare,Biotechnology,2026-12-28,1D,9.28,9.45,9.17,9.5,2224532,9.55,Downward,Below
+ELAN,Healthcare,Drug Manufacturers - Specialty & Generic,2026-12-28,1D,26.38,26.83,26.37,26.96,3084297,26.93,Downward,Below
+AVAV,Industrials,Aerospace & Defense,2026-12-28,1D,130.62,137.93,129.41,139.5,910582,133.77,Downward,Below
+KTOS,Industrials,Aerospace & Defense,2026-12-28,1D,32.87,33.9,32.67,34.44,3395426,33.32,Downward,Below
+RKLB,Industrials,Aerospace & Defense,2026-12-28,1D,54.21,54.87,53.62,55.6,12632392,56.58,Downward,Below
+SWBI,Industrials,Aerospace & Defense,2026-12-28,1D,16.41,16.91,16.29,16.95,586740,16.54,Downward,Below
+POOL,Industrials,Industrial Distribution,2026-12-28,1D,198.98,199.62,198.28,201.15,349187,200.9,Downward,Below
+ALK,Industrials,Airlines,2026-12-28,1D,36.95,36.4,36.3,37.02,2339368,36.77,Upward,Above
+OPEN,Real Estate,Real Estate Services,2026-12-28,1D,1.15,1.15,1.12,1.2,29391749,1.12,Upward,Above
+BEPC,Utilities,Utilities - Renewable,2026-12-23,1D,35.88,36.4,35.6,37.0,4998463,35.88,,Below
+AEHR,Technology,Semiconductor Equipment & Materials,2026-12-28,1D,50.23,48.43,48.21,50.85,1014129,51.39,Downward,Below
+ATEN,Technology,Software - Infrastructure,2026-12-28,1D,46.3,46.44,45.19,46.59,1348475,44.21,Upward,Above
+CAKE,Consumer Cyclical,Restaurants,2026-12-28,1D,93.67,93.05,92.85,95.17,905999,94.96,Downward,Below
+CALY,Consumer Cyclical,Leisure,2026-12-28,1D,17.14,17.0,16.97,17.32,1220918,17.11,Upward,Above
+CCJ,Energy,Uranium,2026-12-28,1D,67.08,66.28,66.31,67.16,1633129,66.84,Upward,Above
+UUUU,Energy,Uranium,2026-12-28,1D,7.14,7.25,6.93,7.3,24763739,6.32,Upward,Above
+CGNX,Technology,Scientific & Technical Instruments,2026-12-28,1D,49.18,48.27,48.1,49.25,1111082,48.76,Upward,Above
+CIFR,Technology,Information Technology Services,2026-12-28,1D,7.28,6.61,6.57,7.31,36941086,7.04,Upward,Above
+COHU,Technology,Semiconductor Equipment & Materials,2026-12-28,1D,39.69,38.25,38.24,39.94,337427,40.28,Downward,Below
+ONDS,Technology,Communication Equipment,2026-12-28,1D,4.94,5.11,4.87,5.31,56041155,4.71,Upward,Above
+NVAX,Healthcare,Biotechnology,2026-12-28,1D,7.44,7.49,7.34,7.55,2901494,7.51,Downward,Below
+POET,Technology,Semiconductors,2026-12-28,1D,3.75,3.73,3.62,3.77,5769550,3.91,Downward,Below
+SMTC,Technology,Semiconductors,2026-12-28,1D,109.57,110.0,107.93,110.9,1416888,114.05,Downward,Below
+SYM,Industrials,Specialty Industrial Machinery,2026-12-28,1D,33.23,33.34,32.97,33.95,1828150,33.64,Downward,Below
+USAR,Basic Materials,Other Industrial Metals & Mining,2026-12-28,1D,6.89,6.72,6.19,7.15,142948429,5.93,Upward,Above
+WULF,Financial Services,Capital Markets,2026-12-28,1D,10.82,10.27,10.27,10.82,33795484,10.48,Upward,Above
+FROG,Technology,Software - Application,2026-12-28,1D,116.29,117.28,114.71,117.54,806407,116.1,Upward,Above
+STAA,Healthcare,Medical Instruments & Supplies,2026-12-28,1D,25.2,25.11,25.03,25.34,238121,25.02,Upward,Above
+ANT,Technology,Software - Application,2026-12-28,1D,154.16,157.68,152.41,157.68,93978618,146.13,Upward,Above
