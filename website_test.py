@@ -101,6 +101,24 @@ def find_matching_column(df: pd.DataFrame, candidates: list[str]) -> str | None:
     return None
 
 
+def prepare_unusual_volume_table(volume_stats: pd.DataFrame) -> pd.DataFrame:
+    columns = ["TICKER", "DATE", "TODAYS_RELATIVE_VOLUME"]
+    missing_columns = [column for column in columns if column not in volume_stats.columns]
+    if missing_columns:
+        raise ValueError(
+            "Volume stats file is missing required columns: " + ", ".join(missing_columns)
+        )
+    table = volume_stats[columns].copy()
+    table["TODAYS_RELATIVE_VOLUME"] = pd.to_numeric(
+        table["TODAYS_RELATIVE_VOLUME"], errors="coerce",
+    )
+    return (
+        table.loc[table["TODAYS_RELATIVE_VOLUME"] > 1.99]
+        .sort_values("TODAYS_RELATIVE_VOLUME", ascending=False)
+        .reset_index(drop=True)
+    )
+
+
 def _directory_asset_score(path: str) -> int:
     return (
         len(glob.glob(os.path.join(path, "*.png")))
@@ -428,6 +446,7 @@ with tab_intraday_statistics:
         crypto_stats = [
             ("BTC Hourly Gain", "btc_hourly_average_gain"),
             ("BTC Hourly % Positive", "btc_hourly_positive_rate"),
+            ("BTC Hourly Range", "btc_hourly_average_range"),
             ("BTC Hourly Volume", "btc_hourly_average_volume"),
             ("BTC Weekday Gain", "btc_weekday_average_gain"),
             ("BTC Weekday % Positive", "btc_weekday_positive_rate"),
@@ -445,6 +464,7 @@ with tab_intraday_statistics:
         spy_stats = [
             ("SPY Hourly Gain", "spy_hourly_average_gain"),
             ("SPY Hourly % Positive", "spy_hourly_positive_rate"),
+            ("SPY Hourly Range", "spy_hourly_average_range"),
             ("SPY Hourly Volume", "spy_hourly_average_volume"),
         ]
         for stats_tab, (_, prefix) in zip(
@@ -703,7 +723,7 @@ with tab3:
     base_dir = DATA_DIR
     (
         cab_daily, cab_weekly, cab_monthly, cab_summary_tab1, cab_summary_tab2,
-        tab_sector_summary, tab_industry_summary, cab_shaded,
+        tab_sector_summary, tab_industry_summary,
     ) = st.tabs([
         "Daily",
         "Weekly",
@@ -712,27 +732,7 @@ with tab3:
         "CURRENT_TREND_SUMMARY_ALL_STOCKS",
         "Sector Summary",
         "Industry Summary",
-        "Shaded Charts",
     ])
-
-    with cab_shaded:
-        for timeframe in ("Daily", "Weekly", "Monthly"):
-            st.subheader(f"SPY Candles Shaded by {timeframe} Close Above/Below")
-            shading_files = glob.glob(os.path.join(base_dir, f"SPY_{timeframe.lower()}_close_above_shading_*.png"))
-            if shading_files:
-                show_chart(max(shading_files, key=os.path.getmtime), width=1500)
-            else:
-                st.warning(f"SPY {timeframe.lower()} close above/below shading image not found.")
-        st.subheader("SPY Candles Shaded by Combined Daily, Weekly and Monthly Close Above/Below")
-        combined_path = latest_valid_png(os.path.join(base_dir, "SPY_combined_dwm_close_above_shading_*.png"))
-        if combined_path:
-            show_chart(combined_path, width=1500)
-            st.caption(
-                "Last 4 months. Green: Daily, Weekly and Monthly all Above; red: all Below; mixed states are unshaded. "
-                "Developing weekly/monthly candles are reassessed each day against the previous completed candle."
-            )
-        else:
-            st.warning("SPY combined D-W-M shading image not found. Run the combined analysis script to generate it.")
 
     with cab_daily:
         cab_tab0, cab_tab3 = st.tabs([
@@ -1135,8 +1135,8 @@ with tab_market_cap:
 
 # Moving Average Studies
 with tab9:
-    tab_20_50_crossover, tab_8_20_crossover, tab_8ema_study, tab_ma_breadth = st.tabs(
-        ["20/50 Crossover", "8 EMA / 20 SMA Crossover", "8_EMA Study", "Above/Below MAs"]
+    tab_20_50_crossover, tab_50_200_crossover, tab_8_20_crossover, tab_8ema_study, tab_ma_breadth = st.tabs(
+        ["20/50 Crossover", "50/200 Crossover", "8 EMA / 20 SMA Crossover", "8_EMA Study", "Above/Below MAs"]
     )
 
 def show_ma_breadth_chart(prefix: str, days: int, average_type: str = "SMA") -> None:
@@ -1220,6 +1220,10 @@ def show_crossover_study(file_prefix: str, study_label: str) -> None:
                 st.write("This chart shows that when a 20/50ma crossover, the odds of price action to a certain direction increases.")
                 st.write("This should help me in my short term trading by knowing what price should do.")
                 st.write("The price action following a 20/50ma crossover is not guaranteed but the odds increase for a certain direction.")
+            elif study_label == "MA 50/200":
+                st.write("Green zones begin when the daily 50 SMA crosses above the 200 SMA; red zones begin when it crosses below.")
+                st.write("Recent shows the current multi-year crossover page and summary statistics. Historical contains the earlier multi-year candlestick pages.")
+                st.write("Uses unadjusted daily closes since 2000. Summary stats show historical zone ranges and trading-day lengths, including the developing latest zone; they are not a forecast.")
             else:
                 st.write("Green zones begin when the daily 8 EMA crosses above the 20 SMA; red zones begin when it crosses below.")
                 st.write("Recent shows the last three months. Historical contains all multi-year candlestick pages.")
@@ -1240,6 +1244,9 @@ def show_crossover_study(file_prefix: str, study_label: str) -> None:
 
 with tab_20_50_crossover:
     show_crossover_study("spy_daily_data", "MA 20/50")
+
+with tab_50_200_crossover:
+    show_crossover_study("spy_daily_50ma_200sma", "MA 50/200")
 
 with tab_8_20_crossover:
     show_crossover_study("spy_daily_8ema_20sma", "8 EMA / 20 SMA")
@@ -1505,8 +1512,8 @@ with tab_spy_analysis:
             st.warning("SPY Daily Positive Count Ghart image not found.")
 
     with day_tab3:
-        for monthly_row in (["SPY", "QQQ", "IWM"], ["BTC", "CL1!"]):
-            monthly_cols = st.columns(3)
+        for monthly_row in (["SPY", "QQQ", "IWM"], ["TLT", "BTC", "CL1!"]):
+            monthly_cols = st.columns(len(monthly_row))
             for col, ticker in zip(monthly_cols, monthly_row):
                 monthly_gain_path = os.path.join(base_dir, f"MONTHLY_{ticker}_Gain_Chart.png")
                 if os.path.exists(monthly_gain_path):
@@ -1515,8 +1522,12 @@ with tab_spy_analysis:
                     col.warning(f"Monthly {ticker} Gain Chart image not found.")
 
     with day_tab4:
-        for yearly_row in (["SPY", "QQQ", "IWM"], ["CL1!", "BTC", "SMH"]):
-            yearly_cols = st.columns(3)
+        for yearly_row in (
+            ["SPY", "QQQ", "IWM"],
+            ["CL1!", "BTC"],
+            ["SMH", "TLT"],
+        ):
+            yearly_cols = st.columns(len(yearly_row))
             for col, ticker in zip(yearly_cols, yearly_row):
                 yearly_gain_path = os.path.join(base_dir, f"YEARLY_{ticker}_Gain_Chart.png")
                 if os.path.exists(yearly_gain_path):
@@ -1717,17 +1728,31 @@ with tab_ytd:
 with tab_candle_strength:
 
     base_dir = DATA_DIR
-    candle_chart_tab, candle_dataset_tab = st.tabs(["Chart", "Full Dataset"])
+    candle_chart_tab, candle_sectors_tab, candle_dataset_tab = st.tabs(
+        ["Chart", "Sectors", "Full Dataset"]
+    )
     with candle_chart_tab:
         candle_breadth_path = latest_valid_png(os.path.join(base_dir, "candle_strength_breadth_*_graph.png"))
         if candle_breadth_path:
-            show_chart(candle_breadth_path, width=1000)
+            st.image(candle_breadth_path, use_container_width=True)
             st.caption(
                 "Each bar uses unique tickers with a valid value for that measure. "
                 "Green is above 50%; red includes exactly 50% and below."
             )
         else:
             st.warning("Candle strength breadth chart not found. Run the combined analysis script to generate it.")
+    with candle_sectors_tab:
+        candle_sectors_path = latest_valid_png(
+            os.path.join(base_dir, "candle_strength_sectors_*_graph.png")
+        )
+        if candle_sectors_path:
+            st.image(candle_sectors_path, use_container_width=True)
+            st.caption(
+                "The 24 sector/index ETFs are sorted by their average Daily, Weekly, "
+                "and Monthly candle-strength scores."
+            )
+        else:
+            st.warning("Sector candle strength chart not found. Run the combined analysis script to generate it.")
 
 with candle_dataset_tab:
     etf_matches = glob.glob(os.path.join(base_dir, "ETF_CANDLE_STRENGTH*.xlsx"))
@@ -1774,10 +1799,9 @@ with candle_dataset_tab:
 # Price and Volume Stats
 with tab_beta:
 
-    beta_tab, volume_stats_tab = st.tabs(["Beta", "Volume Stats"])
+    unusual_volume_tab, volume_stats_tab = st.tabs(["Unusual Volume", "Volume Stats"])
 
     base_dir = DATA_DIR
-    beta_matches = glob.glob(os.path.join(base_dir, "AVERAGE_PCT_MOVES_*.xlsx"))
 
     st.markdown(
         """
@@ -1797,26 +1821,31 @@ with tab_beta:
         unsafe_allow_html=True,
     )
 
-    with beta_tab:
-        st.subheader("Beta - Average Daily % Moves")
-        st.write("Average absolute daily % moves over the past year, sorted from highest to lowest.")
+    with unusual_volume_tab:
+        st.subheader("Unusual Volume")
+        st.write("Tickers with today's relative volume greater than 1.99, sorted from highest to lowest.")
+        volume_stats_path = os.path.join(base_dir, "STOCKS_VOLUME_STATS.csv")
 
-        if beta_matches:
-            latest_beta_file = max(beta_matches, key=os.path.getmtime)
+        if os.path.exists(volume_stats_path):
             try:
-                beta_df = pd.read_excel(latest_beta_file)
-                beta_table_height = min(900, max(360, 24 * (len(beta_df) + 1) + 12))
-                st.dataframe(
-                    beta_df,
-                    use_container_width=True,
-                    height=beta_table_height,
-                    hide_index=True,
-                    row_height=24,
-                )
+                unusual_volume_df = prepare_unusual_volume_table(pd.read_csv(volume_stats_path))
+                if unusual_volume_df.empty:
+                    st.info("No tickers currently have today's relative volume greater than 1.99.")
+                else:
+                    unusual_volume_table_height = min(
+                        900, max(120, 24 * (len(unusual_volume_df) + 1) + 12),
+                    )
+                    st.dataframe(
+                        unusual_volume_df,
+                        use_container_width=True,
+                        height=unusual_volume_table_height,
+                        hide_index=True,
+                        row_height=24,
+                    )
             except Exception as e:
-                st.error(f"⚠️ Failed to load beta (average % moves) XLSX file: {e}")
+                st.error(f"⚠️ Failed to load unusual volume data: {e}")
         else:
-            st.warning("Average % moves XLSX file not found.")
+            st.warning("STOCKS_VOLUME_STATS.csv file not found.")
 
     with volume_stats_tab:
         st.subheader("Volume Stats")
@@ -1918,13 +1947,25 @@ with tab_fed_funds_spy:
         else:
             st.warning("GDP growth PNG not found. Run the combined analysis script to generate it.")
     with two_year_fed_tab:
-        two_year_fed_path = latest_valid_png(
-            os.path.join(base_dir, "two_year_yield_fed_funds_*.png")
+        target_range_tab, spread_tab = st.tabs(
+            ["Yield vs Target Range", "2-Year Minus Fed Funds"]
         )
-        if two_year_fed_path:
-            show_chart(two_year_fed_path, max_width=1850, max_height=650)
-        else:
-            st.warning("2-year yield/Fed Funds PNG not found. Run the combined analysis script to generate it.")
+        with target_range_tab:
+            two_year_fed_path = latest_valid_png(
+                os.path.join(base_dir, "two_year_yield_fed_funds_*.png")
+            )
+            if two_year_fed_path:
+                show_chart(two_year_fed_path, max_width=1850, max_height=650)
+            else:
+                st.warning("2-year yield/Fed Funds PNG not found. Run the combined analysis script to generate it.")
+        with spread_tab:
+            two_year_spread_path = latest_valid_png(
+                os.path.join(base_dir, "two_year_fed_funds_spread_*.png")
+            )
+            if two_year_spread_path:
+                show_chart(two_year_spread_path, max_width=1850, max_height=650)
+            else:
+                st.warning("2-year minus Fed Funds PNG not found. Run the combined analysis script to generate it.")
     with yield_curve_tab:
         yield_curve_path = latest_valid_png(os.path.join(base_dir, "treasury_yield_curve_*.png"))
         if yield_curve_path:
