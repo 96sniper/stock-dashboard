@@ -1472,9 +1472,11 @@ with tab_spy_analysis:
 
     base_dir = DATA_DIR
 
-    day_tab1, day_tab2, day_tab3, day_tab4, day_tab5, day_tab6, spy_top_month_tab, spy_ath_tab = st.tabs([
+    day_tab1, day_tab2, median_gain_tab, combined_rank_tab, day_tab3, day_tab4, day_tab5, day_tab6, spy_top_month_tab, spy_ath_tab = st.tabs([
         "Daily SPY Gain Chart",
-        "SPY Daily Positive Count Ghart",
+        "SPY Daily Positive Count Chart",
+        "SPY Daily Median Gain Chart",
+        "SPY Daily Combined Rank Chart",
         "Monthly Gain Chart",
         "Yearly Gain Chart",
         "SPY Last 10 Weeks",
@@ -1505,11 +1507,25 @@ with tab_spy_analysis:
             st.warning("Daily SPY Gain Chart image not found.")
 
     with day_tab2:
-        positive_count_path = os.path.join(base_dir, "SPY_Daily_Positive_Count_Ghart.png")
+        positive_count_path = os.path.join(base_dir, "SPY_Daily_Positive_Count_Chart.png")
         if os.path.exists(positive_count_path):
             st.image(positive_count_path, use_container_width=True)
         else:
-            st.warning("SPY Daily Positive Count Ghart image not found.")
+            st.warning("SPY Daily Positive Count Chart image not found.")
+
+    with median_gain_tab:
+        median_gain_path = os.path.join(base_dir, "SPY_Daily_Median_Gain_Chart.png")
+        if os.path.exists(median_gain_path):
+            st.image(median_gain_path, use_container_width=True)
+        else:
+            st.warning("SPY Daily Median Gain Chart image not found.")
+
+    with combined_rank_tab:
+        combined_rank_path = os.path.join(base_dir, "SPY_Daily_Combined_Rank_Chart.png")
+        if os.path.exists(combined_rank_path):
+            st.image(combined_rank_path, use_container_width=True)
+        else:
+            st.warning("SPY Daily Combined Rank Chart image not found.")
 
     with day_tab3:
         for monthly_row in (["SPY", "QQQ", "IWM"], ["TLT", "BTC", "CL1!"]):
